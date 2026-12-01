@@ -21,7 +21,7 @@
 @media print{.cta-fixed{display:none!important}}
 .reviewed-progress{display:block;width:190px;max-width:100%;height:7px;accent-color:var(--green);margin-top:7px}
 @media print{.reviewed-progress{display:none}}
-#termin,#weekFields details{margin:1rem 0;padding:1rem;border:1px solid currentColor;border-radius:.75rem}#termin summary,#weekFields summary{cursor:pointer;font-weight:700}#termin label,#weekFields label{display:block;margin:.75rem 0}#termin select,#termin textarea,#weekFields textarea{display:block;width:100%;max-width:100%;box-sizing:border-box;font:inherit;padding:.6rem}#termin textarea,#weekFields textarea{min-height:5rem}#visitPaper{overflow-wrap:anywhere}#termin section[hidden]{display:none}#visitList p{margin-block:1rem}</style>
+</style><style>#termin,#weekFields details{margin:1rem 0;padding:1rem;border:1px solid currentColor;border-radius:.75rem}#termin summary,#weekFields summary{cursor:pointer;font-weight:700}#termin label,#weekFields label{display:block;margin:.75rem 0}#termin select,#termin textarea,#weekFields textarea{display:block;width:100%;max-width:100%;box-sizing:border-box;font:inherit;padding:.6rem}#termin textarea,#weekFields textarea{min-height:5rem}#visitPaper{overflow-wrap:anywhere}#termin section[hidden]{display:none}#visitList p{margin-block:1rem}</style>
 <meta name="author" content="Andreas und Ricarda"><link rel="icon" type="image/png" href="./assets/weidenherz-logo.png"><link rel="apple-touch-icon" href="./assets/weidenherz-logo.png"><link rel="stylesheet" href="./app-usability.css?v=833d4d4a69f8"><link rel="stylesheet" href="./care-visuals.css?v=2c8d7f278d5a"><link rel="stylesheet" href="./care-learning.css?v=20506e6f68d8"><link rel="stylesheet" href="./care-explain.css?v=7a864b454c56"><link rel="stylesheet" href="./app-access.css?v=114b78209fc9"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./assets/app-icon-192.png"></head>
 <body>
 <a class="skip" href="#questionList">Zu den Fragen</a>
@@ -119,7 +119,7 @@ function personalReport(){
 }
 $('#printOwn').onclick=()=>{if(personalReport())window.print();};
 const visitSelect=$('#visitQ');
-for(const category of categories){const group=document.createElement('optgroup');group.label=category;for(const q of QUESTIONS.filter(q=>q.c===category))group.append(new Option(q.q,q.id));visitSelect.append(group);}
+visitSelect.innerHTML=categories.map(category=>'<optgroup label="'+esc(category)+'">'+QUESTIONS.filter(q=>q.c===category).map(q=>'<option value="'+q.id+'">'+esc(q.q)+'</option>').join('')+'</optgroup>').join('');
 function visitRead(){ $('#visitAnswer').value=data.answers[visitSelect.value]||''; }
 visitSelect.onchange=visitRead;
 $('#visitAnswer').oninput=e=>{data.answers[visitSelect.value]=e.target.value;persist();const other=document.getElementById('own-'+visitSelect.value);if(other)other.value=e.target.value;};
