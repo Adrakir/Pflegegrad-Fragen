@@ -9,8 +9,11 @@ from pypdf import PdfReader
 
 ROOT=Path(__file__).parent
 OUT=ROOT/'formulare'; OUT.mkdir(exist_ok=True)
-pdfmetrics.registerFont(TTFont('DejaVu','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'))
-pdfmetrics.registerFont(TTFont('DejaVuBold','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'))
+for _regular,_bold in [('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'),
+ ('C:/Windows/Fonts/arial.ttf','C:/Windows/Fonts/arialbd.ttf')]:
+    if Path(_regular).exists():
+        pdfmetrics.registerFont(TTFont('DejaVu',_regular)); pdfmetrics.registerFont(TTFont('DejaVuBold',_bold)); break
+else: raise SystemExit('Keine geeignete TTF-Schrift gefunden (DejaVu oder Arial).')
 INK=HexColor('#28222d'); PURPLE=HexColor('#594567'); LINE=HexColor('#c6bfce')
 W,H=595.276,841.89
 

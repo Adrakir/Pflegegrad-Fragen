@@ -21,13 +21,17 @@ jobs:
         with:
           python-version: '3.12'
       - name: Bildabhängigkeit installieren
-        run: python -m pip install Pillow==12.3.0
+        run: python -m pip install -r requirements.txt
       - name: App vollständig bauen
         run: python build.py
+      - name: Quellen und Artefakte synchron
+        # app-icon-PNGs und das davon abhängige sw.js sind ausgenommen: Pillow erzeugt
+        # je nach Plattform/Version leicht unterschiedliche PNG-Bytes.
+        run: git diff --exit-code -- . ':(exclude)dist' ':(exclude)assets/app-icon-192.png' ':(exclude)assets/app-icon-512.png' ':(exclude)sw.js'
       - name: Fachliche und technische Funktionen prüfen
         run: |
           set -e
-          for test in verify.cjs verify-calculator.cjs verify-care.cjs verify-billing.cjs verify-improvements.cjs verify-preparation.cjs verify-usability.cjs verify-visuals.cjs verify-learning.cjs verify-explain.cjs verify-access.cjs verify-reader.cjs verify-gdb.cjs verify-workspace.cjs; do
+          for test in verify.cjs verify-calculator.cjs verify-care.cjs verify-amounts.cjs verify-billing.cjs verify-improvements.cjs verify-preparation.cjs verify-usability.cjs verify-visuals.cjs verify-learning.cjs verify-explain.cjs verify-access.cjs verify-reader.cjs verify-gdb.cjs verify-workspace.cjs; do
             node "$test"
           done
           python check-sources.py

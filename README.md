@@ -19,7 +19,9 @@ Neuer Bereich mit Pflegegraden 1 bis 5, monatlichen Beträgen 2026, zweckgebunde
 
 ## Entwickeln
 
-Fragen und Antworten in `questions.json`, Oberfläche in `template.html`. Leistungsbeträge in `care-benefits.json`, Informationsseite in `care-template.html`. `python3 build.py` erzeugt `index.html`, `pflegewissen.html`, `fallbeispiel.html`, `pflegegradrechner.html` und deren Kopien in `dist/`. Danach `node verify.cjs` und `node verify-care.cjs` ausführen. GitHub Pages veröffentlicht aus `main` / Hauptverzeichnis; der lokale Vorschauserver nutzt `dist`.
+Fragen und Antworten in `questions.json`, Oberfläche in `template.html`. Leistungsbeträge in `care-benefits.json`, Informationsseite in `care-template.html` mit Seitenstilen in `care.css`. `python3 build.py` erzeugt `index.html`, `pflegewissen.html`, `fallbeispiel.html`, `pflegegradrechner.html` und deren Kopien in `dist/`. Danach `node verify.cjs` und `node verify-care.cjs` ausführen. GitHub Pages veröffentlicht aus `main` / Hauptverzeichnis; der lokale Vorschauserver nutzt `dist`.
+
+Abhängigkeiten: `pip install -r requirements.txt` (Pillow für den Build; reportlab und pypdf nur für die PDF-Generatoren). Unter Windows erzwingt `build.py` selbst den UTF-8-Modus; keine Umgebungsvariablen nötig. `node verify-amounts.cjs` stellt sicher, dass jeder €-Betrag der Wissensseite aus `care-benefits.json` oder einer begründeten Allowlist stammt – bei der nächsten Beitragsanpassung genügt die Pflege der JSON. Die CI (`.github/workflows/quality.yml`) baut die App, prüft mit `git diff`, dass die eingecheckten Artefakte zu den Quellen passen, und führt alle Verify-Skripte aus. Perspektivisch können die generierten Seiten in einen eigenen Veröffentlichungszweig wandern (Pages-Quelle auf GitHub-Actions-Artefakt umstellen, `main` nur noch Quellen); bis dahin gilt: nach jeder Quellenänderung `python3 build.py` ausführen und die erzeugten Seiten mit committen.
 
 
 ## Fachliche Orientierung

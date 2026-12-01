@@ -1,4 +1,10 @@
+import os
+import sys
+# Windows: UTF-8 erzwingen, damit read_text()/write_text() nicht an cp1252 scheitern.
+if os.name=='nt' and not sys.flags.utf8_mode:
+ os.environ['PYTHONUTF8']='1';os.execv(sys.executable,[sys.executable]+sys.argv)
 import json
+import re
 import runpy
 import hashlib
 import shutil
@@ -6,6 +12,24 @@ from html import escape
 from pathlib import Path
 
 root=Path(__file__).parent
+
+PAGES=['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html']
+def inject_shared(css,js,before_first_script):
+ """Bettet ein CSS/JS-Paar mit Cache-Hash in alle Seiten ein; Reihenfolge und Einfügepunkte bleiben exakt wie bei den früheren Einzelschleifen."""
+ for asset in [css,js]:
+  shutil.copy2(root/asset,root/'dist'/asset)
+ css_digest=hashlib.sha256((root/css).read_bytes()).hexdigest()[:12]
+ js_digest=hashlib.sha256((root/js).read_bytes()).hexdigest()[:12]
+ for page in PAGES:
+  html=(root/page).read_text().replace('</head>','<link rel="stylesheet" href="./'+css+'?v='+css_digest+'"></head>')
+  if before_first_script:
+   first_script=html.index('<script')
+   html=html[:first_script]+'<script src="./'+js+'?v='+js_digest+'"></script>'+html[first_script:]
+  else:
+   html=html.replace('</body>','<script src="./'+js+'?v='+js_digest+'"></script></body>')
+  (root/page).write_text(html)
+  (root/'dist'/page).write_text(html)
+
 questions=json.loads((root/'questions.json').read_text())
 assert len(questions)==100 and len({q['q'] for q in questions})==100
 template=(root/'template.html').read_text()
@@ -17,7 +41,7 @@ html=template.replace('__QUESTIONS__',data)
 care=json.loads((root/'care-benefits.json').read_text())
 assert [g['grade'] for g in care['grades']]==[1,2,3,4,5]
 base_css=template.split('<style>',1)[1].split('</style>',1)[0]
-guide=(root/'care-template.html').read_text().replace('__BASE_CSS__',base_css).replace('__REASSESSMENT_HTML__',(root/'reassessment.html.inc').read_text()).replace('__FAQ_HTML__',(root/'faq.html.inc').read_text()).replace('__FAQ_CSS__',(root/'faq.css').read_text()).replace('__CARE_DATA__',json.dumps(care,ensure_ascii=False))
+guide=(root/'care-template.html').read_text().replace('__BASE_CSS__',base_css).replace('__CARE_CSS__',(root/'care.css').read_text()).replace('__REASSESSMENT_HTML__',(root/'reassessment.html.inc').read_text()).replace('__FAQ_HTML__',(root/'faq.html.inc').read_text()).replace('__FAQ_CSS__',(root/'faq.css').read_text()).replace('__CARE_DATA__',json.dumps(care,ensure_ascii=False))
 faq_digest=hashlib.sha256((root/'faq.js').read_bytes()).hexdigest()[:12]
 guide=guide.replace('src="./faq.js"','src="./faq.js?v='+faq_digest+'"')
 (root/'dist/faq.js').write_text((root/'faq.js').read_text())
@@ -79,58 +103,23 @@ print('Abrechnung Niedersachsen: fünf Leistungsarten, Nachbarschaftshilfe, sech
 runpy.run_path(str(root/'build-gdb.py'))
 
 # Shared reading aids are added after the established page-specific handlers.
-for asset in ['app-usability.css','app-usability.js']:
- shutil.copy2(root/asset,root/'dist'/asset)
-css_hash=hashlib.sha256((root/'app-usability.css').read_bytes()).hexdigest()[:12]
-js_hash=hashlib.sha256((root/'app-usability.js').read_bytes()).hexdigest()[:12]
-for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html']:
- html=(root/page).read_text().replace('</head>','<link rel="stylesheet" href="./app-usability.css?v='+css_hash+'"></head>').replace('</body>','<script src="./app-usability.js?v='+js_hash+'"></script></body>')
- (root/page).write_text(html)
- (root/'dist'/page).write_text(html)
+inject_shared('app-usability.css','app-usability.js',before_first_script=False)
 print('Leseführung, mobile Bedienung und einheitliche Bedienhilfen eingebunden.')
 
-for asset in ['care-visuals.js','care-visuals.css']:
- shutil.copy2(root/asset,root/'dist'/asset)
-visual_css=hashlib.sha256((root/'care-visuals.css').read_bytes()).hexdigest()[:12]
-visual_js=hashlib.sha256((root/'care-visuals.js').read_bytes()).hexdigest()[:12]
-for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html']:
- html=(root/page).read_text().replace('</head>','<link rel="stylesheet" href="./care-visuals.css?v='+visual_css+'"></head>')
- first_script=html.index('<script')
- html=html[:first_script]+'<script src="./care-visuals.js?v='+visual_js+'"></script>'+html[first_script:]
- (root/page).write_text(html)
- (root/'dist'/page).write_text(html)
+inject_shared('care-visuals.css','care-visuals.js',before_first_script=True)
 print('Bereichsbilder, Gesprächsillustrationen, Bildauswahl, Punktediagramm und startbare Ablaufanimationen eingebunden.')
 
 # Contextual learning pictures and local-only interaction helpers.
-for asset in ['care-learning.js','care-learning.css']:
- shutil.copy2(root/asset,root/'dist'/asset)
-learning_js=hashlib.sha256((root/'care-learning.js').read_bytes()).hexdigest()[:12]
-learning_css=hashlib.sha256((root/'care-learning.css').read_bytes()).hexdigest()[:12]
-for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html']:
- html=(root/page).read_text().replace('</head>','<link rel="stylesheet" href="./care-learning.css?v='+learning_css+'"></head>')
- first_script=html.index('<script')
- html=html[:first_script]+'<script src="./care-learning.js?v='+learning_js+'"></script>'+html[first_script:]
- (root/page).write_text(html)
- (root/'dist'/page).write_text(html)
+inject_shared('care-learning.css','care-learning.js',before_first_script=True)
 print('Sechs kontextbezogene Bildhilfen und offizielle Online-Antragswege eingebunden.')
 
 # Interactive explanations inherit the app's existing controls and preferences.
-for asset in ['care-explain.js','care-explain.css']:
- shutil.copy2(root/asset,root/'dist'/asset)
-explain_js=hashlib.sha256((root/'care-explain.js').read_bytes()).hexdigest()[:12]
-explain_css=hashlib.sha256((root/'care-explain.css').read_bytes()).hexdigest()[:12]
-for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html']:
- html=(root/page).read_text().replace('</head>','<link rel="stylesheet" href="./care-explain.css?v='+explain_css+'"></head>')
- first_script=html.index('<script')
- html=html[:first_script]+'<script src="./care-explain.js?v='+explain_js+'"></script>'+html[first_script:]
- (root/page).write_text(html)
- (root/'dist'/page).write_text(html)
+inject_shared('care-explain.css','care-explain.js',before_first_script=True)
 print('Gekoppelte Balken, Zeitstrahlen, Guthabenkalender, Tagesform, Antwortvergleiche und Antragsrollen eingebunden.')
 
 # Keep navigation consistent while preserving the established page templates.
 for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html']:
  html=(root/page).read_text()
- import re
  html=re.sub(r'(<nav class="section-nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+'<a class="subtle" href="./gdb.html">GdB &amp; Ausweis</a><a class="subtle" href="./meine-vorbereitung.html">Meine Vorbereitung</a>'+m[3],html,count=1,flags=re.S)
  if page in ['index.html','pflegewissen.html']:
   html=html.replace('<nav class="care-jump"','<aside class="shared-next"><strong>Auch gut vorbereitet?</strong><p><a href="./gdb.html">GdB &amp; Schwerbehindertenausweis verstehen</a> · <a href="./meine-vorbereitung.html">Eigene Aufgaben und Unterlagen ordnen</a></p></aside><nav class="care-jump"',1)

@@ -15,7 +15,11 @@ const dictionary={
  'Merkzeichen':'Zusätzlich festgestellte gesundheitliche Merkmale im Schwerbehindertenausweis. Sie können für bestimmte Nachteilsausgleiche wichtig sein.',
  'Teilhabe':'Am gesellschaftlichen Leben beteiligt sein können, zum Beispiel bei Kommunikation, Mobilität, Arbeit oder sozialen Kontakten.',
  'Gleichstellung':'Unter Voraussetzungen können Menschen mit GdB 30 oder 40 im Arbeitsleben schwerbehinderten Menschen gleichgestellt werden. Zuständig ist die Agentur für Arbeit.',
- 'Widerspruch':'Sie wenden sich gegen einen Bescheid. Beim Pflegegrad ist die Pflegekasse zuständig, beim GdB die Feststellungsbehörde. Frist und zulässige Form beachten.'
+ 'Widerspruch':'Sie wenden sich gegen einen Bescheid. Beim Pflegegrad ist die Pflegekasse zuständig, beim GdB die Feststellungsbehörde. Frist und zulässige Form beachten.',
+ 'Vorversicherungszeit':'Voraussetzung für Pflegeleistungen: In den letzten zehn Jahren vor dem Antrag mindestens zwei Jahre in der sozialen Pflegeversicherung versichert oder familienversichert gewesen sein.',
+ 'Rechtsbehelfsbelehrung':'Der Abschnitt am Ende eines Bescheids. Er erklärt, wie, wo und bis wann Sie sich gegen die Entscheidung wenden können. Fehlt er oder ist er falsch, können längere Fristen gelten.',
+ 'Bedarfskonstellation':'Eine gesetzlich besonders geregelte Situation: der vollständige Verlust der Greif-, Steh- und Gehfunktionen beider Arme und beider Beine. Sie kann unabhängig von den Punkten zu Pflegegrad 5 führen und wird fachlich geprüft.',
+ 'Umwandlungsanspruch':'Ab Pflegegrad 2 können bis zu 40 Prozent des Sachleistungsbudgets für nach Landesrecht anerkannte Alltagsangebote eingesetzt werden. Das verringert anteilig das Pflegegeld und ist vom Entlastungsbetrag zu unterscheiden.'
 };
 function stored(){try{return JSON.parse(localStorage.getItem(key)||'{}')||{};}catch{return{};}}
 function apply(){const p=stored();root.classList.toggle('large',p.large===true);root.classList.toggle('contrast',p.contrast===true);for(const [id,k]of [['fontSize','large'],['large','large'],['contrast','contrast']])document.getElementById(id)?.setAttribute('aria-pressed',String(p[k]===true));}
@@ -34,7 +38,7 @@ dialog.querySelector('button').addEventListener('click',()=>dialog.close());dial
 const tools=document.createElement('div');tools.className='usability-tools';const button=document.createElement('button');button.className='glossary-button';button.type='button';button.textContent='Begriffe erklären';button.setAttribute('aria-haspopup','dialog');button.addEventListener('click',()=>show(null,button));const tip=document.createElement('p');tip.textContent='Unterstrichene Fachbegriffe können Sie antippen.';tools.append(button,tip);document.querySelector('.section-nav')?.after(tools);
 // Explain complete words only, including content replaced by page controls.
 function matchTerm(text,term){const re=new RegExp('(^|[^\\p{L}])('+term+')(?=$|[^\\p{L}])','iu'),m=re.exec(text);return m?{index:m.index+m[1].length,text:m[2]}:null;}
-const aliases={'Sachleistungen':['Sachleistungen','Sachleistung','Pflegesachleistungen'],'Eigenanteil':['Eigenanteil','Eigenanteile'],'teilstationär':['teilstationär','teilstationäre','teilstationären']};
+const aliases={'Sachleistungen':['Sachleistungen','Sachleistung','Pflegesachleistungen'],'Eigenanteil':['Eigenanteil','Eigenanteile'],'teilstationär':['teilstationär','teilstationäre','teilstationären'],'Bedarfskonstellation':['Bedarfskonstellation','Bedarfskonstellationen'],'Umwandlungsanspruch':['Umwandlungsanspruch','Umwandlungsanspruchs'],'Rechtsbehelfsbelehrung':['Rechtsbehelfsbelehrung','Rechtsbehelfsbelehrungen']};
 function annotate(region){for(const term of Object.keys(dictionary)){if(region.querySelector('[data-glossary-term="'+term+'"]'))continue;
  const walker=document.createTreeWalker(region,NodeFilter.SHOW_TEXT);let node,match;
  while(walker.nextNode()){const candidate=walker.currentNode;if(candidate.parentElement.closest('a,button,label,summary,h1,h2,h3,h4,script,style,textarea,select,svg,dialog,output,code,pre,[role="status"],[aria-live],[data-private]'))continue;

@@ -1,0 +1,6 @@
+# Python-Abhängigkeiten für Build und Werkzeuge.
+# Build (build.py / build-access.py):
+Pillow==12.3.0
+# Nur für die PDF-Generatoren (generate-*.py):
+reportlab>=4.0
+pypdf>=4.0
