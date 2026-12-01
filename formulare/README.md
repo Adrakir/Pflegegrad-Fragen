@@ -9,4 +9,6 @@ Die Muster sind Erstattungsanträge/Leistungsnachweise, keine amtlichen Kassenfo
 
 `Fragesimulation_Begutachtung_Fallbeispiel.pdf` ist eine Fragesimulation, angepasst an den fiktiven Übungsfall des App-Fallbeispiels (34 Jahre, zuletzt Fachinformatiker für Systemintegration, Depression, Ängste, Schlaf-, Konzentrations- und Erschöpfungsprobleme, Unterstützung durch die Partnerin). Fragen, Beispielantworten und Einordnungshinweise sind nach den sechs Begutachtungsmodulen geordnet; Haushalt und außerhäusliche Aktivitäten sind als ergänzende Angaben ohne eigene Punkte gekennzeichnet. Die letzte Seite enthält eine ausfüllbare Selbsteinschätzungstabelle. Mit `python3 generate-simulation-form.py` reproduzierbar (reportlab).
 
+`Muster_Pflegegradantrag.pdf` ist ein anonymisiertes, ausfüllbares Muster für einen Pflegegradantrag mit persönlicher Darstellung: Antragsschreiben, Darstellung der Auswirkungen im Alltag, Zuordnung zu den sechs Begutachtungsmodulen, Situations- und Medikamententabellen, Ergänzungsblatt, Verrichtungstabelle und Gesprächsvorbereitung. Alle personenbezogenen Angaben sind durch Platzhalter oder Formularfelder ersetzt; eine Punktzahl oder ein Pflegegrad wird nicht vorweggenommen. Mit `python3 generate-application-form.py` reproduzierbar (reportlab).
+
 Keine ausgefüllten Formulare oder echten personenbezogenen Daten in dieses Repository hochladen.
