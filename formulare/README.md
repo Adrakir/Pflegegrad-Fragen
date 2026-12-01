@@ -7,4 +7,6 @@ Die Muster sind Erstattungsanträge/Leistungsnachweise, keine amtlichen Kassenfo
 
 `Selbsteinschaetzungsbogen_Pflegebegutachtung.pdf` ist ein eigener Übungsbogen zur Vorbereitung auf die Pflegebegutachtung: 35 mögliche Fragen in sechs Modulen mit abgestuften Musterantworten, Feldern für eigene Begründungen, einem Auswertungsblatt zum Übertragen der Einzelpunkte und einer Fallübung. Die Punktangaben sind kriterienspezifische Übungswerte und dürfen nicht direkt zu einem Pflegegrad addiert werden; der Bogen ersetzt weder den Pflegegradrechner noch ein Gutachten.
 
+`Fragesimulation_Begutachtung_Fallbeispiel.pdf` ist eine Fragesimulation, angepasst an den fiktiven Übungsfall des App-Fallbeispiels (34 Jahre, zuletzt Fachinformatiker für Systemintegration, Depression, Ängste, Schlaf-, Konzentrations- und Erschöpfungsprobleme, Unterstützung durch die Partnerin). Fragen, Beispielantworten und Einordnungshinweise sind nach den sechs Begutachtungsmodulen geordnet; Haushalt und außerhäusliche Aktivitäten sind als ergänzende Angaben ohne eigene Punkte gekennzeichnet. Die letzte Seite enthält eine ausfüllbare Selbsteinschätzungstabelle. Mit `python3 generate-simulation-form.py` reproduzierbar (reportlab).
+
 Keine ausgefüllten Formulare oder echten personenbezogenen Daten in dieses Repository hochladen.
