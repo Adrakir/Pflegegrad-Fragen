@@ -51,6 +51,7 @@ Erstellt von **Andreas und Ricarda**. Das Weidenherz mit handförmigem Busch ist
 - Bei freiwillig aktivierter Gerätespeicherung wird das zuletzt verwendete Rechnermodul wieder geöffnet. Bestehende gespeicherte Antworten aus Version 1 bleiben lesbar.
 - Unter „Pflegetagebuch & Checkliste“ im Rechner können eigene Einträge erstellt, bearbeitet, gefiltert und gedruckt werden. Entfernte Einträge lassen sich unmittelbar rückgängig machen. Die Checkliste enthält zwölf Punkte, eine Terminnotiz und eigene Fragen.
 - Die Vorbereitung hat eine eigene freiwillige Gerätespeicherung sowie separate JSON-Sicherung und Wiederherstellung. Sie verändert weder Rechnerantworten noch eigene Einträge im Fallbeispiel.
+- Der Wegweiser auf der Startseite nennt je Anlass (Erstantrag, Höherstufung, Widerspruch) die dafür benötigten Unterlagen. `formulare/Selbsteinschaetzungsbogen_Pflegebegutachtung.pdf` ist ein Übungsbogen mit 35 möglichen Begutachtungsfragen, Musterantworten, eigenen Begründungsfeldern und Auswertungsblatt; er ist in Begutachtung, Antrag, Wegweiser und Vorbereitung verlinkt. Die Punktangaben darin sind Übungswerte und ergeben nicht direkt einen Pflegegrad.
 
 Direkt zur Vorbereitung: https://adrakir.github.io/Pflegegrad-Fragen/pflegegradrechner.html#vorbereitung
 
