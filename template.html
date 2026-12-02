@@ -21,7 +21,8 @@
 @media print{.cta-fixed{display:none!important}}
 .reviewed-progress{display:block;width:190px;max-width:100%;height:7px;accent-color:var(--green);margin-top:7px}
 @media print{.reviewed-progress{display:none}}
-</style><style>#termin,#weekFields details{margin:1rem 0;padding:1rem;border:1px solid currentColor;border-radius:.75rem}#termin summary,#weekFields summary{cursor:pointer;font-weight:700}#termin label,#weekFields label{display:block;margin:.75rem 0}#termin select,#termin textarea,#weekFields textarea{display:block;width:100%;max-width:100%;box-sizing:border-box;font:inherit;padding:.6rem}#termin textarea,#weekFields textarea{min-height:5rem}#visitPaper{overflow-wrap:anywhere}#termin section[hidden]{display:none}#visitList p{margin-block:1rem}</style>
+</style><style>#termin,#weekFields details{margin:1rem 0;padding:1rem;border:1px solid currentColor;border-radius:.75rem}#termin summary,#weekFields summary{cursor:pointer;font-weight:700}#termin label,#weekFields label{display:block;margin:.75rem 0}#termin select,#termin textarea,#weekFields textarea{display:block;width:100%;max-width:100%;box-sizing:border-box;font:inherit;padding:.6rem}#termin textarea,#weekFields textarea{min-height:5rem}#visitPaper{overflow-wrap:anywhere}#termin section[hidden]{display:none}#visitList p{margin-block:1rem}#visitOrder li{margin-block:.65rem;overflow-wrap:anywhere}#termin button{white-space:normal;max-width:100%;min-height:44px}#termin :focus-visible{outline:3px solid currentColor;outline-offset:3px}#termin{min-width:0;max-width:100%;overflow-wrap:anywhere}#visitPick label{cursor:pointer}
+@media print{#printArea{overflow-wrap:anywhere}#printArea article{break-inside:auto}#printArea h2,#printArea h3,#printArea article>small{break-after:avoid}#printArea p{orphans:3;widows:3}}</style>
 <meta name="author" content="Andreas und Ricarda"><link rel="icon" type="image/png" href="./assets/weidenherz-logo.png"><link rel="apple-touch-icon" href="./assets/weidenherz-logo.png"></head>
 <body>
 <a class="skip" href="#questionList">Zu den Fragen</a>
@@ -32,7 +33,7 @@
 <div class="notice"><div><strong>Fiktives Beispiel.</strong> Beschreiben Sie bei einer echten Begutachtung Ihren eigenen Alltag.<details class="example-note"><summary>Hinweise zum Übungsfall lesen</summary><p>Einzelheiten wie Dauer, Häufigkeiten und konkrete Hilfen wurden für dieses Beispiel erfunden. Die Antworten sind keine zusätzlichen tatsächlichen Angaben zur zugrunde liegenden Person.</p><p>Zum Üben auf Papier: Die <a href="./formulare/Fragesimulation_Begutachtung_Fallbeispiel.pdf" target="_blank" rel="noopener">Fragesimulation zu diesem Fallbeispiel (PDF)</a> fasst denselben Übungsfall nach den sechs Begutachtungsmodulen zusammen – mit Beispielantworten, Einordnungshinweisen und einer eigenen Selbsteinschätzungstabelle.</p></details></div></div>
 <details id="termin"><summary>Mein Begutachtungstermin steht an</summary>
 <section id="visitInput"><h2 tabindex="-1">1 · Alltagssituation beschreiben</h2><label>Eine passende Frage auswählen <select id="visitQ"></select></label><label class="personal-label">Meine Situation und die Hilfe, die ich brauche<textarea id="visitAnswer" maxlength="20000"></textarea></label><button class="primary" id="visitNext">Weiter zur Auswahl</button></section>
-<section id="visitPick" hidden><h2 tabindex="-1">2 · Wichtigste Beispiele auswählen</h2><p>Bis zu drei Beispiele erscheinen zuerst. Alle eigenen Antworten kommen in den Ausdruck.</p><div id="visitList"></div><button class="subtle" id="visitBack">Weitere Situation beschreiben</button> <button class="primary" id="visitPreview">Weiter zur Vorschau</button></section>
+<section id="visitPick" hidden><h2 tabindex="-1">2 · Wichtigste Beispiele auswählen</h2><p>Bis zu drei Beispiele erscheinen zuerst. Alle eigenen Antworten kommen in den Ausdruck.</p><div id="visitList"></div><div id="visitOrder"></div><p role="status" id="visitCount"></p><button class="subtle" id="visitBack">Weitere Situation beschreiben</button> <button class="primary" id="visitPreview">Weiter zur Vorschau</button></section>
 <section id="visitOutput" hidden><h2 tabindex="-1">3 · Persönlichen Ausdruck prüfen</h2><div id="visitPaper"></div><button class="subtle" id="visitEdit">Auswahl bearbeiten</button> <button class="primary" id="visitPrint">Persönlichen Ausdruck drucken</button></section></details>
 <div class="quick-start"><a class="primary" href="#questionList">Direkt zu den Fragen</a><button type="button" class="subtle" id="startPractice">Eine Frage nach der anderen üben</button><button type="button" class="subtle" id="printOwn">Nur meine Antworten für den Termin drucken</button></div><details><summary>Mein Wochenprotokoll · sieben Tage</summary><p>Notieren Sie Datum, Tätigkeit, Unterstützung und was Ihnen selbst gelang. Ihre Einträge werden in diesem Browser gespeichert.</p><div id="weekFields"></div></details>
 <div class="workspace"><aside class="sidebar" aria-label="Themenfilter"><p class="sidebar-title">Themen entdecken</p><label class="mobile-topic-control" for="topicSelect">Thema auswählen<select id="topicSelect" aria-controls="questionList"></select></label><nav id="categories" class="categories" aria-label="Fragen nach Thema filtern"></nav><p class="sidebar-note">Tipp: Beschreiben Sie eine konkrete Situation, die notwendige Hilfe und wie häufig sie gebraucht wird.</p></aside>
@@ -72,7 +73,7 @@ function careExtras(q){
 document.addEventListener('change',e=>{
  const id=Number(e.target.dataset.priority);if(!id)return;
  if(e.target.checked&&data.priority.length>=3){e.target.checked=false;toast('Drei Beispiele sind bereits ausgewählt. Bitte zuerst eines abwählen.');return;}
- data.priority=data.priority.filter(n=>n!==id);if(e.target.checked)data.priority.push(id);document.querySelectorAll('[data-priority="'+id+'"]').forEach(el=>el.checked=e.target.checked);persist();
+ data.priority=data.priority.filter(n=>n!==id);if(e.target.checked)data.priority.push(id);document.querySelectorAll('[data-priority="'+id+'"]').forEach(el=>el.checked=e.target.checked);persist();visitOrder();
 });
 document.addEventListener('input',e=>{
  const t=e.target;if(t.dataset.detail){(data.details[t.dataset.q]||={})[t.dataset.detail]=t.value;persist();}
@@ -107,7 +108,7 @@ $('#fontSize').onclick=()=>{data.large=!data.large;prefs();persist();};$('#contr
 function printSelection(){const items=filtered();if(!items.length){toast('Keine Fragen zum Drucken ausgewählt.');return;}$('#printArea').innerHTML=`<h1>Pflegegrad-Fragen</h1><p>${items.length} mögliche Fragen · ${esc(state.category)} · Fallbeispiel · Fiktiv ergänzter Übungsfall.</p><small>Fiktiver Übungsfall mit erfundenen Ergänzungen zu Dauer, Häufigkeiten und Hilfen. Keine zusätzlichen Tatsachenangaben über die zugrunde liegende Person. Bei echten Gesprächen die eigene tatsächliche Situation beschreiben.</small>`+items.map(q=>`<article><small>${esc(q.c)}</small><h2>${q.id}. ${esc(q.q)}</h2><p><strong>${esc(statusLabel(q))}:</strong> ${esc(q.a)}</p>${data.answers[q.id]?`<p class="own"><strong>Meine Antwort:</strong><br/>${esc(data.answers[q.id])}</p>`:''}</article>`).join('');window.print();}
 function personalReport(){
   const answered=QUESTIONS.filter(q=>data.answers[q.id]?.trim()||Object.values(data.details[q.id]||{}).some(v=>v.trim()));
-  const priority=answered.filter(q=>data.priority.includes(q.id));
+  const priority=data.priority.map(id=>answered.find(q=>q.id===id)).filter(Boolean);
   const days=Array.from({length:7},(_,i)=>dayText(i)?'<article><h3>Tag '+(i+1)+'</h3>'+dayText(i)+'</article>':'').join('');
   if(!answered.length&&!days){toast('Bitte zuerst eine eigene Antwort oder einen Tagebucheintrag ergänzen.');return;}
   function row(q){
@@ -127,10 +128,24 @@ function visitStep(id){
  for(const step of ['visitInput','visitPick','visitOutput'])$('#'+step).hidden=step!==id;
  $('#'+id+' h2').focus();
 }
+function visitOrder(){
+ const chosen=data.priority.map(id=>QUESTIONS.find(q=>q.id===id)).filter(Boolean);
+ $('#visitCount').textContent=chosen.length+' von 3 Beispielen ausgewählt.';
+ $('#visitOrder').innerHTML=chosen.length?'<h3>Reihenfolge im Ausdruck</h3><ol>'+chosen.map((q,i)=>'<li>'+esc(q.q)+(i?' <button class="subtle" type="button" data-earlier="'+q.id+'" aria-label="Beispiel '+(i+1)+' eine Position nach oben">Nach oben</button>':'')+'</li>').join('')+'</ol>':'';
+}
+$('#visitOrder').onclick=e=>{
+ const id=Number(e.target.dataset.earlier),i=data.priority.indexOf(id);
+ if(i<1)return;
+ [data.priority[i-1],data.priority[i]]=[data.priority[i],data.priority[i-1]];
+ persist();visitOrder();
+ const focus=$('#visitOrder button[data-earlier="'+id+'"]')||$('#visitList input[data-priority="'+id+'"]');
+ focus?.focus();
+ $('#visitCount').textContent='Beispiel auf Position '+i+' verschoben.';
+};
 function visitPick(){
  const rows=QUESTIONS.filter(q=>data.answers[q.id]?.trim()||Object.values(data.details[q.id]||{}).some(v=>v.trim()));
  $('#visitList').innerHTML=rows.map(q=>'<p><label><input type="checkbox" data-priority="'+q.id+'" '+(data.priority.includes(q.id)?'checked':'')+'> '+esc(q.q)+'</label><br>'+esc(data.answers[q.id]||Object.values(data.details[q.id]).find(v=>v.trim())||'')+'</p>').join('')||'<p>Bisher sind keine eigenen Beispiele eingetragen.</p>';
- visitStep('visitPick');
+ visitOrder();visitStep('visitPick');
 }
 $('#visitNext').onclick=visitPick;$('#visitEdit').onclick=visitPick;
 $('#visitBack').onclick=()=>{visitRead();visitStep('visitInput');};

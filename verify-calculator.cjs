@@ -44,3 +44,24 @@ ui=boot({},true);assert.match(ui.q('#saveStatus').textContent,/nicht verfügbar/
 for(const name of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html']){const html=fs.readFileSync('dist/'+name,'utf8');assert.match(html,/href="\.\/pflegegradrechner.html"/);assert.doesNotMatch(html,/__[A-Z_]+__/);}
 console.log('PASS: 64 criteria, every module/grade boundary, 0/100 points, no double-counting of modules 2/3, two full scenarios, therapy frequency conversion and rounding, tube feeding, continence exclusions, incomplete/invalid input, duration/special notes, opt-in persistence, reload, reset, print, storage failure and all navigation links.');
 module.exports={boot,blank,data,E};
+
+// Independently calculated totals: mobility 10, self-care 10, daily life 7.5 or 3.75.
+{
+ const session=require('./calculator-session.js');
+ const draft=blank();
+ for(const key of ['1.1','1.2','1.3','1.4'])draft[key]={choice:'3'};
+ draft['4.1']={choice:'3'};
+ draft['6.1']={choice:'3'};
+ draft['6.2']={choice:'1'};
+ const calculate=()=>E.calculate(data,draft);
+ assert.deepEqual([calculate().total,calculate().grade],[27.5,2]);
+ draft['6.2'].choice='0';
+ assert.deepEqual([calculate().total,calculate().grade],[23.75,1]);
+ draft['6.2']={choice:'1',uncertain:true};
+ assert.equal(calculate().grade,null);
+ const input={answers:draft,settings:{duration:'yes',special:'no'},step:7};
+ const restored=session.read(data,JSON.parse(JSON.stringify(session.backup(data,input))));
+ assert.deepEqual(restored,input);
+ delete restored.answers['6.2'].uncertain;
+ assert.equal(E.calculate(data,restored.answers).grade,2);
+}
