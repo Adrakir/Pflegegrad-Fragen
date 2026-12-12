@@ -1,6 +1,6 @@
 # Qualitätsprüfung
 
-`python3 build.py` erstellt alle sieben Seiten und die öffentliche Offline-Auswahl.
+`python3 build.py` erstellt alle acht Seiten und die öffentliche Offline-Auswahl.
 `python3 check-sources.py` prüft lokale Dateien, Sprungziele, doppelte IDs und das Quellenverzeichnis.
 Die `verify*.cjs`-Programme testen Berechnung, Beispieldaten, Eingabebehandlung, Sicherungen, Speicherfehler, Vorlesen und Offline-Grenzen.
 

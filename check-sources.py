@@ -7,7 +7,7 @@ from urllib.request import Request,urlopen
 from urllib.error import HTTPError,URLError
 from concurrent.futures import ThreadPoolExecutor
 R=Path(__file__).parent
-PAGES=['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html']
+PAGES=['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html']
 class Page(HTMLParser):
  def __init__(self,text):super().__init__();self.ids=[];self.links=[];self.assets=[];self.feed(text)
  def handle_starttag(self,tag,attrs):

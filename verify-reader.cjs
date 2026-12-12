@@ -41,7 +41,7 @@ const fallback={module:{exports:{}},Intl:{}};vm.runInNewContext(fs.readFileSync(
 for(const text of ['Version 2026.10.27.1 bleibt vollständig. Danach geht es weiter.', 'Ein Satz! „Ein zweiter Satz?“ Ja.', '131,00 Euro. Noch 94,40 Euro.'])assert.equal(older.speechChunks(text).join(' '),text);
 // Every public section is retained in full after pronunciation normalization.
 for(const record of require('./app-public.json').records){const full=R.spokenText(record.title+'. '+record.text);assert.equal(R.speechChunks(full).join(' '),full,record.id);assert.equal(older.speechChunks(full).join(' '),full,record.id+' without Segmenter');}
-for(const page of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html']){const html=fs.readFileSync(page,'utf8');assert.ok(html.indexOf('<script src="./care-reader.js')<html.indexOf('<script src="./app-access.js'));}
+for(const page of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html']){const html=fs.readFileSync(page,'utf8');assert.ok(html.indexOf('<script src="./care-reader.js')<html.indexOf('<script src="./app-access.js'));}
 assert.equal(fs.readFileSync('care-reader.js','utf8'),fs.readFileSync('dist/care-reader.js','utf8'));
 assert.equal(R.spokenText('Text [2, 3] und [NI] mit GdB.'),'Text und mit Grad der Behinderung.');
 // Voice preferences contain only chosen voice/rate, never text or private entries.

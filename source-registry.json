@@ -109,6 +109,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://md-bund.de/richtlinien-publikationen/pflegeversicherung/pflegebegutachtung-rechtliche-grundlagen.html",
+      "pages": [
+        "kinderfall.html"
+      ],
+      "lastContentReview": "2026-12-12",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://md-bund.de/themen/pflegebeduerftigkeit-und-pflegebegutachtung/begutachtungs-richtlinien.html",
       "pages": [
         "fallbeispiel.html"
@@ -562,18 +570,20 @@
     {
       "url": "https://www.gesetze-im-internet.de/sgb_11/__14.html",
       "pages": [
-        "fallbeispiel.html"
+        "fallbeispiel.html",
+        "kinderfall.html"
       ],
-      "lastContentReview": "2026-10-24",
+      "lastContentReview": "2026-12-12",
       "reviewAfterDays": 90
     },
     {
       "url": "https://www.gesetze-im-internet.de/sgb_11/__15.html",
       "pages": [
         "index.html",
-        "pflegegradrechner.html"
+        "pflegegradrechner.html",
+        "kinderfall.html"
       ],
-      "lastContentReview": "2026-10-24",
+      "lastContentReview": "2026-12-12",
       "reviewAfterDays": 90
     },
     {
@@ -587,9 +597,10 @@
     {
       "url": "https://www.gesetze-im-internet.de/sgb_11/__33.html",
       "pages": [
-        "index.html"
+        "index.html",
+        "kinderfall.html"
       ],
-      "lastContentReview": "2026-10-24",
+      "lastContentReview": "2026-12-12",
       "reviewAfterDays": 90
     },
     {

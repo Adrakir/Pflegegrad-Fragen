@@ -25,6 +25,6 @@ def walk(value,page,date):
  elif isinstance(value,str):add(value,page,date)
 for f,date in [('care-benefits.json','2026-10-24'),('billing-data.json','2026-10-26'),('online-applications.json','2026-10-26')]:walk(json.loads((R/f).read_text()),f,date)
 for s in json.loads((R/'gdb-data.json').read_text())['sources']:add(s['url'],'gdb.html',s['checked'])
-for page,date in [('index.html','2026-10-24'),('fallbeispiel.html','2026-10-24'),('pflegegradrechner.html','2026-10-24'),('abrechnung.html','2026-10-26'),('gdb.html','2026-10-27')]:
+for page,date in [('index.html','2026-10-24'),('fallbeispiel.html','2026-10-24'),('pflegegradrechner.html','2026-10-24'),('abrechnung.html','2026-10-26'),('gdb.html','2026-10-27'),('kinderfall.html','2026-12-12')]:
  parser=Links(page,date);parser.feed((R/page).read_text())
 (R/'source-registry.json').write_text(json.dumps({'schema':1,'note':'Technische Erreichbarkeit ist keine inhaltliche Freigabe. Prüfdatum bezeichnet die letzte inhaltliche Prüfung.','sources':sorted(records.values(),key=lambda x:x['url'])},ensure_ascii=False,indent=2)+'\n')
