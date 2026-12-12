@@ -1,0 +1,1418 @@
+{
+  "criteria": [
+    {
+      "id": "1.1",
+      "label": "Im Bett die Position wechseln",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Dreht sich im Bett selbst."
+    },
+    {
+      "id": "1.2",
+      "label": "Sicher sitzen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Sitzt ohne Hilfsperson sicher."
+    },
+    {
+      "id": "1.3",
+      "label": "Aufstehen und sich umsetzen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Steht selbst auf und setzt sich um."
+    },
+    {
+      "id": "1.4",
+      "label": "Sich in der Wohnung bewegen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Geht in der Wohnung selbstständig."
+    },
+    {
+      "id": "1.5",
+      "label": "Treppen zwischen zwei Etagen bewältigen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Steigt die Treppe selbstständig; keine motorische Hilfe."
+    },
+    {
+      "id": "2.1",
+      "label": "Vertraute Menschen erkennen",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Erkennt Eltern und vertraute Lehrkräfte."
+    },
+    {
+      "id": "2.2",
+      "label": "Sich örtlich orientieren",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Kennt Wohnung und vertraute Schulräume."
+    },
+    {
+      "id": "2.3",
+      "label": "Sich zeitlich orientieren",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Orientiert sich zeitlich entsprechend seinem Alter; ein Bildplan dient der Ablaufführung."
+    },
+    {
+      "id": "2.4",
+      "label": "Wichtige Ereignisse im Gedächtnis behalten",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Erinnert sich an wichtige persönliche Ereignisse; Planungsschwierigkeiten separat."
+    },
+    {
+      "id": "2.5",
+      "label": "Mehrere Handlungsschritte steuern",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "2",
+      "reason": "Mehrschrittige Routinen nur mit wiederholtem Strukturieren steuerbar."
+    },
+    {
+      "id": "2.6",
+      "label": "Alltagsentscheidungen treffen",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "1",
+      "reason": "Bei Änderungen braucht er Hilfe bei einer Auswahl, in vertrauten Situationen entscheidet er selbst."
+    },
+    {
+      "id": "2.7",
+      "label": "Informationen und Zusammenhänge verstehen",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Versteht in Ruhe einfache Zusammenhänge; Störgeräusche werden bei Aufforderungen separat betrachtet."
+    },
+    {
+      "id": "2.8",
+      "label": "Gefahren erkennen",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "2",
+      "reason": "Im Straßenverkehr schätzt er Risiken im Modell nicht verlässlich ein; kurze Hinweise allein reichen nicht immer."
+    },
+    {
+      "id": "2.9",
+      "label": "Grundbedürfnisse mitteilen",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Teilt Hunger, Durst und Bedürfnisse in ruhiger Umgebung mit."
+    },
+    {
+      "id": "2.10",
+      "label": "Aufforderungen verstehen",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "1",
+      "reason": "In ruhiger Umgebung versteht er Aufforderungen; bei Störgeräuschen muss ein Erwachsener einzelne Hinweise wiederholen."
+    },
+    {
+      "id": "2.11",
+      "label": "Sich an Gesprächen beteiligen",
+      "kind": "cognition",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Beteiligt sich in ruhiger Umgebung am Gespräch, spricht über Interessen; keine zusätzliche Einschränkung im Rechenmodell."
+    },
+    {
+      "id": "3.1",
+      "label": "Unruhe mit Bewegungsdrang",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "3.2",
+      "label": "Nächtliche Unruhe",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "3",
+      "reason": "Drei Nächte je Woche im Muster mit notwendiger Intervention; reine Einschlafbegleitung ist nicht mitgerechnet."
+    },
+    {
+      "id": "3.3",
+      "label": "Sich selbst verletzen",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "3.4",
+      "label": "Dinge beschädigen",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "3.5",
+      "label": "Körperlich gegen andere vorgehen",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "3.6",
+      "label": "Andere beschimpfen oder bedrohen",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "3.7",
+      "label": "Auffälliges Rufen oder andere Lautäußerungen",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "3.8",
+      "label": "Notwendige Unterstützung abwehren",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "3.9",
+      "label": "Wahnvorstellungen",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "3.10",
+      "label": "Ausgeprägte Ängste",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "5",
+      "reason": "Tägliche Angstreaktionen mit konkreter Beruhigung, auch an ruhigen Tagen."
+    },
+    {
+      "id": "3.11",
+      "label": "Antriebslosigkeit bei depressiver Stimmung",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "3.12",
+      "label": "Im sozialen Kontakt unangemessen handeln",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "3.13",
+      "label": "Andere pflegerelevante unangemessene Handlungen",
+      "kind": "behavior",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Im Modell tritt diese Verhaltensweise nicht mit eigenständigem personellem Interventionsbedarf auf."
+    },
+    {
+      "id": "4.1",
+      "label": "Den vorderen Oberkörper waschen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Wäscht den vorderen Oberkörper selbstständig, wenn diese isolierte Verrichtung anfällt."
+    },
+    {
+      "id": "4.2",
+      "label": "Kopf, Haare und Zähne pflegen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "1",
+      "reason": "Er braucht Erinnerung an Zahnpflege; die Verrichtung erledigt er selbst."
+    },
+    {
+      "id": "4.3",
+      "label": "Den Intimbereich waschen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Intimpflege selbstständig."
+    },
+    {
+      "id": "4.4",
+      "label": "Duschen oder baden und Haare waschen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "1",
+      "reason": "Anstoß zum Duschen oder Haarewaschen, danach selbstständige Durchführung."
+    },
+    {
+      "id": "4.5",
+      "label": "Den Oberkörper an- und auskleiden",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "1",
+      "reason": "Notwendiger Impuls für Beginn und Fortführung der Ankleide des Oberkörpers."
+    },
+    {
+      "id": "4.6",
+      "label": "Den Unterkörper an- und auskleiden",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "1",
+      "reason": "Notwendiger Impuls für Hose und Unterwäsche; zieht sie selbst an."
+    },
+    {
+      "id": "4.7",
+      "label": "Essen mundgerecht vorbereiten und Getränke eingießen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Kann einfache mundgerechte Vorbereitung und Eingießen selbst durchführen."
+    },
+    {
+      "id": "4.8",
+      "label": "Essen aufnehmen",
+      "kind": "independence",
+      "factor": 3,
+      "choice": "1",
+      "reason": "Krankheitsbedingt notwendige Aufforderung zum Essen, selbstständige Aufnahme; Faktor 3."
+    },
+    {
+      "id": "4.9",
+      "label": "Trinken",
+      "kind": "independence",
+      "factor": 2,
+      "choice": "1",
+      "reason": "Krankheitsbedingt notwendige Erinnerung ans Trinken, selbstständiges Trinken; Faktor 2."
+    },
+    {
+      "id": "4.10",
+      "label": "Toilette oder Toilettenstuhl benutzen",
+      "kind": "independence",
+      "factor": 2,
+      "choice": "0",
+      "reason": "Benutzt die Toilette ohne personelle Hilfe."
+    },
+    {
+      "id": "4.11",
+      "label": "Harninkontinenz, Dauerkatheter oder Urostoma versorgen",
+      "kind": "continence",
+      "factor": 1,
+      "choice": "na",
+      "reason": "Keine Harninkontinenz oder entsprechende Versorgung angenommen."
+    },
+    {
+      "id": "4.12",
+      "label": "Stuhlinkontinenz oder Darmstoma versorgen",
+      "kind": "continence",
+      "factor": 1,
+      "choice": "na",
+      "reason": "Keine Stuhlinkontinenz oder entsprechende Versorgung angenommen."
+    },
+    {
+      "id": "4.13",
+      "label": "Ernährung über Sonde oder venösen Zugang",
+      "kind": "tube",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Orale Ernährung, keine Sonde oder venöse Ernährung."
+    },
+    {
+      "id": "5.1",
+      "label": "Medikamente handhaben",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.2",
+      "label": "Spritzen oder subkutane Infusionen",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.3",
+      "label": "Venöse Zugänge versorgen",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.4",
+      "label": "Absaugen oder Sauerstoff anwenden",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.5",
+      "label": "Verordnete Einreibungen, Wärme oder Kälte",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.6",
+      "label": "Körperwerte messen und richtig einordnen",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.7",
+      "label": "Körpernahe Hilfsmittel handhaben",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.8",
+      "label": "Verbände wechseln und chronische Wunden versorgen",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.9",
+      "label": "Stoma oder künstliche Körperöffnung pflegen",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.10",
+      "label": "Einmalkatheterisierung oder besondere Abführmethoden",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.11",
+      "label": "Verordnete Therapie zu Hause durchführen",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.12",
+      "label": "Zeit- und technikintensive Behandlung zu Hause",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.13",
+      "label": "Arzttermine mit notwendiger Begleitung wahrnehmen",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.14",
+      "label": "Andere Therapieeinrichtungen bis zu drei Stunden besuchen",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "help",
+      "reason": "Wöchentlich medizinisch notwendiger Termin, 90 Minuten inkl. Weg, mit über altersübliche Begleitung hinausgehender Hilfe."
+    },
+    {
+      "id": "5.15",
+      "label": "Andere Therapieeinrichtungen länger als drei Stunden besuchen",
+      "kind": "frequency",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine entsprechende ärztlich erforderliche Maßnahme mit personeller Hilfe im Modell."
+    },
+    {
+      "id": "5.16",
+      "label": "Medizinische Ernährungs- und Verhaltensregeln einhalten",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "0",
+      "reason": "Keine besonderen ärztlich angeordneten Ernährungs- oder Verhaltensvorschriften angenommen."
+    },
+    {
+      "id": "6.1",
+      "label": "Tagesablauf gestalten und auf Änderungen reagieren",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "2",
+      "reason": "Tagesstruktur und Änderungen gelingen zumeist nur mit aktivem Organisieren durch vertraute Personen."
+    },
+    {
+      "id": "6.2",
+      "label": "Ruhen und schlafen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "2",
+      "reason": "Regelmäßige Einschlafunterstützung und zusätzliche nächtliche Intervention; Selbstregulation gelingt nur teilweise."
+    },
+    {
+      "id": "6.3",
+      "label": "Sich beschäftigen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "1",
+      "reason": "Beschäftigt sich gern selbst; beim Wechsel und Beginn nicht bevorzugter Aktivitäten braucht er einzelne Impulse."
+    },
+    {
+      "id": "6.4",
+      "label": "Zukünftige Vorhaben planen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "1",
+      "reason": "Bei zukünftigen Vorhaben braucht er kurze Unterstützung beim Planen."
+    },
+    {
+      "id": "6.5",
+      "label": "Mit anwesenden Menschen in Kontakt treten",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "0",
+      "reason": "In vertrauter Umgebung direkte Kontaktaufnahme selbstständig."
+    },
+    {
+      "id": "6.6",
+      "label": "Kontakte außerhalb des direkten Umfelds pflegen",
+      "kind": "independence",
+      "factor": 1,
+      "choice": "1",
+      "reason": "Kontakt außerhalb des direkten Umfelds nach einzelnen Impulsen möglich."
+    }
+  ],
+  "answers": {
+    "1.1": {
+      "choice": "0"
+    },
+    "1.2": {
+      "choice": "0"
+    },
+    "1.3": {
+      "choice": "0"
+    },
+    "1.4": {
+      "choice": "0"
+    },
+    "1.5": {
+      "choice": "0"
+    },
+    "2.1": {
+      "choice": "0"
+    },
+    "2.2": {
+      "choice": "0"
+    },
+    "2.3": {
+      "choice": "0"
+    },
+    "2.4": {
+      "choice": "0"
+    },
+    "2.5": {
+      "choice": "2"
+    },
+    "2.6": {
+      "choice": "1"
+    },
+    "2.7": {
+      "choice": "0"
+    },
+    "2.8": {
+      "choice": "2"
+    },
+    "2.9": {
+      "choice": "0"
+    },
+    "2.10": {
+      "choice": "1"
+    },
+    "2.11": {
+      "choice": "0"
+    },
+    "3.1": {
+      "choice": "0"
+    },
+    "3.2": {
+      "choice": "3"
+    },
+    "3.3": {
+      "choice": "0"
+    },
+    "3.4": {
+      "choice": "0"
+    },
+    "3.5": {
+      "choice": "0"
+    },
+    "3.6": {
+      "choice": "0"
+    },
+    "3.7": {
+      "choice": "0"
+    },
+    "3.8": {
+      "choice": "0"
+    },
+    "3.9": {
+      "choice": "0"
+    },
+    "3.10": {
+      "choice": "5"
+    },
+    "3.11": {
+      "choice": "0"
+    },
+    "3.12": {
+      "choice": "0"
+    },
+    "3.13": {
+      "choice": "0"
+    },
+    "4.1": {
+      "choice": "0"
+    },
+    "4.2": {
+      "choice": "1"
+    },
+    "4.3": {
+      "choice": "0"
+    },
+    "4.4": {
+      "choice": "1"
+    },
+    "4.5": {
+      "choice": "1"
+    },
+    "4.6": {
+      "choice": "1"
+    },
+    "4.7": {
+      "choice": "0"
+    },
+    "4.8": {
+      "choice": "1"
+    },
+    "4.9": {
+      "choice": "1"
+    },
+    "4.10": {
+      "choice": "0"
+    },
+    "4.11": {
+      "choice": "na"
+    },
+    "4.12": {
+      "choice": "na"
+    },
+    "4.13": {
+      "choice": "0"
+    },
+    "5.1": {
+      "choice": "0"
+    },
+    "5.2": {
+      "choice": "0"
+    },
+    "5.3": {
+      "choice": "0"
+    },
+    "5.4": {
+      "choice": "0"
+    },
+    "5.5": {
+      "choice": "0"
+    },
+    "5.6": {
+      "choice": "0"
+    },
+    "5.7": {
+      "choice": "0"
+    },
+    "5.8": {
+      "choice": "0"
+    },
+    "5.9": {
+      "choice": "0"
+    },
+    "5.10": {
+      "choice": "0"
+    },
+    "5.11": {
+      "choice": "0"
+    },
+    "5.12": {
+      "choice": "0"
+    },
+    "5.13": {
+      "choice": "0"
+    },
+    "5.14": {
+      "choice": "help",
+      "count": "1",
+      "unit": "week"
+    },
+    "5.15": {
+      "choice": "0"
+    },
+    "5.16": {
+      "choice": "0"
+    },
+    "6.1": {
+      "choice": "2"
+    },
+    "6.2": {
+      "choice": "2"
+    },
+    "6.3": {
+      "choice": "1"
+    },
+    "6.4": {
+      "choice": "1"
+    },
+    "6.5": {
+      "choice": "0"
+    },
+    "6.6": {
+      "choice": "1"
+    }
+  },
+  "weeks": [
+    [
+      [
+        "Montag",
+        "Schultag mit Geräuschen und Übergängen",
+        [
+          [
+            "06:45",
+            "Aufstehen, Anziehen (M4/6)",
+            "Bleibt nach dem Aufstehen bei einem Spielzeug stehen. Mutter zeigt die Abfolge auf einem Bildplan und gibt zwei kurze Impulse. Hose und Pullover zieht er selbst an.",
+            8,
+            0
+          ],
+          [
+            "07:10",
+            "Zähne, Frühstück (M4/2)",
+            "Bei laufendem Radio reagiert er nicht auf die Aufforderung. Vater schaltet es aus, wiederholt einzeln: Zähne putzen, dann frühstücken. Er putzt selbst; zwei Trinkimpulse.",
+            7,
+            0
+          ],
+          [
+            "07:40",
+            "Schulübergang (M3)",
+            "Weint beim Abschied, klammert sich fest. Vater beruhigt ihn und übergibt ihn an die vertraute Schulbegleitung. Danach gelingt der Abschied.",
+            12,
+            0
+          ],
+          [
+            "14:10",
+            "Nach Schule (M2/6)",
+            "Im Gespräch bei Küchenlärm verliert er den Faden. Mutter geht mit ihm in Ruhebereich, erklärt einzeln die nächsten Schritte. Er entscheidet sich für Modellbau.",
+            10,
+            0
+          ],
+          [
+            "19:15",
+            "Duschen, Kleidung (M4)",
+            "Erinnerung zum Duschen und Haarewaschen, dann an frische Kleidung. Er wäscht und kleidet sich selbst.",
+            6,
+            0
+          ],
+          [
+            "20:30",
+            "Einschlafen (M3/6)",
+            "Fragt besorgt, ob Mutter bleibt. Sie beruhigt ihn, danach genügt Anwesenheit bis zum Einschlafen.",
+            8,
+            25
+          ],
+          [
+            "02:20 Di",
+            "Nächtliches Erwachen (M3/6)",
+            "Ruft nach Vater, kann nicht allein zur Ruhe kommen. Vater orientiert und beruhigt ihn. Danach schläft er wieder.",
+            15,
+            10
+          ]
+        ]
+      ],
+      [
+        "Dienstag",
+        "Therapie und veränderter Freizeitplan",
+        [
+          [
+            "06:50",
+            "Morgenroutine (M4/6)",
+            "Bildplan gemeinsam angesehen; erinnert an Kleidung und Zähne. Er führt die Schritte selbst aus.",
+            7,
+            0
+          ],
+          [
+            "07:20",
+            "Essen und Trinken (M4)",
+            "Isst selbstständig, trinkt nach gezielter Erinnerung. Mutter wiederholt beim Anziehen den letzten Schritt.",
+            4,
+            0
+          ],
+          [
+            "07:45",
+            "Abschied (M3)",
+            "Er zittert und weint beim Übergang. Vertraute Person spricht ruhig, bleibt bis zur Übergabe.",
+            10,
+            0
+          ],
+          [
+            "15:00",
+            "Therapie (M5)",
+            "Erfundener regelmäßiger medizinisch notwendiger Termin. Vater begleitet und erklärt den Ablauf; 90 Minuten Gesamtzeit inkl. Weg, darin beispielhaft 15 Minuten aktive persönliche Hilfe. Warte- und Fahrzeit nicht als aktive Pflege addiert.",
+            15,
+            0
+          ],
+          [
+            "16:30",
+            "Planänderung (M3/6)",
+            "Besuch entfällt. Weint, kann keine Alternative wählen. Vater nimmt Anforderungen zurück und bietet zwei Möglichkeiten. Er entscheidet sich für Bausteine.",
+            12,
+            0
+          ],
+          [
+            "19:20",
+            "Körperpflege (M4)",
+            "Mutter zeigt auf die Zahnbürste und erinnert an Abschluss. Er putzt allein.",
+            4,
+            0
+          ],
+          [
+            "20:35",
+            "Einschlafen (M3/6)",
+            "Angst vor Trennung, Vater beruhigt und bleibt danach ruhig anwesend. Nacht ohne Hilfe.",
+            8,
+            20
+          ]
+        ]
+      ],
+      [
+        "Mittwoch",
+        "Überforderung in einer lauten Umgebung",
+        [
+          [
+            "06:45",
+            "Morgenroutine (M4/6)",
+            "Nach müder Phase unterbricht er das Anziehen. Mutter lenkt zurück, zeigt Kleidung. Er zieht sie selbst an und putzt nach Erinnerung die Zähne.",
+            9,
+            0
+          ],
+          [
+            "07:15",
+            "Frühstück (M2/4)",
+            "Versteht eine mehrteilige Bitte bei Geschirrklappern nicht vollständig. Vater formuliert einzeln; er isst und trinkt nach Impuls.",
+            6,
+            0
+          ],
+          [
+            "07:40",
+            "Schulweg (M3)",
+            "Vor Abschied starke Unruhe, weint. Vater hilft durch vorher bekannte Übergabereihenfolge. Schulbegleitung übernimmt.",
+            11,
+            0
+          ],
+          [
+            "14:30",
+            "Rückzug (M2/6)",
+            "Nach lautem Schultag antwortet er kaum. Mutter begleitet in ein ruhiges Zimmer; später gibt er selbst an, was er möchte.",
+            12,
+            0
+          ],
+          [
+            "18:30",
+            "Abendessen (M4)",
+            "Er vergisst beim Spiel zu essen. Mutter erinnert ihn zweimal; er isst und trinkt selbst.",
+            5,
+            0
+          ],
+          [
+            "20:25",
+            "Einschlafen (M3/6)",
+            "Er braucht Zusicherung, dass die Bezugsperson erreichbar bleibt. Nach Beruhigung genügt Anwesenheit.",
+            9,
+            25
+          ],
+          [
+            "01:40 Do",
+            "Nächtliches Erwachen (M3/6)",
+            "Wacht auf, ruft und weint. Mutter beruhigt, danach bleibt sie noch kurz sitzen. Er schläft wieder ein.",
+            12,
+            8
+          ]
+        ]
+      ],
+      [
+        "Donnerstag",
+        "Ein ruhiger, strukturierter Schultag",
+        [
+          [
+            "06:50",
+            "Anziehen und Zähne (M4/6)",
+            "Er beginnt nach einer kurzen Erinnerung, erledigt Ankleiden und Zähneputzen selbst.",
+            4,
+            0
+          ],
+          [
+            "07:20",
+            "Frühstück (M4)",
+            "Isst selbst; trinkt nach einem kurzen Hinweis.",
+            2,
+            0
+          ],
+          [
+            "07:45",
+            "Übergang (M3)",
+            "Verunsichert beim Abschied, fragt mehrfach nach der Abholzeit. Vater zeigt Uhrzeit und beruhigt; Übergabe gelingt.",
+            6,
+            0
+          ],
+          [
+            "15:30",
+            "Freizeit (M6)",
+            "Baut selbstständig Modelle, Bezugsperson erreichbar. Keine aktive Hilfe während des Spiels.",
+            0,
+            0
+          ],
+          [
+            "19:15",
+            "Duschen (M4)",
+            "Ein Impuls zum Beginn, Erinnerung an Haarewaschen. Alle Waschschritte selbst.",
+            3,
+            0
+          ],
+          [
+            "20:30",
+            "Schlaf (M3/6)",
+            "Äußert Trennungsangst, Mutter beruhigt kurz; bleibt dann leise anwesend. Nacht ohne Hilfe.",
+            5,
+            15
+          ]
+        ]
+      ],
+      [
+        "Freitag",
+        "Einkaufen und viele gleichzeitige Reize",
+        [
+          [
+            "06:50",
+            "Morgenroutine (M4/6)",
+            "Er braucht einzelne Hinweise für Anziehen, Zähne und Frühstück. Trinkt nach Hinweis, motorisch selbstständig.",
+            9,
+            0
+          ],
+          [
+            "07:45",
+            "Schulübergang (M3)",
+            "Weint beim Abschied; Vater beruhigt und begleitet bis zur Übergabe.",
+            9,
+            0
+          ],
+          [
+            "15:30",
+            "Einkaufen (M2/3/6)",
+            "Viele Stimmen und Geräusche; er versteht die Aufforderung nicht, wird unruhig und weint. Mutter geht mit ihm zur ruhigeren Stelle, erklärt nur den nächsten Schritt. Er kann wieder mitgehen.",
+            18,
+            0
+          ],
+          [
+            "18:15",
+            "Abendessen (M4)",
+            "Mutter erinnert daran, mit dem Essen zu beginnen und zu trinken; er erledigt beides selbst.",
+            4,
+            0
+          ],
+          [
+            "20:40",
+            "Einschlafen (M3/6)",
+            "Sorgt sich um den nächsten Tag und um Trennung. Vater beruhigt und bleibt im Zimmer. Nacht ohne Hilfe.",
+            10,
+            30
+          ]
+        ]
+      ],
+      [
+        "Samstag",
+        "Guter Tag mit stabiler Struktur",
+        [
+          [
+            "08:30",
+            "Morgenpflege (M4/6)",
+            "Nach kurzer Erinnerung zieht er sich an, putzt Zähne selbst. Trinkt beim Frühstück nach einem Hinweis.",
+            5,
+            0
+          ],
+          [
+            "10:00",
+            "Raumwechsel (M3)",
+            "Mutter kündigt an, kurz in ein anderes Zimmer zu gehen. Er wird ängstlich und ruft; sie erklärt und beruhigt ihn. Danach kann er weiterbauen.",
+            6,
+            0
+          ],
+          [
+            "11:00",
+            "Freizeit (M6)",
+            "Wählt Spiel selbst, baut konzentriert. Vertraute Person erreichbar; kein aktives Eingreifen.",
+            0,
+            0
+          ],
+          [
+            "18:00",
+            "Essen (M4)",
+            "Er isst selbstständig, erinnert sich diesmal selbst ans Trinken.",
+            0,
+            0
+          ],
+          [
+            "19:20",
+            "Duschen (M4)",
+            "Nach Aufforderung selbst gewaschen, erinnert an frische Kleidung.",
+            3,
+            0
+          ],
+          [
+            "20:30",
+            "Schlaf (M3/6)",
+            "Kurze Beruhigung bei Trennungssorge, dann ruhige Anwesenheit. Nacht ohne Intervention.",
+            5,
+            15
+          ]
+        ]
+      ],
+      [
+        "Sonntag",
+        "Belastender Tag durch unerwarteten Besuch",
+        [
+          [
+            "08:40",
+            "Morgenroutine (M4/6)",
+            "Mehrfache kurze Impulse für Kleidung und Zähne; er führt die Handlungen selbst aus. Erinnerung beim Trinken.",
+            9,
+            0
+          ],
+          [
+            "11:30",
+            "Planung (M6)",
+            "Kann zwischen zwei Aktivitäten zunächst nicht wählen. Vater erklärt nacheinander, er entscheidet sich dann fürs Spielen.",
+            6,
+            0
+          ],
+          [
+            "16:45",
+            "Besuch (M2/3/6)",
+            "Mehrere Personen sprechen gleichzeitig. Er hält sich die Ohren zu, weint und zieht sich zurück. Mutter beendet die Anforderungen, begleitet in Ruhebereich und beruhigt ihn. Danach wählt er eine Beschäftigung.",
+            18,
+            0
+          ],
+          [
+            "18:15",
+            "Essen (M4)",
+            "Bei Gesprächen am Tisch braucht er einmalige klare Aufforderung zum Essen, zwei Trinkimpulse. Isst und trinkt selbst.",
+            5,
+            0
+          ],
+          [
+            "19:30",
+            "Abendpflege (M4)",
+            "Vater wiederholt kurze Anweisung zum Zähneputzen. Er putzt selbst.",
+            4,
+            0
+          ],
+          [
+            "20:40",
+            "Einschlafen (M3/6)",
+            "Fragt wiederholt nach Anwesenheit der Mutter; sie beruhigt ihn und bleibt danach im Raum.",
+            12,
+            35
+          ],
+          [
+            "03:10 Mo",
+            "Nächtliches Erwachen (M3/6)",
+            "Er ruft, ist verängstigt und braucht aktive Beruhigung. Mutter bleibt danach noch kurz bei ihm. Er schläft wieder.",
+            14,
+            10
+          ]
+        ]
+      ]
+    ],
+    [
+      [
+        "Montag",
+        "Wechselnde Unterrichtsräume",
+        [
+          [
+            "06:45",
+            "M4/6",
+            "Leon sitzt vor dem Kleiderschrank und sortiert Spielteile. Mutter zeigt den Bildplan und erinnert an Hose, Pullover und Zähne. Er führt alles selbst aus.",
+            10,
+            0
+          ],
+          [
+            "07:15",
+            "M4",
+            "Beim Frühstück wird er zweimal ans Trinken erinnert; isst selbst.",
+            4,
+            0
+          ],
+          [
+            "07:40",
+            "M3",
+            "Beim Abschied weint er angesichts eines angekündigten Raumwechsels. Vater erklärt die Übergabe und beruhigt ihn.",
+            12,
+            0
+          ],
+          [
+            "14:20",
+            "M2/6",
+            "Leon kann mehrere mündliche Informationen nicht wiedergeben. Mutter erklärt einzeln in ruhiger Umgebung; danach benennt er selbst den nächsten Schritt.",
+            10,
+            0
+          ],
+          [
+            "18:30",
+            "M4",
+            "Erinnerung an Essen und Trinken; Leon benutzt Besteck selbst.",
+            4,
+            0
+          ],
+          [
+            "20:30",
+            "M3/6",
+            "Fragt wiederholt, ob Mutter bleibt. Sie beruhigt ihn und bleibt danach ruhig anwesend.",
+            9,
+            24
+          ],
+          [
+            "02:15 Di",
+            "M3/6",
+            "Wacht auf, ruft; Vater beruhigt ihn, bleibt anschließend kurz sitzen.",
+            14,
+            8
+          ]
+        ]
+      ],
+      [
+        "Dienstag",
+        "Therapie und verständliche Ankündigungen",
+        [
+          [
+            "06:50",
+            "M4/6",
+            "Beginnt nach zwei Impulsen, die Ankleide- und Zahnpflegeschritte selbst auszuführen.",
+            7,
+            0
+          ],
+          [
+            "07:15",
+            "M4",
+            "Trinkt nach kurzer Erinnerung, isst selbstständig.",
+            2,
+            0
+          ],
+          [
+            "07:45",
+            "M3",
+            "Vater hilft bei Trennungsangst durch vertrauten Ablauf und aktives Beruhigen.",
+            9,
+            0
+          ],
+          [
+            "15:00",
+            "M5",
+            "Wöchentlicher medizinisch notwendiger Therapietermin im Modell: insgesamt 90 Minuten mit Weg; Vater gibt Orientierung und beruhigt, 14 Minuten aktive Hilfe.",
+            14,
+            0
+          ],
+          [
+            "17:30",
+            "M6",
+            "Wählt Modellbau selbst, braucht einen Impuls zum Wechsel zur Mahlzeit.",
+            4,
+            0
+          ],
+          [
+            "20:30",
+            "M3/6",
+            "Sorgt sich um die Trennung. Vater beruhigt und bleibt ruhig anwesend; Nacht ohne Intervention.",
+            8,
+            18
+          ]
+        ]
+      ],
+      [
+        "Mittwoch",
+        "Ruhiger Nachmittag",
+        [
+          [
+            "06:55",
+            "M4/6",
+            "Erinnerung an den Bildplan; Anziehen und Zahnpflege gelingen selbst.",
+            5,
+            0
+          ],
+          [
+            "07:20",
+            "M4",
+            "Isst selbst; trinkt nach einem Hinweis.",
+            2,
+            0
+          ],
+          [
+            "07:45",
+            "M3",
+            "Unsicherheit an der Schultür. Mutter erklärt Abholung und beruhigt ihn.",
+            6,
+            0
+          ],
+          [
+            "15:00",
+            "M6",
+            "Baut aus eigener Initiative ein Modell. Bezugsperson erreichbar, keine aktive Hilfe.",
+            0,
+            0
+          ],
+          [
+            "19:20",
+            "M4",
+            "Aufforderung zum Duschen und frischer Kleidung; wäscht selbst.",
+            4,
+            0
+          ],
+          [
+            "20:35",
+            "M3/6",
+            "Kurze Beruhigung vor dem Einschlafen. Nacht ohne Intervention.",
+            5,
+            16
+          ]
+        ]
+      ],
+      [
+        "Donnerstag",
+        "Lärm und missverständliche Aufforderungen",
+        [
+          [
+            "06:45",
+            "M4/2",
+            "Bei laufendem Radio bleibt er nach einer Aufforderung stehen. Vater schaltet es aus, nennt Schritte einzeln; er putzt und kleidet sich selbst.",
+            9,
+            0
+          ],
+          [
+            "07:15",
+            "M4",
+            "Trinken erst nach zwei Impulsen, Essen körperlich selbstständig.",
+            4,
+            0
+          ],
+          [
+            "07:40",
+            "M3",
+            "Er weint bei der Übergabe; vertraute Begleitung und kurze Erklärung helfen.",
+            11,
+            0
+          ],
+          [
+            "14:35",
+            "M2/6",
+            "Kommt reizbelastet nach Hause, kann keine Aktivität wählen. Mutter begleitet ins ruhige Zimmer und bietet zwei Alternativen.",
+            13,
+            0
+          ],
+          [
+            "19:15",
+            "M4",
+            "Erinnerung an Haarewaschen und Zähne; keine körperliche Übernahme.",
+            5,
+            0
+          ],
+          [
+            "20:40",
+            "M3/6",
+            "Aktive Beruhigung bei Trennungssorge, anschließend Anwesenheit.",
+            10,
+            25
+          ],
+          [
+            "01:55 Fr",
+            "M3/6",
+            "Wacht auf und weint; Mutter beruhigt und orientiert ihn, bleibt danach noch kurz bei ihm.",
+            13,
+            9
+          ]
+        ]
+      ],
+      [
+        "Freitag",
+        "Unerwartete Änderung am Nachmittag",
+        [
+          [
+            "06:50",
+            "M4/6",
+            "Vater zeigt Abfolge und erinnert an die Kleidung; der Junge putzt Zähne selbst.",
+            7,
+            0
+          ],
+          [
+            "07:20",
+            "M4",
+            "Frühstück nach Aufforderung, Trinken nach Hinweis.",
+            3,
+            0
+          ],
+          [
+            "07:45",
+            "M3",
+            "Trennungsangst; Vater beruhigt bis zur vertrauten Übergabe.",
+            9,
+            0
+          ],
+          [
+            "16:00",
+            "M3/6",
+            "Geplanter Ausflug entfällt. Leon weint und zieht sich zurück. Mutter nimmt Druck heraus, hilft bei Wahl einer Alternative.",
+            16,
+            0
+          ],
+          [
+            "18:45",
+            "M4",
+            "Er isst und trinkt nach kurzem Impuls selbst.",
+            3,
+            0
+          ],
+          [
+            "20:45",
+            "M3/6",
+            "Besorgte Fragen vor dem Einschlafen, beruhigende Begleitung; Nacht ohne Hilfe.",
+            8,
+            21
+          ]
+        ]
+      ],
+      [
+        "Samstag",
+        "Vertraute Wochenendroutinen",
+        [
+          [
+            "08:30",
+            "M4/6",
+            "Ein Bildplan-Impuls; Anziehen und Zahnpflege selbst.",
+            4,
+            0
+          ],
+          [
+            "10:15",
+            "M3",
+            "Wird ängstlich beim angekündigten Raumwechsel. Mutter erklärt, wo sie ist, und beruhigt.",
+            6,
+            0
+          ],
+          [
+            "11:00",
+            "M6",
+            "Wählt selbst Modellbau und spielt konzentriert; keine aktive Hilfe.",
+            0,
+            0
+          ],
+          [
+            "18:15",
+            "M4",
+            "Erinnert sich an Essen und Trinken selbst.",
+            0,
+            0
+          ],
+          [
+            "20:30",
+            "M3/6",
+            "Kurze aktive Beruhigung, anschließende Anwesenheit; keine nächtliche Intervention.",
+            5,
+            14
+          ]
+        ]
+      ],
+      [
+        "Sonntag",
+        "Familienbesuch und Wochenplanung",
+        [
+          [
+            "08:40",
+            "M4/6",
+            "Wiederholte Impulse und Bildplan für Ankleiden und Zahnpflege, selbst ausgeführt.",
+            8,
+            0
+          ],
+          [
+            "11:30",
+            "M6",
+            "Vater erklärt zwei mögliche Aktivitäten einzeln. Leon entscheidet danach selbst.",
+            5,
+            0
+          ],
+          [
+            "16:00",
+            "M2/3/6",
+            "Mehrere Gespräche führen zu Überlastung. Hält Ohren zu und weint. Mutter beendet Anforderungen, begleitet in ruhige Umgebung und beruhigt.",
+            19,
+            0
+          ],
+          [
+            "18:15",
+            "M4",
+            "Nach einmaliger Aufforderung isst er, trinkt nach zwei Hinweisen.",
+            5,
+            0
+          ],
+          [
+            "20:30",
+            "M3/6",
+            "Angst vor Montag und Trennung. Mutter beruhigt und bleibt ruhig anwesend.",
+            12,
+            30
+          ],
+          [
+            "03:00 Mo",
+            "M3/6",
+            "Wacht auf, ruft nach Vater. Aktive Beruhigung und danach kurze ruhige Anwesenheit.",
+            14,
+            10
+          ]
+        ]
+      ]
+    ]
+  ]
+}

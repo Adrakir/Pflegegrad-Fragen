@@ -103,7 +103,9 @@ print('Abrechnung Niedersachsen: fünf Leistungsarten, Nachbarschaftshilfe, sech
 runpy.run_path(str(root/'build-gdb.py'))
 for picture in (root/'assets').glob('kind-*.svg'):
  shutil.copy2(picture,root/'dist/assets'/picture.name)
-child=(root/'kinderfall-template.html').read_text().replace('__BASE_CSS__',base_css)
+leon_data={'modules':json.loads((root/'calculator-data.json').read_text())['modules'],'caseData':json.loads((root/'leon-case-data.json').read_text())}
+child=(root/'kinderfall-template.html').read_text().replace('__BASE_CSS__',base_css).replace('__LEON_DATA__',json.dumps(leon_data,ensure_ascii=False).replace('</','<\\/'))
+shutil.copy2(root/'leon-case.js',root/'dist/leon-case.js')
 (root/'kinderfall.html').write_text(child)
 (root/'dist/kinderfall.html').write_text(child)
 
