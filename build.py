@@ -101,6 +101,8 @@ shutil.copytree(root/'formulare',root/'dist/formulare',dirs_exist_ok=True)
 print('Abrechnung Niedersachsen: fünf Leistungsarten, Nachbarschaftshilfe, sechs PDF-Bögen und acht Kassenkontakte erstellt.')
 
 runpy.run_path(str(root/'build-gdb.py'))
+for picture in (root/'assets').glob('kind-*.svg'):
+ shutil.copy2(picture,root/'dist/assets'/picture.name)
 child=(root/'kinderfall-template.html').read_text().replace('__BASE_CSS__',base_css)
 (root/'kinderfall.html').write_text(child)
 (root/'dist/kinderfall.html').write_text(child)

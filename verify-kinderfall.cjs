@@ -16,10 +16,24 @@ assert.equal(0+Math.max(3.75,15)+20+5+11.25,51.25);
 assert.match(html,/Separates, vollständig fiktives Rechenmodell/);
 for(const page of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html'])assert.match(fs.readFileSync(page,'utf8'),/href="\.\/kinderfall\.html"/);
 const records=JSON.parse(fs.readFileSync('app-public.json')).records.filter(r=>r.group==='Fallbeispiel Kinder');
-assert.equal(records.length,9);
+assert.equal(records.length,10);
 assert.ok(records.every(r=>r.url.startsWith('./kinderfall.html#kind-')));
 assert.ok(records.every(r=>!r.text.includes('Checkliste zurücksetzen')));
 assert.match(fs.readFileSync('sw.js','utf8'),/"\.\/kinderfall\.html"/);
+for(const file of ['szene-1','szene-2','szene-3','szene-4','auditiv','punkte','woche']){
+ const name='assets/kind-'+file+'.svg';
+ assert.ok(html.includes('./'+name));
+ assert.ok(fs.existsSync(name)&&fs.existsSync('dist/'+name));
+ assert.ok(fs.readFileSync('sw.js','utf8').includes('./'+name));
+}
+for(const file of ['Pflegegrad_3_Illustrierte_Fallmappe_Leon.pdf','Pflegetagebuch_Kinderfall_Muster.pdf']){
+ const name='formulare/'+file;
+ assert.ok(html.includes('./'+name));
+ assert.ok(fs.readFileSync(name).subarray(0,5).toString()==='%PDF-');
+ assert.ok(fs.existsSync('dist/'+name));
+ assert.ok(fs.readFileSync('sw.js','utf8').includes('./'+name));
+}
+assert.ok(records.some(r=>r.url.endsWith('#kind-unterlagen')));
 const handlers={};const boxes=Array.from({length:7},()=>({checked:false,addEventListener(n,fn){this[n]=fn;}}));
 const progress={textContent:''};
 const els={kindPrint:{addEventListener(n,fn){handlers.print=fn;}},kindCheckReset:{addEventListener(n,fn){handlers.reset=fn;}},kindCheckProgress:progress};
