@@ -116,3 +116,5 @@ Zusätzliche Bildhilfen (`care-learning.js/css`): vier fiktive Situationen zum A
 ## Fallbeispiel Kinder
 
 [Ausführliches Kinderfallbeispiel](https://adrakir.github.io/Pflegegrad-Fragen/kinderfall.html): vollständig erfundene Erzählung mit sechs Begutachtungsmodulen, Tagebuch, Antrag, druckbarer Orientierung und nicht gespeicherter Checkliste. Keine Veröffentlichung privater Unterlagen, kein Kinder-Pflegegradrechner. Quelle: kinderfall-template.html; Build, Suche, Vorlesen und Offline-Lesen integriert.
+
+Das Kinderfallbeispiel enthält ein getrennt gekennzeichnetes fiktives Rechenmodell zu Pflegegrad 3 (51,25 gewichtete Punkte) mit Einzelkriterien, Umrechnung und amtlichen Quellen. Keine Prognose oder Übertragung auf reale Kinder.

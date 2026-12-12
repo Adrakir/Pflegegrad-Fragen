@@ -682,9 +682,18 @@
     {
       "url": "https://www.gesetze-im-internet.de/sgb_11/anlage_1.html",
       "pages": [
-        "fallbeispiel.html"
+        "fallbeispiel.html",
+        "kinderfall.html"
       ],
-      "lastContentReview": "2026-10-24",
+      "lastContentReview": "2026-12-12",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/sgb_11/anlage_2.html",
+      "pages": [
+        "kinderfall.html"
+      ],
+      "lastContentReview": "2026-12-12",
       "reviewAfterDays": 90
     },
     {
