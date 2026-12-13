@@ -31,3 +31,5 @@ Neue Seite und JSON-Quelle sind additiv; bestehende URLs, Datenbereiche, Rechner
 Das neue KI-generierte illustrative Teamfoto zeigt eine fiktive respektvolle Fallbesprechung (Datei assets/zentrum-team.webp). Bestehende Alltagshilfe-Illustrationen und Leon-Bilder werden für passende Themen wiederverwendet.
 
 Zusätzlich sind fünf lokal bearbeitbare Lernarbeitsblätter für Pflegepraxis, Therapie, Praxisanleitung, Angehörige und Selbstbestimmung vorhanden: fiktives Muster laden, bearbeiten, individuell drucken. Keine Übernahme in die vorhandenen persönlichen Datenbereiche. Drei neue KI-Fotos sind als fiktive Illustration gespeichert: `assets/zentrum-team.webp`, `assets/zentrum-praxis.webp`, `assets/zentrum-therapie.webp`.
+
+Ausbaustand: Neun individuell ausfüllbare Lernarbeitsblätter (alle Rollen außer der Dokumentenbibliothek, die eigene Filter und Auswahl bietet) sowie ein lokaler Budgetrest-Rechner mit selbst bestätigten Beträgen, ohne Anspruchsprüfung.
