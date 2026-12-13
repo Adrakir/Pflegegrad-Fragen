@@ -5,6 +5,7 @@ R=Path(__file__).parent
 d=json.loads((R/'akademie-data.json').read_text())
 th=runpy.run_path(str(R/'build-therapie.py'))
 vt=runpy.run_path(str(R/'build-vertiefung.py'))
+yw=runpy.run_path(str(R/'build-wegweiser.py'))
 questions=[line.split('\t') for line in (R/'akademie-quiz.tsv').read_text().splitlines() if line.strip()]
 assert len(questions)==33 and all(len(q)==6 for q in questions)
 d['quiz']=questions
@@ -22,6 +23,7 @@ rubric=''.join(f'<label>{e(label)}<select class="ak-score"><option value="0">0 Â
 html=(R/'akademie-template.html').read_text().replace('__BASE__',(R/'template.html').read_text().split('<style>',1)[1].split('</style>',1)[0]).replace('__ANATOMY__',''.join(an)).replace('__LESSONS__',''.join(less)).replace('__RUBRIC__',rubric).replace('__DATA__',json.dumps(d,ensure_ascii=False).replace('</','<\\/'))
 html=html.replace('__THERAPIE__',th['sections']).replace('__THERAPIE_DATA__',th['data']).replace('./therapie.css"',th['asset']('therapie.css')+'"').replace('./therapie.js"',th['asset']('therapie.js')+'"')
 html=html.replace('__VERTIEFUNG__',vt['sections']).replace('__VERTIEFUNG_DATA__',vt['data']).replace('./vertiefung.css"',vt['asset']('vertiefung.css')+'"').replace('./vertiefung.js"',vt['asset']('vertiefung.js')+'"')
+html=html.replace('__WEGWEISER__',yw['section']).replace('./wegweiser.css"',yw['asset']('wegweiser.css')+'"').replace('./wegweiser.js"',yw['asset']('wegweiser.js')+'"')
 for a in ['akademie.css','akademie.js']:
  html=html.replace('./'+a+'"','./'+a+'?v='+hashlib.sha256((R/a).read_bytes()).hexdigest()[:12]+'"')
  shutil.copy2(R/a,R/'dist'/a)

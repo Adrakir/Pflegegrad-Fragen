@@ -1,0 +1,4 @@
+(()=>{'use strict';const roles=[...document.querySelectorAll('.yw-role')],paths=[...document.querySelectorAll('.yw-path')];
+function select(id){roles.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.role===id)));paths.forEach(p=>p.hidden=p.dataset.path!==id);}
+roles.forEach(b=>b.onclick=()=>select(b.dataset.role));
+paths.forEach(p=>{const checks=[...p.querySelectorAll('.yw-done')];const update=()=>{const n=checks.filter(c=>c.checked).length;p.querySelector('.yw-status').textContent=n+' von '+checks.length+' Schritten markiert';p.querySelector('progress').value=n;checks.forEach(c=>c.closest('li').classList.toggle('yw-marked',c.checked));};checks.forEach(c=>c.onchange=update);p.querySelector('.yw-reset').onclick=()=>{checks.forEach(c=>c.checked=false);update();};update();});select('person');})();

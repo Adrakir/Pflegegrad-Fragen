@@ -75,6 +75,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://github.com/Adrakir/Pflegegrad-Fragen",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://github.com/Adrakir/Pflegegrad-Fragen/actions",
       "pages": [
         "pflegecampus.html"
