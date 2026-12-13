@@ -356,6 +356,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://www.aps-ev.de/handlungsempfehlung/258165/",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://www.arbeitsagentur.de/menschen-mit-behinderungen/spezielle-hilfe-und-unterstuetzung/gleichstellung",
       "pages": [
         "gdb.html"
@@ -563,6 +571,14 @@
         "billing-data.json"
       ],
       "lastContentReview": "2026-10-26",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.deutsche-alzheimer.de/fileadmin/Alz/pdf/empfehlungen/empfehlungen_selbstbestimmung.pdf",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
     },
     {
@@ -851,7 +867,23 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://www.gesundheitsinformation.de/menschen-mit-autismus-unterstuetzen.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://www.gesundheitsinformation.de/nicht-medikamentoese-behandlung-bei-parkinson-krankheit.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/schlaganfall-rehabilitation-und-rueckkehr-in-den-alltag.html",
       "pages": [
         "pflegeakademie.html"
       ],
