@@ -189,7 +189,7 @@ for page in PAGES:
  if page in ['index.html','pflegewissen.html','pflegecampus.html','pflegewerkstatt.html']:
   marker=re.search(r'<main[^>]*>',html)
   if marker:
-   card='<aside class="shared-next"><strong>Pflegeakademie</strong><p><a href="./pflegeakademie.html#anatomie">Visuelle Anatomie</a> · <a href="./pflegeakademie.html#unterricht">33 Unterrichtseinheiten</a> · <a href="./pflegeakademie.html#pruefung">Prüfungstraining</a> · <a href="./pflegeakademie.html#therapiewerkstatt">Therapie</a> · <a href="./pflegeakademie.html#komplexe-faelle">Komplexe Fälle</a> · <a href="./pflegeakademie.html#kommunikationstafel">Wünsche zeigen</a></p></aside>'
+   card='<aside class="shared-next"><strong>Pflegeakademie</strong><p><a href="./pflegeakademie.html#anatomie">Visuelle Anatomie</a> · <a href="./pflegeakademie.html#unterricht">33 Unterrichtseinheiten</a> · <a href="./pflegeakademie.html#pruefung">Prüfungstraining</a> · <a href="./pflegeakademie.html#therapiewerkstatt">Therapie</a> · <a href="./pflegeakademie.html#komplexe-faelle">Komplexe Fälle</a> · <a href="./pflegeakademie.html#kommunikationstafel">Wünsche zeigen</a> · <a href="./pflegeakademie.html#anatomie-atlas">Anatomieatlas</a> · <a href="./pflegeakademie.html#pruefungslabor">Prüfungslabor</a></p></aside>'
    html=html[:marker.end()]+card+html[marker.end():]
  (root/page).write_text(html);(root/'dist'/page).write_text(html)
 # Theme assets must be in the offline allowlist; JS mounts after shared controls.

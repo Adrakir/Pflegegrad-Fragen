@@ -875,6 +875,46 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-das-knie.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-das-nervensystem.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-der-darm.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-der-magen.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-die-haut.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://www.gesundheitsinformation.de/wie-funktioniert-die-lunge.html",
       "pages": [
         "pflegeakademie.html"
