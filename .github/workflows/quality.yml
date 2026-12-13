@@ -48,7 +48,7 @@ jobs:
           retention-days: 30
 
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7.0.1
@@ -62,7 +62,7 @@ jobs:
       - run: python build.py
       - name: Playwright installieren
         run: |
-          npm install --no-package-lock --no-save playwright@1.58.2
+          npm install --no-package-lock --no-save playwright@1.62.1
           npx playwright install --with-deps chromium
       - name: Desktop- und mobile Browser-Regression
         run: node verify-browser.cjs
