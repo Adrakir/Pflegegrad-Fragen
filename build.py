@@ -13,7 +13,7 @@ from pathlib import Path
 
 root=Path(__file__).parent
 
-PAGES=['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html']
+PAGES=['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html']
 def inject_shared(css,js,before_first_script):
  """Bettet ein CSS/JS-Paar mit Cache-Hash in alle Seiten ein; Reihenfolge und Einfügepunkte bleiben exakt wie bei den früheren Einzelschleifen."""
  for asset in [css,js]:
@@ -109,6 +109,8 @@ shutil.copy2(root/'leon-case.js',root/'dist/leon-case.js')
 (root/'kinderfall.html').write_text(child)
 (root/'dist/kinderfall.html').write_text(child)
 
+runpy.run_path(str(root/'build-zentrum.py'))
+
 # Shared reading aids are added after the established page-specific handlers.
 inject_shared('app-usability.css','app-usability.js',before_first_script=False)
 print('Leseführung, mobile Bedienung und einheitliche Bedienhilfen eingebunden.')
@@ -134,13 +136,24 @@ for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrec
 
 # Add the child case without replacing the adult case and calculator.
 for page in PAGES:
- if page=='kinderfall.html':continue
+ if page in ['kinderfall.html','pflegezentrum.html']:continue
  html=(root/page).read_text()
  html=re.sub(r'(<nav class="section-nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+'<a class="subtle" href="./kinderfall.html">Fallbeispiel Kinder</a>'+m[3],html,count=1,flags=re.S)
  if page in ['index.html','pflegewissen.html','fallbeispiel.html']:
   marker=re.search(r'<main[^>]*>',html)
   if marker:
    card='<aside class="shared-next"><strong>Pflegegrad für ein Kind beantragen?</strong><p><a href="./kinderfall.html">Ausführliches Fallbeispiel Kinder – Autismus und ADHS, Alltag, Antrag und Begutachtung</a></p></aside>'
+   html=html[:marker.end()]+card+html[marker.end():]
+ (root/page).write_text(html);(root/'dist'/page).write_text(html)
+# Preserve all original navigation and make the new role entry discoverable.
+for page in PAGES:
+ if page=='pflegezentrum.html':continue
+ html=(root/page).read_text()
+ html=re.sub(r'(<nav class="section-nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+'<a class="subtle" href="./pflegezentrum.html">Pflegezentrum · Lernen &amp; Beratung</a>'+m[3],html,count=1,flags=re.S)
+ if page in ['index.html','pflegewissen.html']:
+  marker=re.search(r'<main[^>]*>',html)
+  if marker:
+   card='<aside class="shared-next"><strong>Neu: Weidenherz-Pflegezentrum</strong><p><a href="./pflegezentrum.html">Zehn Bereiche für Beratung, Pflegepraxis, Therapie, Ausbildung und Angehörige öffnen</a> · interaktive Lernfälle und zentrale PDF-Bibliothek.</p></aside>'
    html=html[:marker.end()]+card+html[marker.end():]
  (root/page).write_text(html);(root/'dist'/page).write_text(html)
 # Shared public index, application comfort controls, and optional offline bundle.

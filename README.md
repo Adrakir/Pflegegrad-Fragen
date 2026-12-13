@@ -115,6 +115,10 @@ Zusätzliche Bildhilfen (`care-learning.js/css`): vier fiktive Situationen zum A
 
 ## Fallbeispiel Kinder
 
-[Ausführliches Kinderfallbeispiel](https://adrakir.github.io/Pflegegrad-Fragen/kinderfall.html): vollständig erfundene Erzählung mit sechs Begutachtungsmodulen, Tagebuch, Antrag, druckbarer Orientierung und nicht gespeicherter Checkliste. Keine Veröffentlichung privater Unterlagen, kein Kinder-Pflegegradrechner. Quelle: kinderfall-template.html; Build, Suche, Vorlesen und Offline-Lesen integriert.
+[Ausführliches Kinderfallbeispiel](https://adrakir.github.io/Pflegegrad-Fragen/kinderfall.html): vollständig erfundene Erzählung mit sechs Begutachtungsmodulen, Tagebuch, Antrag, druckbarer Orientierung und nicht gespeicherter Checkliste. Keine Veröffentlichung privater Unterlagen, separater unverbindlicher Kinder-Pflegegradrechner für 11–17 Jahre. Quelle: kinderfall-template.html; Build, Suche, Vorlesen und Offline-Lesen integriert.
 
 Das Kinderfallbeispiel enthält ein getrennt gekennzeichnetes fiktives Rechenmodell zu Pflegegrad 3 (51,25 gewichtete Punkte) mit Einzelkriterien, Umrechnung und amtlichen Quellen. Keine Prognose oder Übertragung auf reale Kinder.
+
+## Pflegezentrum – 13.12.2026
+
+[Pflegezentrum](https://adrakir.github.io/Pflegegrad-Fragen/pflegezentrum.html) ergänzt die bestehende Anwendung um zehn rollenbezogene Bereiche. Daten in `zentrum-data.json`, Build in `build-zentrum.py`, interaktive Abläufe, Lernfeedback, PDF-Filter und Druckauswahl in `zentrum.js`, Gestaltung in `zentrum.css`. Alle Fälle fiktiv; keine zusätzliche Speicherung oder Übertragung. Die Pflegeapp bleibt eine Lern-/Orientierungshilfe, keine professionelle Patientenakte. Details: [Konzept](PFLEGEZENTRUM-KONZEPT.md).

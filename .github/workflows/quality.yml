@@ -31,7 +31,7 @@ jobs:
       - name: Fachliche und technische Funktionen prüfen
         run: |
           set -e
-          for test in verify.cjs verify-calculator.cjs verify-care.cjs verify-amounts.cjs verify-billing.cjs verify-improvements.cjs verify-preparation.cjs verify-usability.cjs verify-visuals.cjs verify-learning.cjs verify-explain.cjs verify-access.cjs verify-reader.cjs verify-gdb.cjs verify-workspace.cjs verify-kinderfall.cjs; do
+          for test in verify.cjs verify-calculator.cjs verify-care.cjs verify-amounts.cjs verify-billing.cjs verify-improvements.cjs verify-preparation.cjs verify-usability.cjs verify-visuals.cjs verify-learning.cjs verify-explain.cjs verify-access.cjs verify-reader.cjs verify-gdb.cjs verify-workspace.cjs verify-kinderfall.cjs verify-zentrum.cjs; do
             node "$test"
           done
           python check-sources.py

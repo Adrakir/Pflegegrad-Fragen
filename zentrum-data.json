@@ -1,0 +1,582 @@
+[
+  {
+    "id": "beratung",
+    "name": "Pflegeberatung",
+    "subtitle": "Vom ersten Bedarf zur passenden Hilfe",
+    "image": "zentrum-team.webp",
+    "alt": "Fiktive Beratung mit einem älteren Menschen, Angehöriger und Pflegefachperson",
+    "learn": "Anliegen klären, Leistungsarten unterscheiden und nächste Schritte vereinbaren.",
+    "case": "Helga, 79, lebt allein. Nach einer Verschlechterung hilft ihre Tochter bei Einkäufen und Tagesstruktur. Helga möchte weiterhin zu Hause wohnen. Die Tochter hat Fragen zu Pflegeleistungen und weiß nicht, welche Kosten erstattet werden.",
+    "steps": [
+      [
+        "Wunsch erfragen",
+        "Helga möchte möglichst selbstbestimmt wohnen und ihren Alltag mitgestalten."
+      ],
+      [
+        "Bedarf konkretisieren",
+        "Beschreiben, was ohne Hilfe gelingt, wo Anleitung oder Begleitung nötig ist und wie häufig."
+      ],
+      [
+        "Nächsten Schritt wählen",
+        "Pflegekasse oder unabhängige Beratung kontaktieren, Leistungsbedingungen klären und den Antrag dokumentieren."
+      ],
+      [
+        "Überprüfen",
+        "Bescheid, Gutachten und tatsächliche Unterstützung abgleichen; offene Fragen notieren."
+      ]
+    ],
+    "questions": [
+      [
+        "Was ist der beste Einstieg?",
+        "Helgas eigene Ziele und konkreten Hilfebedarf erfragen",
+        "Die Diagnose allein als Pflegegrad verwenden",
+        "Alle Höchstbeträge als Auszahlung addieren",
+        0,
+        "Wünsche und konkrete Fähigkeiten bilden die Grundlage einer sinnvollen Beratung."
+      ],
+      [
+        "Ein Angebot für Alltagshilfe liegt vor. Was zuerst?",
+        "Vertrag ohne Prüfung unterschreiben",
+        "Anerkennung, Leistung und Abrechnungsweg klären",
+        "Eine Erstattung versprechen",
+        1,
+        "Angebot, Anerkennung und persönliche Voraussetzungen müssen zusammenpassen."
+      ]
+    ],
+    "action": [
+      [
+        "Pflegeleistungen",
+        "./#pflegegrade"
+      ],
+      [
+        "Erstantrag und Bescheid",
+        "./#antrag"
+      ],
+      [
+        "Abrechnung",
+        "./abrechnung.html"
+      ],
+      [
+        "GdB und Teilhabe",
+        "./gdb.html"
+      ]
+    ],
+    "roadmap": "Individueller Beratungsplan, Budgetübersicht und dokumentierte Fristen; später fachlich geprüfte regional differenzierte Beratung."
+  },
+  {
+    "id": "kinder",
+    "name": "Kinderpflege",
+    "subtitle": "Entwicklung, Ressourcen und altersbezogene Hilfe",
+    "image": "kind-szene-1.svg",
+    "alt": "Fiktiver Leon mit Bezugsperson und Bildplan",
+    "learn": "Altersübliche von krankheitsbedingter Unterstützung unterscheiden; keine Diagnose in Punkte umrechnen.",
+    "case": "Leon, 11, hat im Lernfall ADHS, Autismus und auditive Wahrnehmungsstörungen. Er baut selbstständig Modelle. Morgens benötigt er einzelne Hinweise beim Anziehen und beim Zähneputzen; bei Lärm versteht er Aufforderungen weniger zuverlässig.",
+    "steps": [
+      [
+        "Stärken erkennen",
+        "Leon kann die Bewegungen und viele vertraute Tätigkeiten selbst ausführen."
+      ],
+      [
+        "Situation beobachten",
+        "Bei mehreren Anweisungen oder Hintergrundgeräuschen stoppt eine Handlung."
+      ],
+      [
+        "Hilfe beschreiben",
+        "Eltern erklären einen Schritt, reduzieren Geräusche und beobachten, ob er ihn selbst ausführt."
+      ],
+      [
+        "Alter und Häufigkeit",
+        "Zusätzlichen krankheitsbedingten Bedarf im Vergleich zu Gleichaltrigen erfassen; bei Kindern unter elf andere Altersregeln beachten."
+      ]
+    ],
+    "questions": [
+      [
+        "Welche Beschreibung ist am hilfreichsten?",
+        "Leon hat Autismus, also automatisch Pflegegrad 3",
+        "Leon benötigt bei bestimmten Handlungen wiederholte Einzelhinweise, führt sie motorisch selbst aus",
+        "Leon kann grundsätzlich gar nichts alleine",
+        1,
+        "Selbstständigkeit und tatsächliche personelle Unterstützung werden getrennt erfasst."
+      ],
+      [
+        "Wann ist die Musterakte einreichbar?",
+        "Unverändert in jedem Kinderfall",
+        "Nur wenn die Familie den Beispielsatz gut findet",
+        "Sie ist fiktiv; nur eigene zutreffende Angaben übernehmen",
+        2,
+        "Das Muster ist eine Lernhilfe und kein echtes Gutachten."
+      ]
+    ],
+    "action": [
+      [
+        "Leons vollständige Fallakte",
+        "./kinderfall.html"
+      ],
+      [
+        "Kinderrechner 11–17",
+        "./kinderfall.html#kind-rechner"
+      ],
+      [
+        "14-Tage-Tagebuch",
+        "./kinderfall.html#kind-tagebuch"
+      ]
+    ],
+    "roadmap": "Eigene altersabhängige Bewertungsmatrix für unter 11 Jahre; zusätzliche Fallakten zu körperlichen und kognitiven Beeinträchtigungen nach Fachprüfung."
+  },
+  {
+    "id": "praxis",
+    "name": "Pflegepraxis",
+    "subtitle": "Beobachten, planen, handeln und auswerten",
+    "image": "alltag-spaziergang.webp",
+    "alt": "Fiktive ältere Frau mit Rollator und Begleitperson",
+    "learn": "Ressourcen, Bedarf, Ziel, Maßnahme und Auswertung logisch verbinden.",
+    "case": "Karl, 67, möchte nach einem Schlaganfall wieder selbst zur Terrasse gehen. Heute braucht er bei der Vorbereitung und beim Weg Unterstützung. Sein aktueller Mobilitäts- und Sicherheitsplan wird vom zuständigen Pflegeteam festgelegt.",
+    "steps": [
+      [
+        "Ressource und Bedarf",
+        "Karl nennt sein Ziel und nutzt das vereinbarte Hilfsmittel. Beobachtungen statt Vermutungen dokumentieren."
+      ],
+      [
+        "Ziel gemeinsam vereinbaren",
+        "Ein erreichbares, überprüfbares Ziel formulieren: Karl beteiligt sich nach seinem Wunsch an der Vorbereitung."
+      ],
+      [
+        "Maßnahme planen",
+        "An die fachlich vereinbarte Hilfe und Sicherheitsvorgaben halten, Einverständnis erfragen; keine ungeprüfte Transfertechnik ausprobieren."
+      ],
+      [
+        "Wirkung auswerten",
+        "Was gelang? Welche Hilfe war nötig? Änderungen mit der verantwortlichen Fachperson besprechen."
+      ]
+    ],
+    "questions": [
+      [
+        "Welche Notiz ist sachlich?",
+        "Karl ist schwierig",
+        "Karl lehnte den Weg heute ab und sagte, er sei erschöpft",
+        "Karl will nie mitarbeiten",
+        1,
+        "Beobachtung und Äußerung sind nachvollziehbarer als eine abwertende Interpretation."
+      ],
+      [
+        "Was geschieht, wenn eine neue Bewegung unsicher wirkt?",
+        "Ohne Rücksprache weiterüben",
+        "Die Person unter Druck setzen",
+        "Anhalten und nach dem vereinbarten Sicherheits- und Fachplan abklären",
+        2,
+        "Die individuelle Sicherheit geht vor; Lernfälle ersetzen keine praktische Einweisung."
+      ]
+    ],
+    "action": [
+      [
+        "Selbstständigkeit beurteilen",
+        "./#begutachtung"
+      ],
+      [
+        "Pflegetagebuch",
+        "./pflegegradrechner.html#vorbereitung"
+      ]
+    ],
+    "roadmap": "Pflegeprozess-Lernwerkstatt, strukturierte Verlaufsberichte, Prophylaxen und Übergabesimulationen nach professioneller fachlicher Prüfung."
+  },
+  {
+    "id": "therapie",
+    "name": "Therapie und Teilhabe",
+    "subtitle": "Alltagsziele statt nur Diagnosen",
+    "image": "zentrum-therapie.webp",
+    "alt": "Fiktive Frau bespricht mit einer Therapeutin ein persönliches Alltagsziel",
+    "learn": "Funktion, Aktivität, Teilhabe und Umgebungsbedingungen als getrennte Beobachtungsebenen verstehen.",
+    "case": "Sandra, 42, berichtet über chronische Schmerzen und wechselnde Belastbarkeit. Ihr Ziel ist, wieder kurze Besuche zu genießen. Welche konkreten Aktivitäten zumutbar sind, vereinbart sie mit ihrem Behandlungsteam.",
+    "steps": [
+      [
+        "Persönliches Ziel",
+        "Sandra wählt selbst, welche Alltagssituation sie verbessern möchte."
+      ],
+      [
+        "Hindernisse erkunden",
+        "Sie beschreibt, welche Tätigkeiten und Umgebungen die Teilnahme erschweren."
+      ],
+      [
+        "Unterstützung abstimmen",
+        "Mit zuständigen Therapeutinnen und Therapeuten passende Veränderungen besprechen; keine Therapie aus einem Online-Fall ableiten."
+      ],
+      [
+        "Verlauf reflektieren",
+        "Notieren, was sich in der gewünschten Aktivität verändert und unter welchen Bedingungen."
+      ]
+    ],
+    "questions": [
+      [
+        "Was zeigt Teilhabe am besten?",
+        "Sandra kann einen selbst gewählten Besuch unter passenden Bedingungen wahrnehmen",
+        "Eine Diagnose wird ohne Alltag beschrieben",
+        "Nur die Anzahl der Medikamente",
+        0,
+        "Teilhabe betrifft die Beteiligung an gewünschten Lebenssituationen."
+      ],
+      [
+        "Wer entscheidet über individuelle Therapieübungen?",
+        "Der Online-Fragebogen",
+        "Die behandelnde Fachperson gemeinsam mit Sandra",
+        "Ein zufälliger Musterfall",
+        1,
+        "Behandlungsentscheidungen gehören in die persönliche fachliche Versorgung."
+      ]
+    ],
+    "action": [
+      [
+        "GdB und Teilhabe unterscheiden",
+        "./gdb.html"
+      ],
+      [
+        "Vorbereitung auf Gespräche",
+        "./meine-vorbereitung.html"
+      ]
+    ],
+    "roadmap": "ICF-orientierte Lernfälle und fachlich geprüfte Module zu Ergotherapie, Physiotherapie, Logopädie und psychosozialer Unterstützung."
+  },
+  {
+    "id": "akademie",
+    "name": "Pflegeakademie",
+    "subtitle": "Verstehen, anwenden, begründen",
+    "image": "zentrum-praxis.webp",
+    "alt": "Fiktive Pflegefachperson und erwachsener Auszubildender besprechen eine Lernaufgabe",
+    "learn": "Pflegebedarf an Fällen analysieren und eigene Einschätzungen begründen.",
+    "case": "Azubi Kim begleitet einen erfundenen Fall: Michael arbeitet im IT-Bereich und beschreibt Ängste und Erschöpfung. Er kann viele Bewegungen selbst ausführen, benötigt jedoch zeitweise Unterstützung bei Tagesplanung und Selbstorganisation.",
+    "steps": [
+      [
+        "Lernjahr 1 – beobachten",
+        "Unterstützung und Ressourcen in einem Tagesablauf erkennen; wertfrei beschreiben."
+      ],
+      [
+        "Lernjahr 2 – anwenden",
+        "Beobachtungen den Begutachtungsbereichen zuordnen und Alternativen der Hilfe diskutieren."
+      ],
+      [
+        "Lernjahr 3 – begründen",
+        "Komplexe Wechselwirkungen, Schwankungen, Zusammenarbeit und Grenzen einer Einschätzung erklären."
+      ],
+      [
+        "Reflektieren",
+        "Eigene Antwort mit Musterbegründung vergleichen und Fragen an die Praxisanleitung sammeln."
+      ]
+    ],
+    "questions": [
+      [
+        "Michael benötigt Erinnerung, aber keine körperliche Hilfe. Wie einordnen?",
+        "Jede Erinnerung immer pauschal zählen",
+        "Krankheitsbedingte notwendige Anleitung konkret beobachten und von normalen Erinnerungen unterscheiden",
+        "Nur körperliche Hilfe betrachten",
+        1,
+        "Pflegerelevante Hilfe kann auch Anleitung sein; entscheidend sind Kriterium und tatsächlicher Bedarf."
+      ],
+      [
+        "Was macht eine gute Fallanalyse aus?",
+        "Eine hohe Punktzahl erreichen",
+        "Nur Defizite auflisten",
+        "Ressourcen, Bedarf, Kontext und nachvollziehbare Begründung zusammenführen",
+        2,
+        "Die Bewertung dient dem Verständnis, nicht dem Erreichen einer Zielpunktzahl."
+      ]
+    ],
+    "action": [
+      [
+        "100 Fallfragen",
+        "./fallbeispiel.html"
+      ],
+      [
+        "64 Kriterien – Erwachsene",
+        "./pflegegradrechner.html"
+      ],
+      [
+        "Kinderfall Leon",
+        "./kinderfall.html"
+      ]
+    ],
+    "roadmap": "Weitere kompetenzorientierte Lernmodule, Karteikarten, Prüfungsfälle und authentische Auswertungen; Abgleich mit den Rahmenplänen der Pflegeausbildung."
+  },
+  {
+    "id": "anleitung",
+    "name": "Praxisanleitung und Ausbildung",
+    "subtitle": "Anleiten, beobachten, Rückmeldung geben",
+    "image": "zentrum-praxis.webp",
+    "alt": "Fiktive Pflegefachperson und erwachsener Auszubildender besprechen eine Lernaufgabe",
+    "learn": "Lernziele, Beobachtung und Feedback trennen und nachvollziehbar gestalten.",
+    "case": "Praxisanleiterin Nora bespricht mit Kim einen fiktiven Unterstützungsbedarf. Kim soll eine Beobachtung in eigenen Worten dokumentieren, ohne aus einer Diagnose einen Pflegegrad abzuleiten.",
+    "steps": [
+      [
+        "Lernziel festlegen",
+        "Kim beschreibt eine Situation mit Ressource, Hilfebedarf und konkreter Hilfe."
+      ],
+      [
+        "Aufgabe geben",
+        "Ein Fallereignis auswählen und zunächst ohne Musterlösung selbst einordnen."
+      ],
+      [
+        "Feedback besprechen",
+        "Sachliche Beschreibung, Vollständigkeit, Selbstbestimmung und fachliche Begründung getrennt reflektieren."
+      ],
+      [
+        "Transfer vereinbaren",
+        "Ein nächstes Lernziel formulieren und im qualifizierten Praxisrahmen überprüfen."
+      ]
+    ],
+    "questions": [
+      [
+        "Was ist ein beobachtbares Lernziel?",
+        "Kim versteht alles",
+        "Kim beschreibt die Hilfe in zwei Fällen konkret und wertfrei",
+        "Kim ist anschließend eine fertige Fachkraft",
+        1,
+        "Ein konkretes Verhalten macht Rückmeldung und Lernfortschritt überprüfbar."
+      ],
+      [
+        "Wie sollte Rückmeldung erfolgen?",
+        "Mit konkretem Beispiel, Stärke und nächstem Entwicklungsschritt",
+        "Nur eine Note ohne Erklärung",
+        "Mit öffentlichen personenbezogenen Fallakten",
+        0,
+        "Konstruktives Feedback fördert Entwicklung; echte Daten bleiben geschützt."
+      ]
+    ],
+    "action": [
+      [
+        "Fallfragen als Unterrichtsanlass",
+        "./fallbeispiel.html"
+      ],
+      [
+        "Mustergutachten Leon",
+        "./formulare/Leon_Mustergutachten_64_Kriterien.pdf"
+      ]
+    ],
+    "roadmap": "Druckbare Unterrichtsentwürfe, getrennte Lösungen, Bewertungsrubriken und Kompetenzmatrix als didaktische Vorschläge – keine Prüfungszulassung."
+  },
+  {
+    "id": "angehoerige",
+    "name": "Angehörige",
+    "subtitle": "Hilfe organisieren und eigene Grenzen beachten",
+    "image": "alltag-kueche.webp",
+    "alt": "Fiktive Frau im Gespräch mit einer Helferin in der Küche",
+    "learn": "Pflegeaufgaben, verfügbare Hilfe und Erholung gemeinsam organisieren.",
+    "case": "Helgas Tochter übernimmt mehrere Aufgaben nach ihrer Arbeit. Helga möchte bei Entscheidungen mitwirken. Beide vereinbaren, welche Aufgaben Helga selbst erledigt und wofür sie zusätzlich Unterstützung suchen.",
+    "steps": [
+      [
+        "Bedarf gemeinsam notieren",
+        "Nur wirklich notwendige und gewünschte Unterstützung aufschreiben."
+      ],
+      [
+        "Aufgaben verteilen",
+        "Verabreden, wer welche Aufgabe übernimmt; Vertretung im Ausfallfall klären."
+      ],
+      [
+        "Entlastung erkunden",
+        "Passende Angebote und Voraussetzungen vor Auftrag mit der Pflegekasse besprechen."
+      ],
+      [
+        "Woche überprüfen",
+        "Überlastung, offene Aufgaben und Wünsche besprechen; Plan bei Bedarf anpassen."
+      ]
+    ],
+    "questions": [
+      [
+        "Was gehört in den Wochenplan?",
+        "Nur Aufgaben für die Tochter",
+        "Helgas Wünsche, vorhandene Fähigkeiten, Aufgaben, Zuständigkeiten und freie Zeiten",
+        "Eine verpflichtende Hilfe ohne Zustimmung",
+        1,
+        "Der Plan sollte sowohl die pflegebedürftige Person als auch die Angehörigen berücksichtigen."
+      ],
+      [
+        "Was tun vor Einsatz eines neuen Dienstes?",
+        "Erstattung garantiert annehmen",
+        "Nur den Preis ansehen",
+        "Aufgabe, Kosten, Voraussetzungen und Abrechnung klären",
+        2,
+        "Das vermeidet Missverständnisse und unerwartete Kosten."
+      ]
+    ],
+    "action": [
+      [
+        "Entlastungsmöglichkeiten",
+        "./#entlastung"
+      ],
+      [
+        "Ersatzpflege",
+        "./#ersatzpflege"
+      ],
+      [
+        "Eigene Aufgaben planen",
+        "./meine-vorbereitung.html"
+      ]
+    ],
+    "roadmap": "Wochenplan, Übergabekarte, Entlastungsübersicht und geschützte optionale Koordination; zunächst ohne gemeinsame Cloud-Daten."
+  },
+  {
+    "id": "alltag",
+    "name": "Mein Alltag",
+    "subtitle": "Meine Wünsche, meine Entscheidungen",
+    "image": "kind-szene-3.svg",
+    "alt": "Fiktive Illustration mit einem Kind und einer vertrauten Bezugsperson",
+    "learn": "Eigene Wünsche formulieren, Unterstützung gezielt anfordern und Entscheidungen respektieren.",
+    "case": "Emma, 7, wählt im fiktiven Fall gerne selbst Spiele aus. Je nach Tagesform benötigt sie bei bestimmten Aktivitäten zusätzliche Unterstützung. Erwachsene fragen zuerst, was sie selbst versuchen möchte, und begleiten sie entsprechend dem vereinbarten Hilfeplan.",
+    "steps": [
+      [
+        "Wunsch äußern",
+        "Emma zeigt oder sagt, was sie gern machen möchte."
+      ],
+      [
+        "Hilfe wählen",
+        "Eine vertraute Person fragt: Was möchtest du selbst machen? Wo brauchst du Hilfe?"
+      ],
+      [
+        "Tempo respektieren",
+        "Zeit lassen, klare Signale und individuell passende Kommunikation verwenden."
+      ],
+      [
+        "Rückmeldung einholen",
+        "Emma darf sagen, was angenehm ist und was beim nächsten Mal anders sein soll."
+      ]
+    ],
+    "questions": [
+      [
+        "Welche Aussage unterstützt Selbstbestimmung?",
+        "Wir entscheiden einfach alles",
+        "Was möchtest du selbst machen und wobei soll ich helfen?",
+        "Du musst alles ohne Hilfe schaffen",
+        1,
+        "Unterstützung und Eigenentscheidung schließen sich nicht aus."
+      ],
+      [
+        "Was hilft bei Überforderung?",
+        "Mehr Informationen gleichzeitig geben",
+        "Die Situation absichtlich schwieriger machen",
+        "Eine Pause ermöglichen und gemeinsam den nächsten Schritt wählen",
+        2,
+        "Eine passende, ruhige Kommunikation kann die Beteiligung unterstützen."
+      ]
+    ],
+    "action": [
+      [
+        "Meine Vorbereitung",
+        "./meine-vorbereitung.html"
+      ],
+      [
+        "Leons bebilderter Tagesablauf",
+        "./kinderfall.html#kind-interaktiv"
+      ]
+    ],
+    "roadmap": "Wählbarer reizarmer Modus, persönliche Kommunikationskarte und fachlich geprüfte Leichte Sprache; keine Pflicht zur Offenlegung eigener Daten."
+  },
+  {
+    "id": "bibliothek",
+    "name": "Dokumentenbibliothek",
+    "subtitle": "Vorlagen und Fallakten schnell finden",
+    "image": "zentrum-team.webp",
+    "alt": "Fiktive Beratungssituation mit Unterlagen auf einem Tisch",
+    "learn": "Muster, amtliche Formulare und eigene Unterlagen unterscheiden.",
+    "case": "Eine Familie möchte sich vorbereiten und findet mehrere PDFs. Sie benötigt ein Tagebuch und einen Antrag. Die fiktive Leon-Akte dient ihr nur zur Orientierung.",
+    "steps": [
+      [
+        "Art des Dokuments",
+        "Lernmuster, ausfüllbare Vorlage oder amtlichen Vordruck unterscheiden."
+      ],
+      [
+        "Dokument öffnen",
+        "Passende Unterlage auswählen und aktuell gültigen Antrag bei der eigenen Pflegekasse prüfen."
+      ],
+      [
+        "Eigene Angaben",
+        "Nur tatsächlich zutreffende eigene Angaben und Nachweise verwenden."
+      ],
+      [
+        "Sicher ablegen",
+        "Dateien geschützt speichern; keine Gesundheitsdaten auf einer öffentlichen GitHub-Seite veröffentlichen."
+      ]
+    ],
+    "questions": [
+      [
+        "Was ist die Leon-Akte?",
+        "Ein amtlicher Bescheid",
+        "Ein fiktives Lernmuster",
+        "Eine Zusage der Versicherung",
+        1,
+        "Sie enthält erfundene Angaben und darf nicht unverändert eingereicht werden."
+      ],
+      [
+        "Wie werden persönliche Befunde abgelegt?",
+        "Öffentlich im Repository",
+        "Ungeprüft an beliebige Portale senden",
+        "Geschützt und nur bei berechtigter Stelle einreichen",
+        2,
+        "Private Gesundheitsdaten gehören nicht in öffentliche Dateien."
+      ]
+    ],
+    "action": [
+      [
+        "Dokumente filtern",
+        "./pflegezentrum.html#dokumente"
+      ]
+    ],
+    "roadmap": "Versionierte Dokumente, Seitenzahl, Quellenstand, klare Kennzeichnung und perspektivisch sicherer lokaler PDF-Mappe-Export."
+  },
+  {
+    "id": "mappe",
+    "name": "Meine Pflegemappe",
+    "subtitle": "Vom ersten Schritt zur geordneten Übersicht",
+    "image": "zentrum-team.webp",
+    "alt": "Fiktive Beratung mit offenen Unterlagen",
+    "learn": "Antrag, Alltag, Unterlagen und offene Fragen in eine nachvollziehbare Reihenfolge bringen.",
+    "case": "Michael möchte für einen Beratungstermin seine Unterlagen sortieren. Er sammelt eigene Beobachtungen, vorhandene Berichte und Fragen. Er entscheidet selbst, welche Informationen er mit wem teilt.",
+    "steps": [
+      [
+        "Anlass erfassen",
+        "Erstantrag, Höherstufung, Bescheidprüfung oder Beratung auswählen."
+      ],
+      [
+        "Nachweise ordnen",
+        "Vorhandene Berichte notieren und eigene Beobachtungen ergänzen."
+      ],
+      [
+        "Fragen vorbereiten",
+        "Unklare Punkte markieren; nur zutreffende Informationen übernehmen."
+      ],
+      [
+        "Übersicht mitnehmen",
+        "Checkliste ausdrucken oder lokal speichern und bei Bedarf an berechtigte Stellen geben."
+      ]
+    ],
+    "questions": [
+      [
+        "Was gehört in die Unterlagenmappe?",
+        "Erfundene Befunde",
+        "Tatsächliche Beobachtungen, vorhandene Unterlagen und offene Fragen",
+        "Immer sämtliche privaten Nachrichten",
+        1,
+        "Eine zweckbezogene, ehrliche und sparsame Zusammenstellung ist sinnvoll."
+      ],
+      [
+        "Was macht die App mit der neuen Checkliste?",
+        "Sie sendet automatisch einen Antrag",
+        "Sie veröffentlicht die Angaben",
+        "Sie zeigt sie im aktuellen Tab und erlaubt den eigenen Ausdruck",
+        2,
+        "Die neue Checkliste ist lokal und versendet nichts."
+      ]
+    ],
+    "action": [
+      [
+        "Vorhandene eigene Vorbereitung",
+        "./meine-vorbereitung.html"
+      ],
+      [
+        "Eigenes Pflegetagebuch",
+        "./pflegegradrechner.html#vorbereitung"
+      ],
+      [
+        "Checkliste erstellen",
+        "./pflegezentrum.html#mappe-werkzeug"
+      ]
+    ],
+    "roadmap": "Optionale lokale Zusammenführung vorhandener Werkzeuge mit ausdrücklicher Datenfreigabe und verschlüsselbarer Sicherung; keine automatische Übertragung."
+  }
+]

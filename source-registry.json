@@ -119,9 +119,10 @@
     {
       "url": "https://md-bund.de/themen/pflegebeduerftigkeit-und-pflegebegutachtung/begutachtungs-richtlinien.html",
       "pages": [
-        "fallbeispiel.html"
+        "fallbeispiel.html",
+        "pflegezentrum.html"
       ],
-      "lastContentReview": "2026-10-24",
+      "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
     },
     {
@@ -351,6 +352,14 @@
         "abrechnung.html"
       ],
       "lastContentReview": "2026-10-26",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.bibb.de/dienst/publikationen/de/16560",
+      "pages": [
+        "pflegezentrum.html"
+      ],
+      "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
     },
     {
