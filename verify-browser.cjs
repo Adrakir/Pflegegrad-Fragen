@@ -6,6 +6,15 @@ const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://local
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;let browser=await chromium.launch({headless:true});try{
 for(const [name,opts] of [['Desktop',{viewport:{width:1440,height:950}}],['iPhone',devices['iPhone 13']],['iPad',devices['iPad Mini']],['Android',devices['Pixel 7']]]){const context=await browser.newContext(opts),page=await context.newPage(),errors=[];page.on('pageerror',err=>errors.push(err.message));
 for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html']){const resp=await page.goto(base+'/'+file);assert.equal(resp.status(),200,name+' '+file);assert(await page.locator('main').count(),name+' '+file);}
+await page.goto(base+'/pflegeakademie.html');assert.equal(await page.locator('.ak-organ').count(),6);
+await page.locator('.ak-organ').first().locator('.ak-next').click();assert.match(await page.locator('.ak-step-status').first().innerText(),/Schritt 2/);
+await page.locator('#ak-year').selectOption('2');assert.equal(await page.locator('.ak-lesson:visible').count(),11);
+await page.locator('#ak-set').selectOption('0');await page.locator('#ak-start').click();for(let i=0;i<11;i++)await page.locator('#ak-quiz button').first().click();assert.match(await page.locator('#ak-quiz h3').innerText(),/von 11/);assert.equal(await page.locator('.ak-review').count(),11);
+await page.locator('.ak-score').first().selectOption('2');assert.match(await page.locator('#ak-rubric-result').innerText(),/2 von 10/);
+assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3),false,name+' Academy overflow');
+await page.locator('#app-theme-toggle').click();
+for(const f of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegeakademie.html','pflegecampus.html']){await page.goto(base+'/'+f);assert(await page.locator('html').evaluate(x=>x.classList.contains('wh-dark')),name+' dark persistence '+f);const bg=await page.locator('body').evaluate(x=>getComputedStyle(x).backgroundColor);assert.match(bg,/rgb\(21, 28, 28\)/,name+' dark body '+f);}
+await page.locator('#cp-dark').click();
 await page.locator('#c-old').fill('40');await page.locator('#c-new').fill('55');assert.match(await page.locator('#cp-compare').innerText(),/15 Punkte/);
 await page.locator('#c-budget').fill('125');await page.locator('#c-spend').fill('130');assert.match(await page.locator('#cp-budget').innerText(),/5 €/);
 await page.locator('#cp-care-demo').click();assert.match(await page.locator('#p-person').inputValue(),/Karl/);
@@ -17,5 +26,5 @@ await page.locator('#cp-wishes button').first().click();assert.match(await page.
 await page.locator('#cp-simple').click();assert(!await page.locator('#beratung').isVisible());await page.locator('#cp-simple').click();assert(await page.locator('#beratung').isVisible());
 await page.locator('#cp-dark').click();assert(await page.locator('html').evaluate(x=>x.classList.contains('cp-dark')));await page.locator('#cp-dark').click();
 await page.locator('#cp-save').click();assert.match(await page.locator('#cp-store-status').innerText(),/gespeichert/);
-assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+3),false,name+' Campus horizontal overflow');assert.deepEqual(errors,[],name+' JS errors');await context.close();console.log('PASS '+name+' – elf Seiten, Campus-Funktionen und kein horizontaler Überlauf.');}
+assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+3),false,name+' Campus horizontal overflow');assert.deepEqual(errors,[],name+' JS errors');await context.close();console.log('PASS '+name+' – zwölf Seiten, Akademie-, Dunkelmodus- und Campus-Funktionen und kein horizontaler Überlauf.');}
 }finally{await browser.close();server.close();}})().catch(e=>{console.error(e);server.close();process.exitCode=1;});

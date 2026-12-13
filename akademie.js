@@ -1,0 +1,17 @@
+(()=>{'use strict';
+const $=id=>document.getElementById(id),d=JSON.parse($('ak-data').textContent);
+const button=(text,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=text;b.addEventListener('click',fn);return b;};
+document.querySelectorAll('.ak-organ').forEach((el,i)=>{
+ const a=d.anatomy[i],steps=[...el.querySelectorAll('.ak-flow li')],prev=el.querySelector('.ak-prev'),next=el.querySelector('.ak-next'),play=el.querySelector('.ak-play'),status=el.querySelector('.ak-step-status');let index=0,timer=null;
+ const update=()=>{steps.forEach((s,j)=>j===index?s.setAttribute('aria-current','step'):s.removeAttribute('aria-current'));prev.disabled=index===0;next.disabled=index===steps.length-1;status.textContent='Schritt '+(index+1)+' von '+steps.length+' · '+steps[index].textContent;};
+ const stop=()=>{clearInterval(timer);timer=null;play.textContent='Abspielen';};prev.onclick=()=>{stop();index=Math.max(0,index-1);update();};next.onclick=()=>{stop();index=Math.min(steps.length-1,index+1);update();};play.onclick=()=>{if(timer){stop();return;}index=0;update();play.textContent='Pause';timer=setInterval(()=>{if(index===steps.length-1){stop();return;}index++;update();},2300);};update();
+ const choices=[a[7],a[8],a[9]],rot=i%3;choices.slice(rot).concat(choices.slice(0,rot)).forEach(opt=>el.querySelector('.ak-answers').append(button(opt,()=>{el.querySelector('.ak-feedback').textContent=(opt===a[7]?'Richtig. ':'Noch nicht. ')+a[10];})));
+});
+$('ak-year').onchange=()=>{let n=0;document.querySelectorAll('.ak-lesson').forEach(el=>{el.hidden=$('ak-year').value!=='all'&&el.dataset.year!==$('ak-year').value;if(!el.hidden)n++;});$('ak-count').textContent=n+' Einheiten';};
+$('ak-print').onclick=()=>{const open=[...document.querySelectorAll('.ak-lesson:not([hidden]) details:not([open])')];open.forEach(x=>x.open=true);document.body.classList.add('ak-print');try{window.print();}finally{document.body.classList.remove('ak-print');open.forEach(x=>x.open=false);}};
+let quiz=[],answers=[],idx=0;
+function render(){const box=$('ak-quiz');box.replaceChildren();if(idx>=quiz.length){const score=quiz.filter((q,j)=>answers[j]===q[2]).length;const h=document.createElement('h3');h.textContent=score+' von '+quiz.length+' richtig · '+Math.round(100*score/quiz.length)+' %';box.append(h);quiz.forEach((q,j)=>{const p=document.createElement('p');p.className='ak-review';p.textContent=(j+1)+'. '+q[1]+' — Ihre Antwort: '+answers[j]+'. Lösung: '+q[2]+'. '+q[5];box.append(p);});return;}
+ const q=quiz[idx],p=document.createElement('p');p.textContent=(idx+1)+' von '+quiz.length+' · CE '+q[0]+' — '+q[1];const progress=document.createElement('progress');progress.max=quiz.length;progress.value=idx;progress.setAttribute('aria-label','Prüfungsfortschritt');box.append(progress,p);const opts=q.slice(2,5),r=(idx+Number(q[0]))%3,wrap=document.createElement('div');wrap.className='ak-answers';opts.slice(r).concat(opts.slice(0,r)).forEach(a=>wrap.append(button(a,()=>{answers.push(a);idx++;render();box.querySelector('button')?.focus();})));box.append(wrap);}
+$('ak-start').onclick=()=>{const s=$('ak-set').value;quiz=d.quiz.filter((q,i)=>s==='all'||i%3===Number(s));answers=[];idx=0;render();$('ak-quiz').querySelector('button')?.focus();};
+document.querySelectorAll('.ak-score').forEach(s=>s.onchange=()=>{$('ak-rubric-result').textContent=[...document.querySelectorAll('.ak-score')].reduce((a,b)=>a+Number(b.value),0)+' von 10 Lernpunkten';});
+})();

@@ -377,7 +377,8 @@
       "pages": [
         "pflegezentrum.html",
         "pflegewerkstatt.html",
-        "pflegecampus.html"
+        "pflegecampus.html",
+        "pflegeakademie.html"
       ],
       "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
@@ -581,6 +582,38 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://www.gesetze-im-internet.de/pflaprv/__14.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/pflaprv/__15.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/pflaprv/__16.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/pflaprv/anlage_2.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://www.gesetze-im-internet.de/sgb_10/__25.html",
       "pages": [
         "gdb.html"
@@ -774,6 +807,38 @@
         "gdb.html"
       ],
       "lastContentReview": "2026-10-27",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/themengebiete/magen-darm-und-verdauung.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-das-herz.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-die-lunge.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
     },
     {

@@ -13,7 +13,7 @@ from pathlib import Path
 
 root=Path(__file__).parent
 
-PAGES=['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html']
+PAGES=['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html']
 def inject_shared(css,js,before_first_script):
  """Bettet ein CSS/JS-Paar mit Cache-Hash in alle Seiten ein; Reihenfolge und Einfügepunkte bleiben exakt wie bei den früheren Einzelschleifen."""
  for asset in [css,js]:
@@ -112,6 +112,7 @@ shutil.copy2(root/'leon-case.js',root/'dist/leon-case.js')
 runpy.run_path(str(root/'build-zentrum.py'))
 runpy.run_path(str(root/'build-werkstatt.py'))
 runpy.run_path(str(root/'build-campus.py'))
+runpy.run_path(str(root/'build-akademie.py'))
 
 # Shared reading aids are added after the established page-specific handlers.
 inject_shared('app-usability.css','app-usability.js',before_first_script=False)
@@ -138,7 +139,7 @@ for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrec
 
 # Add the child case without replacing the adult case and calculator.
 for page in PAGES:
- if page in ['kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html']:continue
+ if page in ['kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html']:continue
  html=(root/page).read_text()
  html=re.sub(r'(<nav class="section-nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+'<a class="subtle" href="./kinderfall.html">Fallbeispiel Kinder</a>'+m[3],html,count=1,flags=re.S)
  if page in ['index.html','pflegewissen.html','fallbeispiel.html']:
@@ -149,7 +150,7 @@ for page in PAGES:
  (root/page).write_text(html);(root/'dist'/page).write_text(html)
 # Preserve all original navigation and make the new role entry discoverable.
 for page in PAGES:
- if page in ['pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html']:continue
+ if page in ['pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html']:continue
  html=(root/page).read_text()
  html=re.sub(r'(<nav class="section-nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+'<a class="subtle" href="./pflegezentrum.html">Pflegezentrum · Lernen &amp; Beratung</a>'+m[3],html,count=1,flags=re.S)
  if page in ['index.html','pflegewissen.html']:
@@ -160,7 +161,7 @@ for page in PAGES:
  (root/page).write_text(html);(root/'dist'/page).write_text(html)
 # Add a single additive path without removing any prior links.
 for page in PAGES:
- if page in ['pflegewerkstatt.html','pflegecampus.html']:continue
+ if page in ['pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html']:continue
  html=(root/page).read_text()
  html=re.sub(r'(<nav class="section-nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+'<a class="subtle" href="./pflegewerkstatt.html">Pflegewerkstatt</a>'+m[3],html,count=1,flags=re.S)
  if page in ['index.html','pflegewissen.html','pflegezentrum.html','kinderfall.html']:
@@ -171,7 +172,7 @@ for page in PAGES:
  (root/page).write_text(html);(root/'dist'/page).write_text(html)
 # Campus links are additive; all existing sections stay in place.
 for page in PAGES:
- if page=='pflegecampus.html':continue
+ if page in ['pflegecampus.html','pflegeakademie.html']:continue
  html=(root/page).read_text()
  html=re.sub(r'(<nav class="section-nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+'<a class="subtle" href="./pflegecampus.html">Pflegecampus</a>'+m[3],html,count=1,flags=re.S)
  if page in ['index.html','pflegewissen.html','pflegezentrum.html','pflegewerkstatt.html']:
@@ -180,6 +181,18 @@ for page in PAGES:
    card='<aside class="shared-next"><strong>Pflegecampus</strong><p><a href="./pflegecampus.html">Acht neue Arbeits- und Lernbereiche</a> · <a href="./pflegecampus.html#beratung">Antragsbegleiter</a> · <a href="./pflegecampus.html#lernen">Lernpfade</a> · <a href="./pflegecampus.html#selbst">Mein Alltag</a></p></aside>'
    html=html[:marker.end()]+card+html[marker.end():]
  (root/page).write_text(html);(root/'dist'/page).write_text(html)
+# Academy is additive and discoverable through all existing pages.
+for page in PAGES:
+ if page=='pflegeakademie.html':continue
+ html=(root/page).read_text()
+ html=re.sub(r'(<nav class="section-nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+'<a class="subtle" href="./pflegeakademie.html">Pflegeakademie · Anatomie &amp; Prüfung</a>'+m[3],html,count=1,flags=re.S)
+ if page in ['index.html','pflegewissen.html','pflegecampus.html','pflegewerkstatt.html']:
+  marker=re.search(r'<main[^>]*>',html)
+  if marker:
+   card='<aside class="shared-next"><strong>Pflegeakademie</strong><p><a href="./pflegeakademie.html#anatomie">Visuelle Anatomie</a> · <a href="./pflegeakademie.html#unterricht">33 Unterrichtseinheiten</a> · <a href="./pflegeakademie.html#pruefung">Prüfungstraining</a></p></aside>'
+   html=html[:marker.end()]+card+html[marker.end():]
+ (root/page).write_text(html);(root/'dist'/page).write_text(html)
+# Theme assets must be in the offline allowlist; JS mounts after shared controls.
 # Shared public index, application comfort controls, and optional offline bundle.
 runpy.run_path(str(root/'build-sources.py'))
 runpy.run_path(str(root/'build-access.py'))

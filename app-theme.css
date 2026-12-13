@@ -1,0 +1,13 @@
+html.wh-dark:not(.contrast){color-scheme:dark;--bg:#151c1c;--paper:#202929;--ink:#eef5f1;--muted:#b7c7c1;--line:#526660;--purple:#c7b9e8;--light:#303045;--green:#acd8bf;--sage:#263e37;--cp-card:#202929;--cp-soft:#263e37;--cp-accent:#31796d;--cp-line:#526660;--cp-bg:#172321;--cp-ink:#eef5f1}
+html.wh-dark:not(.contrast) body{background:var(--bg);color:var(--ink)}
+html.wh-dark:not(.contrast) :is(input,textarea,select,dialog){background-color:var(--paper);color:var(--ink);border-color:var(--line)}
+html.wh-dark:not(.contrast) a:not(.cp-primary):not(.ak-nav a){color:#c7dce9}
+html.wh-dark:not(.contrast) .ak-nav a{background:#386b57;color:#fff}
+html.wh-dark:not(.contrast) :focus-visible{outline:3px solid #f1cf80;outline-offset:3px}
+html.wh-dark:not(.contrast) .ak-organ img{background:#f8f3eb}
+#app-theme-toggle{min-height:44px}
+@media print{#app-theme-toggle,#cp-dark{display:none!important}html.wh-dark:not(.contrast){color-scheme:light;--bg:#fff;--paper:#fff;--ink:#111;--muted:#333;--line:#888;--purple:#504260;--green:#3d6052;--light:#ece8f0;--sage:#eaf2ec}}
+/* Accent surfaces retain white text and sufficient foreground contrast. */
+html.wh-dark:not(.contrast){--purple:#68588d}
+html.wh-dark:not(.contrast) :is(.primary,.brand-icon,.category.active,.toast,.section-nav a[aria-current="page"],.cta-fixed,.cp-primary){background:#68588d;color:#fff!important}
+html.wh-dark:not(.contrast) :is(.section-nav a:not([aria-current]),.subtle){color:var(--ink)}
