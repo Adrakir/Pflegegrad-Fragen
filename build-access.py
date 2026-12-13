@@ -39,6 +39,8 @@ for page,group in [('index.html','Pflegewissen'),('abrechnung.html','Abrechnung'
   id=n.attrs.get('id');heads=list(n.all('h2'))
   if not id or not heads or id in {'faq','quellen'}:continue
   add(page+'-'+id,clean(heads[0].text()),n.text(),('./' if page=='index.html' else './'+page)+'#'+id,group,'')
+for c in json.loads((ROOT/'plan-data.json').read_text()):
+ add('plan-'+c['id'],'Pflegeplanung: '+c['title'],' '.join([c['scene'],c['voice'],c['goal'],c['followup'],c['revised']]),'./pflegeakademie.html#pflegeplanungssimulator','Pflegeakademie','Pflegeprozess Ressourcen Pflegebedarf Pflegeziel Maßnahmen Evaluation '+c['tag'])
 gdb=json.loads((ROOT/'gdb-data.json').read_text())
 for row in gdb['comparisons']:add('gdb-compare-'+row['id'],'GdB und Pflegegrad: '+row['title'],' '.join([row['scene'],row['gdb'],row['care']]),'./gdb.html#gdb-vergleich-'+row['id'],'GdB')
 for row in gdb['overlaps']:add('gdb-overlap-'+row['id'],'Gesamt-GdB: '+row['title'],row['explanation'],'./gdb.html#gdb-zusammenspiel-'+row['id'],'GdB')
@@ -73,7 +75,8 @@ for n in Parse((ROOT/'abrechnung.html').read_text()).root.all():
  if not (id.startswith('haus-fall-') or id.startswith('firma-') or id.startswith('bildfall-')):continue
  head=next(n.all('summary' if id.startswith('haus-fall-') else 'h3'))
  add('local-'+id,clean(head.text()),n.text(),'./abrechnung.html#'+id,'Firmen vor Ort' if id.startswith('firma-') else 'Beispiel',{'waesche':'Wäscherei Textilreinigung Wäsche Abholservice','essen':'Essen auf Rädern Menüservice Mahlzeiten Lieferung','fahrt':'Fahrdienst Taxi Krankenfahrt','fenster':'Fenster Reinigung','garten':'Gartenpflege'}.get(n.attrs.get('data-provider-type'),''))
-release={'version':'2026.12.13.11','date':'13.12.2026','changes':[
+release={'version':'2026.12.13.12','date':'13.12.2026','changes':[
+{'title':'Pflegeplanungssimulator','items':['Vier bebilderte fiktive Fälle mit 20 Entscheidungen, Ziel-Ist-Vergleich, Musterplanung, Reflexion und Druck.']},
 {'title':'Dokumentations- und Übergabelabor','items':['Vier fiktive Dokumentationsfälle, 20 Zuordnungen mit Begründungen, vier SBAR-Muster und druckbare Übungen.']},
 {'title':'Therapeutisches Verlaufsstudio','items':['Drei fiktive vierwöchige Verläufe, 60 Beobachtungsgelegenheiten, interaktive Wochenvergleiche und druckbare Fallakten.']},
 {'title':'Entscheidungslabor','items':['Vier fiktive Lernfälle mit tatsächlich unterschiedlichen Folgebegegnungen, Entscheidungsprotokoll und Reflexion.']},

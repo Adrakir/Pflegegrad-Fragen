@@ -408,6 +408,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://www.bibb.de/dienst/publikationen/download/20123",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://www.bibb.de/dienst/publikationen/download/20516",
       "pages": [
         "pflegeakademie.html"
@@ -672,6 +680,14 @@
     },
     {
       "url": "https://www.gesetze-im-internet.de/pflaprv/anlage_2.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/pflbg/__4.html",
       "pages": [
         "pflegeakademie.html"
       ],
