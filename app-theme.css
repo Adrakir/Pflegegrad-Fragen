@@ -8,6 +8,6 @@ html.wh-dark:not(.contrast) .ak-organ img{background:#f8f3eb}
 #app-theme-toggle{min-height:44px}
 @media print{#app-theme-toggle,#cp-dark{display:none!important}html.wh-dark:not(.contrast){color-scheme:light;--bg:#fff;--paper:#fff;--ink:#111;--muted:#333;--line:#888;--purple:#504260;--green:#3d6052;--light:#ece8f0;--sage:#eaf2ec}}
 /* Accent surfaces retain white text and sufficient foreground contrast. */
-html.wh-dark:not(.contrast){--purple:#68588d}
+html.wh-dark:not(.contrast){--purple:#c7b9e8}
 html.wh-dark:not(.contrast) :is(.primary,.brand-icon,.category.active,.toast,.section-nav a[aria-current="page"],.cta-fixed,.cp-primary){background:#68588d;color:#fff!important}
 html.wh-dark:not(.contrast) :is(.section-nav a:not([aria-current]),.subtle){color:var(--ink)}
