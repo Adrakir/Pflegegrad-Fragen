@@ -8,6 +8,7 @@ vt=runpy.run_path(str(R/'build-vertiefung.py'))
 yw=runpy.run_path(str(R/'build-wegweiser.py'))
 sm=runpy.run_path(str(R/'build-simulation.py'))
 vl=runpy.run_path(str(R/'build-verlauf.py'))
+dk=runpy.run_path(str(R/'build-doku.py'))
 questions=[line.split('\t') for line in (R/'akademie-quiz.tsv').read_text().splitlines() if line.strip()]
 assert len(questions)==33 and all(len(q)==6 for q in questions)
 d['quiz']=questions
@@ -28,6 +29,7 @@ html=html.replace('__VERTIEFUNG__',vt['sections']).replace('__VERTIEFUNG_DATA__'
 html=html.replace('__WEGWEISER__',yw['section']).replace('./wegweiser.css"',yw['asset']('wegweiser.css')+'"').replace('./wegweiser.js"',yw['asset']('wegweiser.js')+'"')
 html=html.replace('__SIMULATION__',sm['section']).replace('__SIM_DATA__',sm['data']).replace('./simulation.css"',sm['asset']('simulation.css')+'"').replace('./simulation.js"',sm['asset']('simulation.js')+'"')
 html=html.replace('__VERLAUF__',vl['section']).replace('__VL_DATA__',vl['data']).replace('./verlauf.css"',vl['asset']('verlauf.css')+'"').replace('./verlauf.js"',vl['asset']('verlauf.js')+'"')
+html=html.replace('__DOKU__',dk['section']).replace('__DK_DATA__',dk['data']).replace('./doku.css"',dk['asset']('doku.css')+'"').replace('./doku.js"',dk['asset']('doku.js')+'"')
 for a in ['akademie.css','akademie.js']:
  html=html.replace('./'+a+'"','./'+a+'?v='+hashlib.sha256((R/a).read_bytes()).hexdigest()[:12]+'"')
  shutil.copy2(R/a,R/'dist'/a)

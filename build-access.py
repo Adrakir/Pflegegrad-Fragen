@@ -73,7 +73,8 @@ for n in Parse((ROOT/'abrechnung.html').read_text()).root.all():
  if not (id.startswith('haus-fall-') or id.startswith('firma-') or id.startswith('bildfall-')):continue
  head=next(n.all('summary' if id.startswith('haus-fall-') else 'h3'))
  add('local-'+id,clean(head.text()),n.text(),'./abrechnung.html#'+id,'Firmen vor Ort' if id.startswith('firma-') else 'Beispiel',{'waesche':'Wäscherei Textilreinigung Wäsche Abholservice','essen':'Essen auf Rädern Menüservice Mahlzeiten Lieferung','fahrt':'Fahrdienst Taxi Krankenfahrt','fenster':'Fenster Reinigung','garten':'Gartenpflege'}.get(n.attrs.get('data-provider-type'),''))
-release={'version':'2026.12.13.10','date':'13.12.2026','changes':[
+release={'version':'2026.12.13.11','date':'13.12.2026','changes':[
+{'title':'Dokumentations- und Übergabelabor','items':['Vier fiktive Dokumentationsfälle, 20 Zuordnungen mit Begründungen, vier SBAR-Muster und druckbare Übungen.']},
 {'title':'Therapeutisches Verlaufsstudio','items':['Drei fiktive vierwöchige Verläufe, 60 Beobachtungsgelegenheiten, interaktive Wochenvergleiche und druckbare Fallakten.']},
 {'title':'Entscheidungslabor','items':['Vier fiktive Lernfälle mit tatsächlich unterschiedlichen Folgebegegnungen, Entscheidungsprotokoll und Reflexion.']},
 {'title':'Rollenwegweiser','items':['Acht Perspektiven mit je vier direkt verlinkten Schritten, freiwillige lokale Lernmarkierungen ohne dauerhafte Speicherung.']},

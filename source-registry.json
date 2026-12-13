@@ -408,6 +408,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://www.bibb.de/dienst/publikationen/download/20516",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://www.bkk-firmus.de/beratung-und-service/downloads",
       "pages": [
         "online-applications.json",
@@ -590,6 +598,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://www.ein-step.de/haufige-fragen",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://www.g-ba.de/richtlinien/12/",
       "pages": [
         "pflegeakademie.html"
@@ -612,6 +628,14 @@
         "abrechnung.html"
       ],
       "lastContentReview": "2026-10-27",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/bgb/__630f.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
     },
     {
