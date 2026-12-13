@@ -103,9 +103,10 @@
       "url": "https://md-bund.de/fileadmin/dokumente/Publikationen/SPV/Begutachtungsgrundlagen/261016_MDB_48_002_RICHTLINIE_PFLEGE_2026_16.pdf",
       "pages": [
         "index.html",
-        "pflegegradrechner.html"
+        "pflegegradrechner.html",
+        "pflegewerkstatt.html"
       ],
-      "lastContentReview": "2026-10-24",
+      "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
     },
     {
@@ -357,7 +358,8 @@
     {
       "url": "https://www.bibb.de/dienst/publikationen/de/16560",
       "pages": [
-        "pflegezentrum.html"
+        "pflegezentrum.html",
+        "pflegewerkstatt.html"
       ],
       "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
@@ -590,9 +592,10 @@
       "pages": [
         "index.html",
         "pflegegradrechner.html",
-        "kinderfall.html"
+        "kinderfall.html",
+        "pflegewerkstatt.html"
       ],
-      "lastContentReview": "2026-12-12",
+      "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
     },
     {

@@ -122,3 +122,7 @@ Das Kinderfallbeispiel enthält ein getrennt gekennzeichnetes fiktives Rechenmod
 ## Pflegezentrum – 13.12.2026
 
 [Pflegezentrum](https://adrakir.github.io/Pflegegrad-Fragen/pflegezentrum.html) ergänzt die bestehende Anwendung um zehn rollenbezogene Bereiche. Daten in `zentrum-data.json`, Build in `build-zentrum.py`, interaktive Abläufe, Lernfeedback, PDF-Filter und Druckauswahl in `zentrum.js`, Gestaltung in `zentrum.css`. Alle Fälle fiktiv; keine zusätzliche Speicherung oder Übertragung. Die Pflegeapp bleibt eine Lern-/Orientierungshilfe, keine professionelle Patientenakte. Details: [Konzept](PFLEGEZENTRUM-KONZEPT.md).
+
+## Pflegewerkstatt (13.12.2026)
+Zusätzliche Seite `pflegewerkstatt.html`: altersabhängige Entwicklungsvergleichswerte nach den BR September 2026, Sonderregel bis zum 18-Monats-Stichtag, eigener Frühförderungswert und getrennte Einordnung. Fünf fiktive Fallakten mit 35 konkreten Tagebuchbeobachtungen, elf vereinfachte curriculare Lernfelder, fünf Kompetenzstationen und druckbare Übungen. Keine klinische Freigabe und kein Ausbildungsnachweis.
+Die verschlüsselte Sicherung arbeitet mit Web Crypto (AES-GCM, PBKDF2-SHA-256, 600.000 Iterationen, zufälligem Salz und IV) und einer festen Liste von vier lokalen Speicherbereichen. Export und bestätigte Wiederherstellung sind optional; die Ursprungsdaten im Browser sind dadurch nicht verschlüsselt. Sitzungsdaten werden bewusst nicht exportiert. Passwortverlust ist nicht rückgängig zu machen. Test: `node verify-werkstatt.cjs`.
