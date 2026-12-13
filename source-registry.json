@@ -67,6 +67,22 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://github.com/Adrakir/Pflegegrad-Fragen/actions",
+      "pages": [
+        "pflegecampus.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://github.com/Adrakir/Pflegegrad-Fragen/commits/main/",
+      "pages": [
+        "pflegecampus.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://hannover-patiententransport.de/",
       "pages": [
         "abrechnung.html"
@@ -121,7 +137,8 @@
       "url": "https://md-bund.de/themen/pflegebeduerftigkeit-und-pflegebegutachtung/begutachtungs-richtlinien.html",
       "pages": [
         "fallbeispiel.html",
-        "pflegezentrum.html"
+        "pflegezentrum.html",
+        "pflegecampus.html"
       ],
       "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
@@ -359,7 +376,8 @@
       "url": "https://www.bibb.de/dienst/publikationen/de/16560",
       "pages": [
         "pflegezentrum.html",
-        "pflegewerkstatt.html"
+        "pflegewerkstatt.html",
+        "pflegecampus.html"
       ],
       "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
@@ -539,6 +557,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://www.g-ba.de/themen/veranlasste-leistungen/heilmittel/verordnung-heilmittel-vertragsaerzte/",
+      "pages": [
+        "pflegecampus.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://www.g-ba.de/themen/veranlasste-leistungen/krankenbefoerderung/",
       "pages": [
         "abrechnung.html"
@@ -692,6 +718,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__7a.html",
+      "pages": [
+        "pflegecampus.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://www.gesetze-im-internet.de/sgb_11/anlage_1.html",
       "pages": [
         "fallbeispiel.html",
@@ -728,9 +762,10 @@
       "url": "https://www.gesetze-im-internet.de/sgg/__84.html",
       "pages": [
         "gdb.html",
-        "index.html"
+        "index.html",
+        "pflegecampus.html"
       ],
-      "lastContentReview": "2026-10-27",
+      "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
     },
     {

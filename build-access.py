@@ -33,7 +33,7 @@ def node_json(code):return json.loads(subprocess.check_output(['node','-e',code]
 records=[]
 def add(id,title,text,url,group,tags=''):
  records.append(dict(id=id,title=title,text=clean(text),url=url,group=group,tags=tags))
-for page,group in [('index.html','Pflegewissen'),('abrechnung.html','Abrechnung'),('gdb.html','GdB'),('kinderfall.html','Fallbeispiel Kinder'),('pflegezentrum.html','Pflegezentrum'),('pflegewerkstatt.html','Pflegewerkstatt')]:
+for page,group in [('index.html','Pflegewissen'),('abrechnung.html','Abrechnung'),('gdb.html','GdB'),('kinderfall.html','Fallbeispiel Kinder'),('pflegezentrum.html','Pflegezentrum'),('pflegewerkstatt.html','Pflegewerkstatt'),('pflegecampus.html','Pflegecampus')]:
  tree=Parse((ROOT/page).read_text()).root
  for n in tree.all('section'):
   id=n.attrs.get('id');heads=list(n.all('h2'))
@@ -73,7 +73,8 @@ for n in Parse((ROOT/'abrechnung.html').read_text()).root.all():
  if not (id.startswith('haus-fall-') or id.startswith('firma-') or id.startswith('bildfall-')):continue
  head=next(n.all('summary' if id.startswith('haus-fall-') else 'h3'))
  add('local-'+id,clean(head.text()),n.text(),'./abrechnung.html#'+id,'Firmen vor Ort' if id.startswith('firma-') else 'Beispiel',{'waesche':'Wäscherei Textilreinigung Wäsche Abholservice','essen':'Essen auf Rädern Menüservice Mahlzeiten Lieferung','fahrt':'Fahrdienst Taxi Krankenfahrt','fenster':'Fenster Reinigung','garten':'Gartenpflege'}.get(n.attrs.get('data-provider-type'),''))
-release={'version':'2026.12.13.3','date':'13.12.2026','changes':[
+release={'version':'2026.12.13.4','date':'13.12.2026','changes':[
+{'title':'Pflegecampus','items':['Acht rollenbezogene Bereiche mit Beratungsbegleiter, Pflegeplanung, Therapie-Zielbogen, Lernpfad mit 33 Aufgaben und 11 Prüfungsfragen, Unterrichtsplanung, Pflegekalender und persönlicher Wunschansicht.','Drei neue fiktive Fallverläufe, zehn Praxisstationen, Campusstand optional lokal speichern und verschlüsselt sichern.']},
 {'title':'Pflegewerkstatt','items':['Altersbezogener Kinderrechner einschließlich Säuglingsregel, fünf weitere fiktive Fallakten mit 35 Tagebucheinträgen, elf Lernfelder und fünf Kompetenzstationen.','Verschlüsselte, ausdrücklich gewählte Sicherung vier lokal gespeicherter Bereiche.']},
 {'title':'Weidenherz-Pflegezentrum','items':['Zehn rollenbezogene Lern- und Arbeitsbereiche, zehn fiktive Fälle, 40 Ablaufschritte und 20 Übungen mit Musterbegründungen.','Neun ausfüllbare Lernarbeitsblätter, Budgetrest-Rechner, zentrale PDF-Dokumentenbibliothek, lokale Druck-Checkliste und reizarmer Modus. Bestehende Werkzeuge bleiben erreichbar.','Leon: 14-Tage-Tagebuch, Gesamtakte mit 58 Seiten, 64 Kriterien und Kinderrechner 11–17. Für jüngere Kinder die separate Pflegewerkstatt verwenden.']},
 {'title':'Pflegegrad bei Kindern','items':['Neues ausführliches fiktives Fallbeispiel mit Tagesablauf, sechs Modulen, Tagebuch, Antrag und Checkliste.','Separates fiktives Pflegegrad-3-Rechenmodell mit Einzelpunkten und Gewichtung. In Suche, Vorlesen und Offline-Lesen eingebunden. Der Erwachsenen-Rechner bleibt unverändert.']},
@@ -96,11 +97,11 @@ for asset in ['care-reader.js','app-access.js','app-access.css','app-public.json
  shutil.copy2(ROOT/asset,ROOT/'dist'/asset)
 reader_js=hashlib.sha256((ROOT/'care-reader.js').read_bytes()).hexdigest()[:12]
 js=hashlib.sha256((ROOT/'app-access.js').read_bytes()).hexdigest()[:12];css=hashlib.sha256((ROOT/'app-access.css').read_bytes()).hexdigest()[:12]
-for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html']:
+for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html']:
  html=(ROOT/page).read_text().replace('</head>',f'<link rel="stylesheet" href="./app-access.css?v={css}"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./assets/app-icon-192.png"></head>').replace('</body>',f'<script src="./care-reader.js?v={reader_js}"></script><script src="./app-access.js?v={js}"></script></body>')
  (ROOT/page).write_text(html);(ROOT/'dist'/page).write_text(html)
 # Cache only an explicit public allowlist; never cache arbitrary requests or runtime form state.
-pages=['./','./index.html','./pflegewissen.html','./fallbeispiel.html','./pflegegradrechner.html','./abrechnung.html','./gdb.html','./meine-vorbereitung.html','./kinderfall.html','./pflegezentrum.html','./pflegewerkstatt.html']
+pages=['./','./index.html','./pflegewissen.html','./fallbeispiel.html','./pflegegradrechner.html','./abrechnung.html','./gdb.html','./meine-vorbereitung.html','./kinderfall.html','./pflegezentrum.html','./pflegewerkstatt.html','./pflegecampus.html']
 assets=set(['./app-public.json','./manifest.webmanifest','./assets/app-icon-192.png','./assets/app-icon-512.png'])
 for page in pages[1:]:
  for url in re.findall(r'(?:src|href)="(\./[^"#]+)"',(ROOT/page[2:]).read_text()):

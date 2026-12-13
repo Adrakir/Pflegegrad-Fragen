@@ -1,0 +1,21 @@
+/* Browser end-to-end checks, install Playwright + Chromium before running. */
+const assert=require('node:assert/strict'),http=require('node:http'),fs=require('node:fs'),path=require('node:path');
+const {chromium,devices}=require('playwright');
+const root=path.resolve('dist'),mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.pdf':'application/pdf','.webmanifest':'application/manifest+json'};
+const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://localhost'),file=path.resolve(root,'.'+decodeURIComponent(u.pathname==='/ ' ? '/index.html' : u.pathname==='/'?'/index.html':u.pathname));if(!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);res.end();return;}res.setHeader('content-type',mime[path.extname(file)]||'application/octet-stream');fs.createReadStream(file).pipe(res);});
+(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;let browser=await chromium.launch({headless:true});try{
+for(const [name,opts] of [['Desktop',{viewport:{width:1440,height:950}}],['iPhone',devices['iPhone 13']],['iPad',devices['iPad Mini']],['Android',devices['Pixel 7']]]){const context=await browser.newContext(opts),page=await context.newPage(),errors=[];page.on('pageerror',err=>errors.push(err.message));
+for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html']){const resp=await page.goto(base+'/'+file);assert.equal(resp.status(),200,name+' '+file);assert(await page.locator('main').count(),name+' '+file);}
+await page.locator('#c-old').fill('40');await page.locator('#c-new').fill('55');assert.match(await page.locator('#cp-compare').innerText(),/15 Punkte/);
+await page.locator('#c-budget').fill('125');await page.locator('#c-spend').fill('130');assert.match(await page.locator('#cp-budget').innerText(),/5 €/);
+await page.locator('#cp-care-demo').click();assert.match(await page.locator('#p-person').inputValue(),/Karl/);
+await page.locator('#cp-routine-demo').click();assert.equal(await page.locator('#cp-routine li').count(),5);
+await page.locator('#cp-learning-done').click();assert.match(await page.locator('#cp-learning-status').innerText(),/1 von 33/);
+await page.locator('#cp-quiz button').first().click();assert(await page.locator('#cp-quiz-next').isEnabled());
+await page.locator('#cp-task-title').fill('Testtermin');await page.locator('#cp-task-date').fill('2026-12-13');await page.locator('#cp-task-add').click();assert.match(await page.locator('#cp-task-list').innerText(),/Testtermin/);
+await page.locator('#cp-wishes button').first().click();assert.match(await page.locator('#cp-wish-result').innerText(),/Ruhe/);
+await page.locator('#cp-simple').click();assert(!await page.locator('#beratung').isVisible());await page.locator('#cp-simple').click();assert(await page.locator('#beratung').isVisible());
+await page.locator('#cp-dark').click();assert(await page.locator('html').evaluate(x=>x.classList.contains('cp-dark')));await page.locator('#cp-dark').click();
+await page.locator('#cp-save').click();assert.match(await page.locator('#cp-store-status').innerText(),/gespeichert/);
+assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+3),false,name+' Campus horizontal overflow');assert.deepEqual(errors,[],name+' JS errors');await context.close();console.log('PASS '+name+' – elf Seiten, Campus-Funktionen und kein horizontaler Überlauf.');}
+}finally{await browser.close();server.close();}})().catch(e=>{console.error(e);server.close();process.exitCode=1;});

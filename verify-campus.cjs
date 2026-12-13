@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),E=require('./campus-engine.js'),W=require('./werkstatt-engine.js'),D=require('./campus-data.json');
+(async()=>{
+assert.equal(D.roles.length,8);assert.equal(D.lessons.length,11);assert.equal(D.skills.length,10);assert.equal(D.therapy.length,3);assert.equal(D.anatomy.length,6);assert.equal(D.newCases.length,3);
+for(const c of D.newCases){assert.equal(c[2].split(';').length,6);assert.equal(c[3].split(';').length,7);}
+assert.equal(E.compare('55','60.5'),5.5);assert.equal(E.compare('0','0'),0);assert.equal(E.compare('','0'),null);assert.equal(E.compare('101','3'),null);
+assert.equal(E.budget(125,130),-5);assert.equal(E.budget(0,0),0);assert.equal(E.budget(-1,5),null);assert.deepEqual(E.move(['a','b','c'],1,-1),['b','a','c']);assert.deepEqual(E.move(['a','b'],0,-1),['a','b']);assert.equal(E.assess([2,1,1,0,2]),6);assert.equal(E.assess([2,1]),null);
+assert(E.date('2026-12-13'));assert(!E.date('2026-02-31'));const state=E.clean({fields:{'c-situation':'hello','c-budget':'200','untrusted':'x'},tasks:[{id:'one',title:'Termin',date:'2026-12-13',done:true},{id:'one',title:'Duplikat',date:'2026-12-13'},{id:'bad',title:'Fehler',date:'bad'}],routine:['first','second'],done:['01:1','01:1','12:1'],competence:{Beobachtung:2,Reflexion:5}});assert.equal(state.tasks.length,1);assert.equal(state.done.length,1);assert.equal(state.fields.untrusted,undefined);assert.equal(state.competence.Reflexion,undefined);
+const entries={[E.KEY]:JSON.stringify(state)},file=await W.encrypt(entries,'CampusTestPasswort!');assert.deepEqual(await W.decrypt(file,'CampusTestPasswort!'),entries);await assert.rejects(W.decrypt(file,'NichtDasPasswort'));
+const A=require('./app-access.js'),publicData=require('./app-public.json');assert(A.findPublic(publicData.records,'Pflegeakademi').length>0);assert(A.findPublic(publicData.records,'mdk').length>0);
+const html=fs.readFileSync('pflegecampus.html','utf8');for(const r of D.roles)assert(html.includes('id="'+r[0]+'"'));assert(fs.readFileSync('sw.js','utf8').includes('./pflegecampus.html'));assert(JSON.parse(fs.readFileSync('app-public.json')).records.some(r=>r.group==='Pflegecampus'));
+console.log('PASS: 8 Rollen, 11 Lernfelder, 10 Praxisstationen, 3 Fallverläufe, Budget, Vergleich, Kalender, Lernstand, Datenvalidierung, verschlüsselte Sicherung, Offline/Suche.');
+})().catch(e=>{console.error(e);process.exit(1)});
