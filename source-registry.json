@@ -59,6 +59,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://gesund.bund.de/notaufnahme",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://gesund.bund.de/verhinderungspflege",
       "pages": [
         "abrechnung.html"
@@ -558,9 +566,18 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://www.g-ba.de/richtlinien/12/",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://www.g-ba.de/themen/veranlasste-leistungen/heilmittel/verordnung-heilmittel-vertragsaerzte/",
       "pages": [
-        "pflegecampus.html"
+        "pflegecampus.html",
+        "pflegeakademie.html"
       ],
       "lastContentReview": "2026-12-13",
       "reviewAfterDays": 90
@@ -811,6 +828,30 @@
     },
     {
       "url": "https://www.gesundheitsinformation.de/",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/alzheimer-demenz-leben-und-alltag.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/nicht-medikamentoese-behandlung-bei-parkinson-krankheit.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/schlaganfall.html",
       "pages": [
         "pflegeakademie.html"
       ],

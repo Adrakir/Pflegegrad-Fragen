@@ -73,7 +73,8 @@ for n in Parse((ROOT/'abrechnung.html').read_text()).root.all():
  if not (id.startswith('haus-fall-') or id.startswith('firma-') or id.startswith('bildfall-')):continue
  head=next(n.all('summary' if id.startswith('haus-fall-') else 'h3'))
  add('local-'+id,clean(head.text()),n.text(),'./abrechnung.html#'+id,'Firmen vor Ort' if id.startswith('firma-') else 'Beispiel',{'waesche':'Wäscherei Textilreinigung Wäsche Abholservice','essen':'Essen auf Rädern Menüservice Mahlzeiten Lieferung','fahrt':'Fahrdienst Taxi Krankenfahrt','fenster':'Fenster Reinigung','garten':'Gartenpflege'}.get(n.attrs.get('data-provider-type'),''))
-release={'version':'2026.12.13.5','date':'13.12.2026','changes':[
+release={'version':'2026.12.13.6','date':'13.12.2026','changes':[
+{'title':'Therapiewerkstatt','items':['Drei bebilderte Therapiebereiche; fünf komplexe Fallverläufe mit 15 Entscheidungen, Musterpflegeplänen und Kommunikationstafel.','Interaktive Anatomie-Lernbegriffe für sechs Organsysteme.']},
 {'title':'Pflegeakademie','items':['Sechs bebilderte Anatomie-Lernmodule, 33 Unterrichtseinheiten, 33 Prüfungsfragen mit Lösungen, drei offene Prüfungsfälle und Kompetenzraster.','Gemeinsamer Dunkelmodus mit gespeicherter Darstellungsvorliebe.']},
 {'title':'Pflegecampus','items':['Acht rollenbezogene Bereiche mit Beratungsbegleiter, Pflegeplanung, Therapie-Zielbogen, Lernpfad mit 33 Aufgaben und 11 Prüfungsfragen, Unterrichtsplanung, Pflegekalender und persönlicher Wunschansicht.','Drei neue fiktive Fallverläufe, zehn Praxisstationen, Campusstand optional lokal speichern und verschlüsselt sichern.']},
 {'title':'Pflegewerkstatt','items':['Altersbezogener Kinderrechner einschließlich Säuglingsregel, fünf weitere fiktive Fallakten mit 35 Tagebucheinträgen, elf Lernfelder und fünf Kompetenzstationen.','Verschlüsselte, ausdrücklich gewählte Sicherung vier lokal gespeicherter Bereiche.']},

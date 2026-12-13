@@ -12,6 +12,15 @@ await page.locator('#ak-year').selectOption('2');assert.equal(await page.locator
 await page.locator('#ak-set').selectOption('0');await page.locator('#ak-start').click();for(let i=0;i<11;i++)await page.locator('#ak-quiz button').first().click();assert.match(await page.locator('#ak-quiz h3').innerText(),/von 11/);assert.equal(await page.locator('.ak-review').count(),11);
 await page.locator('.ak-score').first().selectOption('2');assert.match(await page.locator('#ak-rubric-result').innerText(),/2 von 10/);
 assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3),false,name+' Academy overflow');
+assert.equal(await page.locator('.th-card').count(),3);assert.equal(await page.locator('.th-case').count(),5);
+await page.locator('.th-card').first().locator('.th-next').click();assert.match(await page.locator('.th-step-status').first().innerText(),/Schritt 2/);
+await page.locator('.th-card').first().locator('.th-check').nth(1).click();assert.match(await page.locator('.th-feedback').first().innerText(),/Passend/);
+await page.locator('#th-demo').click();assert.match(await page.locator('#th-wish').inputValue(),/Kleidung/);await page.locator('#th-goal-reset').click();assert.equal(await page.locator('#th-wish').inputValue(),'');
+await page.locator('#th-case-filter').selectOption('leon-team');assert.equal(await page.locator('.th-case:visible').count(),1);
+const tc=page.locator('[data-case="leon-team"]');assert(await tc.locator('.th-case-next').isDisabled());for(const [i,j] of [1,2,0].entries()){await tc.locator('.th-stage:visible .th-case-choice').nth(j).click();if(i<2)await tc.locator('.th-case-next').click();}assert.match(await tc.locator('.th-case-result').innerText(),/3 von 3/);await tc.locator('.th-case-reset').click();assert.match(await tc.locator('.th-case-status').innerText(),/0 von 3/);
+await page.locator('.th-phrase').nth(1).click();assert.match(await page.locator('#th-phrase-display').innerText(),/Pause/);await page.locator('#th-clear').click();assert.match(await page.locator('#th-phrase-display').innerText(),/Was möchten/);
+await page.locator('.th-structures summary').first().click();await page.locator('.th-structure').first().click();assert.match(await page.locator('.th-structure-info').first().innerText(),/Knorpel/);
+assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3),false,name+' Therapy overflow');
 await page.locator('#app-theme-toggle').click();
 for(const f of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegeakademie.html','pflegecampus.html']){await page.goto(base+'/'+f);assert(await page.locator('html').evaluate(x=>x.classList.contains('wh-dark')),name+' dark persistence '+f);const bg=await page.locator('body').evaluate(x=>getComputedStyle(x).backgroundColor);assert.match(bg,/rgb\(21, 28, 28\)/,name+' dark body '+f);}
 await page.locator('#cp-dark').click();
