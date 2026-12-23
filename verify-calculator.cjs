@@ -65,3 +65,32 @@ module.exports={boot,blank,data,E};
  delete restored.answers['6.2'].uncertain;
  assert.equal(E.calculate(data,restored.answers).grade,2);
 }
+
+{
+ const W=require('./wechsel.js'),S=require('./calculator-session.js'),limits=require('./care-benefits.json').reform;
+ const leon=require('./leon-case-data.json').answers;
+ for(const [year,floors] of [[2026,[12.5,27,47.5,70,90]],[2027,[15,30,50,70,90]]]){
+  floors.forEach((v,i)=>{assert.equal(E.grade(v-.01,year),i);assert.equal(E.grade(v,year),i+1);assert.equal(E.grade(v,year,true),Math.min(5,i+2));});
+ }
+ for(const [m,edges,amount] of [[1,[2,4,7,10],2.5],[4,[4,10,25,40],10],[6,[2,4,7,12],3.75]])
+ edges.forEach((v,i)=>{assert.equal(E.weighted(m,v-1,2027),i*amount);assert.equal(E.weighted(m,v,2027),(i+1)*amount);});
+ const r=E.calculate(data,leon,2027);
+ assert.deepEqual([r.total,r.grade],[41.25,2]);
+ assert.deepEqual(E.compare(r.modules.map(m=>m.raw)).map(x=>[x.total,x.grade]),[[51.25,3],[41.25,2]]);
+ const input={reason:'repeat',date:'2027-01-02',prior:'3',visit:''};
+ assert.match(W.comparison(r.modules.map(m=>m.raw),input,true),/allein rechtfertigt keine Herabstufung/);
+ assert.equal(E.ruleYear(input),2027);
+ for(const reason of ['first','raise','appeal','new'])assert.equal(E.ruleYear({reason,date:'2026-12-31',visit:'2027-02-01'}),2026);
+ for(const date of ['2027-02-29','2026-02-30','2028-01-01','','<a>'])assert.equal(E.ruleYear({date}),null);
+ assert.deepEqual(S.read(data,S.backup(data,{answers:leon,settings:{transition:input}})).settings.transition,input);
+ assert.equal(S.normalize(data,{answers:leon}).settings.transition,undefined);
+ assert.equal(E.calculate(data,{},2027).grade,null);
+ assert.deepEqual(W.budget(limits,2,false,[900,1000,0,90]),{annual:1639,sub:200,relief:303,overAnnual:0,overSub:0,overRelief:0});
+ assert.equal(W.budget(limits,1,false,[0,0,0,0]).relief,0);
+ assert.equal(W.budget(limits,1,true,[0,0,0,0]).relief,393);
+ assert.equal(W.budget(limits,3,false,[1600,1900,38.99,0]).sub,.01);
+ assert.equal(W.budget(limits,4,false,[2376,0,0,0]).overSub,1);
+ assert.equal(W.budget(limits,5,false,[2900,639,30,0]).overAnnual,30);
+ assert.equal(W.budget(limits,5,false,[0,0,-1,0]),null);
+ console.log('PASS: Jahreswechsel, Schutz, Stichtag, Leon, Budgets und Datensicherung.');
+}

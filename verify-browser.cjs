@@ -6,6 +6,43 @@ const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://local
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;let browser=await chromium.launch({headless:true});try{
 for(const [name,opts] of [['Desktop',{viewport:{width:1440,height:950}}],['iPhone',devices['iPhone 13']],['iPad',devices['iPad Mini']],['Android',devices['Pixel 7']]]){const context=await browser.newContext(opts),page=await context.newPage(),errors=[];page.on('pageerror',err=>errors.push(err.message));
 for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html']){const resp=await page.goto(base+'/'+file);assert.equal(resp.status(),200,name+' '+file);assert(await page.locator('main').count(),name+' '+file);}
+{
+ const hit=async selector=>page.locator(selector).evaluate(el=>el.click());
+ const checkDate=async()=>{
+  await page.locator('#rw-date').fill('2027-01-10');
+  await page.locator('#rw-date').dispatchEvent('change');
+  assert.match(await page.locator('#rw-response').textContent(),/Bewertungsregeln 2027/);
+  assert(await page.locator('#rechtsstand').evaluate(el=>el.scrollWidth<=el.clientWidth+2),name+' picker width');
+ };
+ await page.goto(base+'/index.html#jahreswechsel');
+ await hit('[data-rw-demo="first"]');
+ assert.match(await page.locator('#rw-response').textContent(),/Bewertungsregeln 2026/);
+ await page.locator('#rw-reason').selectOption('repeat');
+ await checkDate();
+ assert(await page.locator('#rw-visitbox').isHidden());
+ await hit('#rw-y27');await hit('#gradePicker [data-grade="1"]');
+ assert.match(await page.locator('#gradeCards').textContent(),/Nur Bestand/);
+ assert.match(await page.locator('#gradeSummary').textContent(),/15 bis unter 30/);
+ await hit('#rw-y26');
+ assert.match(await page.locator('#gradeSummary').textContent(),/12,5 bis unter 27/);
+ await page.goto(base+'/abrechnung.html#leistungen2027');
+ await page.locator('#rw-vp').fill('900');await page.locator('#rw-kp').fill('1000');
+ assert.match(await page.locator('#rw-balance').textContent(),/1.639,00.*200,00/);
+ await page.locator('#rw-grade').selectOption('1');await page.locator('#rw-existing').selectOption('yes');
+ assert.match(await page.locator('#rw-balance').textContent(),/393,00/);
+ await page.goto(base+'/pflegegradrechner.html#rechtsstand');await checkDate();
+ assert.match(await page.locator('label[for="duration"]').textContent(),/hoher Wahrscheinlichkeit/);
+ await page.goto(base+'/kinderfall.html#kind-rechner');await checkDate();
+ assert.match(await page.locator('#leon-score').textContent(),/41,25 Punkte/);
+ assert.match(await page.locator('#rw-output').textContent(),/51,25 Punkte/);
+ await page.goto(base+'/pflegewerkstatt.html#kinderrechner');await hit('#wk-demo');await checkDate();
+ assert.match(await page.locator('#wk-result').textContent(),/Bewertung 2027/);
+ await page.goto(base+'/melanie.html#melanie-module');
+ await page.locator('#melanie-jahre').evaluate(el=>el.open=true);
+ await page.locator('#melanie-jahre select').selectOption('10');
+ assert.match(await page.locator('#melanie-jahre .rw-example-out').textContent(),/46,25 Punkte/);
+ assert(await page.locator('#melanie-jahre .rw-table').evaluate(el=>el.getBoundingClientRect().right<=innerWidth+1),name+' table');
+}
 await page.goto(base+'/melanie.html');
 assert.equal(await page.locator('.mq').count(),100);
 assert.equal(await page.locator('.day').count(),14);

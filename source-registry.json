@@ -27,6 +27,15 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://dserver.bundestag.de/brd/2026/0727-26.pdf",
+      "pages": [
+        "index.html",
+        "abrechnung.html"
+      ],
+      "lastContentReview": "2026-12-23",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://fensterreinigung-hannover.de/kontakt/",
       "pages": [
         "abrechnung.html"
@@ -140,6 +149,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://md-bund.de/fileadmin/dokumente/Publikationen/SPV/Begutachtungsgrundlagen/20261218_MDB_48_002_RICHTLINIEN_PFLEGE_2027_01_01.pdf",
+      "pages": [
+        "index.html"
+      ],
+      "lastContentReview": "2026-12-23",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://md-bund.de/fileadmin/dokumente/Publikationen/SPV/Begutachtungsgrundlagen/261016_MDB_48_002_RICHTLINIE_PFLEGE_2026_16.pdf",
       "pages": [
         "index.html",
@@ -160,6 +177,7 @@
     {
       "url": "https://md-bund.de/richtlinien-publikationen/richtlinien/grundlagen-fuer-begutachtungen-und-qualitaetspruefungen/pflegebeduerftigkeit.html",
       "pages": [
+        "index.html",
         "melanie.html"
       ],
       "lastContentReview": "2026-12-23",
@@ -528,6 +546,15 @@
         "index.html"
       ],
       "lastContentReview": "2026-10-24",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/guv-21-lp/pnog",
+      "pages": [
+        "index.html",
+        "abrechnung.html"
+      ],
+      "lastContentReview": "2026-12-23",
       "reviewAfterDays": 90
     },
     {

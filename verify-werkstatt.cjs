@@ -6,6 +6,7 @@ const food=data.modules[3].items[7];assert.equal(W.rawPoints(food,'3',20),6);ass
 const answers={};for(const m of data.modules)for(const i of m.items)answers[i.id]={choice:i.kind==='continence'?'na':'0'};
 assert.equal(W.calculate(data,answers,72,false,'','0').total,0);
 assert.equal(W.calculate(data,answers,12,true,'yes','0').grade,3); // 20 raw nutrition -> 30 weighted -> PG 3
+assert.equal(W.calculate(data,answers,12,true,'yes','0',2027).total,20);assert.equal(W.calculate(data,answers,12,true,'yes','0',2027).grade,2);
 assert.equal(W.calculate(data,answers,12,true,'no','0').grade,0);
 assert.equal(W.calculate(data,{},72,false,'','').total,null);
 assert.equal(W.calculate(data,answers,12,false,'','0'),null);

@@ -1,6 +1,7 @@
 {
   "checked": "24.10.2026",
   "year": 2026,
+  "reform": {"quarter":393,"annual":3539,"caps":[0,1100,1650,2375,3000],"checked":"23.12.2026"},
   "reliefMonthly": 131,
   "consumablesMonthly": 42,
   "homeAdaptationPerMeasure": 4180,

@@ -36,3 +36,12 @@ assert.equal((elements.get('#benefitRows').innerHTML.match(/<tr /g)||[]).length,
 assert.equal(fs.readFileSync('pflegewissen.html','utf8'),html);
 assert.doesNotMatch(html,/__[A-Z_]+__/);
 console.log('PASS: 2026 official amounts, all grades, cents and combination endpoints, PG1 exclusion, shared-budget cap, invalid input, preserved notes, navigation and print.');
+run("selectedGrade=1; $('#rw-y27').onclick()");
+assert.match(elements.get('#gradeSummary').innerHTML,/15 bis unter 30/);
+assert.match(elements.get('#gradeCards').innerHTML,/Nur Bestand/);
+assert.match(elements.get('#benefitRows').innerHTML,/393/);
+run('selectedGrade=3;renderGrade()');
+assert.match(elements.get('#gradeSummary').innerHTML,/50 bis unter 70/);
+assert.match(elements.get('#gradeExtras').innerHTML,/1.650/);
+run("$('#rw-y26').onclick()");
+assert.match(elements.get('#gradeSummary').innerHTML,/47,5 bis unter 70/);

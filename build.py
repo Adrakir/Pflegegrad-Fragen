@@ -205,5 +205,6 @@ for page in PAGES:
  (root/page).write_text(html);(root/'dist'/page).write_text(html)
 # Theme assets must be in the offline allowlist; JS mounts after shared controls.
 # Shared public index, application comfort controls, and optional offline bundle.
+runpy.run_path(str(root/'build-wechsel.py'))
 runpy.run_path(str(root/'build-sources.py'))
 runpy.run_path(str(root/'build-access.py'))
