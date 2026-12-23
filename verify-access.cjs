@@ -20,3 +20,19 @@ for(const req of [{method:'POST',url:scope+'index.html',mode:'navigate'},{method
 const keys=[...stores.keys()].filter(k=>k.startsWith('pflegegrad-fragen-public-'));assert.equal(keys.length,1);const cached=stores.get(keys[0]);assert.ok([...cached.keys()].some(u=>u.endsWith('app-public.json')));assert.ok([...cached.keys()].some(u=>u.endsWith('.pdf')));
 console.log('PASS: public search records including GdB, direct case/criterion targets, complete speech chunk sequence, six preparation paths/PG1 limits, manifest/icons, offline installation, offline fallback, no POST/external/private runtime caching, scoped cache cleanup.');
 })().catch(e=>{console.error(e);process.exitCode=1;});
+
+const melanie=fs.readFileSync('melanie.html','utf8');
+assert.equal(melanie,fs.readFileSync('dist/melanie.html','utf8'));
+const melanieRecords=data.records.filter(r=>r.group==='Melanie');
+assert.equal(melanieRecords.length,107);
+assert.equal(melanieRecords.filter(r=>/^melanie-f\d+$/.test(r.id)).length,100);
+assert.equal(new Set(melanieRecords.map(r=>r.id)).size,107);
+assert(melanieRecords.every(r=>melanie.includes('id="'+r.id+'"')));
+assert(A.findPublic(data.records,'Melanie Fatigue').some(r=>r.group==='Melanie'));
+for(const file of ['melanie.html','assets/melanie.webp','melanie.css','melanie.js']){
+ assert(fs.readFileSync('sw.js','utf8').includes('./'+file));
+ assert(fs.existsSync('dist/'+file));
+}
+assert.equal((melanie.match(/class="day"/g)||[]).length,14);
+assert.equal((melanie.match(/class="scene s/g)||[]).length,4);
+assert(!/__\w+__/.test(melanie));

@@ -43,6 +43,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://gesund.bund.de/depression",
+      "pages": [
+        "melanie.html"
+      ],
+      "lastContentReview": "2026-12-23",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://gesund.bund.de/entlastungsbetrag",
       "pages": [
         "abrechnung.html"
@@ -147,6 +155,14 @@
         "kinderfall.html"
       ],
       "lastContentReview": "2026-12-12",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://md-bund.de/richtlinien-publikationen/richtlinien/grundlagen-fuer-begutachtungen-und-qualitaetspruefungen/pflegebeduerftigkeit.html",
+      "pages": [
+        "melanie.html"
+      ],
+      "lastContentReview": "2026-12-23",
       "reviewAfterDays": 90
     },
     {
@@ -318,6 +334,14 @@
         "abrechnung.html"
       ],
       "lastContentReview": "2026-10-27",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+      "pages": [
+        "melanie.html"
+      ],
+      "lastContentReview": "2026-12-23",
       "reviewAfterDays": 90
     },
     {
@@ -722,9 +746,10 @@
       "url": "https://www.gesetze-im-internet.de/sgb_11/__14.html",
       "pages": [
         "fallbeispiel.html",
-        "kinderfall.html"
+        "kinderfall.html",
+        "melanie.html"
       ],
-      "lastContentReview": "2026-12-12",
+      "lastContentReview": "2026-12-23",
       "reviewAfterDays": 90
     },
     {
@@ -733,9 +758,10 @@
         "index.html",
         "pflegegradrechner.html",
         "kinderfall.html",
-        "pflegewerkstatt.html"
+        "pflegewerkstatt.html",
+        "melanie.html"
       ],
-      "lastContentReview": "2026-12-13",
+      "lastContentReview": "2026-12-23",
       "reviewAfterDays": 90
     },
     {

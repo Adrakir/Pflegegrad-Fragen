@@ -6,6 +6,38 @@ const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://local
 (async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;let browser=await chromium.launch({headless:true});try{
 for(const [name,opts] of [['Desktop',{viewport:{width:1440,height:950}}],['iPhone',devices['iPhone 13']],['iPad',devices['iPad Mini']],['Android',devices['Pixel 7']]]){const context=await browser.newContext(opts),page=await context.newPage(),errors=[];page.on('pageerror',err=>errors.push(err.message));
 for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html']){const resp=await page.goto(base+'/'+file);assert.equal(resp.status(),200,name+' '+file);assert(await page.locator('main').count(),name+' '+file);}
+await page.goto(base+'/melanie.html');
+assert.equal(await page.locator('.mq').count(),100);
+assert.equal(await page.locator('.day').count(),14);
+assert.equal(await page.locator('button.scene').count(),4);
+assert(await page.locator('.intro .scene img').evaluate(img=>img.naturalWidth>0));
+assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3),false,name+' Melanie overflow');
+await page.locator('button.scene').first().click();
+assert(await page.locator('#zoom').isVisible());
+await page.locator('#zoom button').click();
+await page.locator('[data-voice="m"]').click();
+assert.equal(await page.locator('.moment .a:visible').count(),0);
+await page.locator('.calendar a').nth(8).click();
+await page.locator('#melanie-tag9[open]').waitFor({state:'attached'});
+await page.locator('#topic').selectOption('3');
+assert.equal(await page.locator('.mq:visible').count(),10);
+await page.locator('#query').fill('Durst');
+assert.equal(await page.locator('.mq:visible').count(),1);
+await page.locator('#reset').click();
+await page.locator('#checks input').first().check();
+assert.match(await page.locator('#progress').innerText(),/1 von 6/);
+await page.locator('#restart').click();
+await page.locator('.tools summary').click();
+await page.locator('#large').click();
+await page.locator('#app-theme-toggle').click();
+assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3),false,name+' Melanie large dark overflow');
+await page.locator('#app-theme-toggle').click();await page.locator('#large').click();
+await page.goto(base+'/melanie.html#melanie-f100');
+await page.locator('#melanie-f100[open]').waitFor({state:'attached'});
+await page.evaluate(()=>window.dispatchEvent(new Event('beforeprint')));
+assert.equal(await page.locator('.mq[open]').count(),100);
+await page.evaluate(()=>window.dispatchEvent(new Event('afterprint')));
+assert.equal(await page.locator('.mq[open]').count(),1);
 await page.goto(base+'/pflegeakademie.html');assert.equal(await page.locator('.ak-organ').count(),6);
 await page.locator('.ak-organ').first().locator('.ak-next').click();assert.match(await page.locator('.ak-step-status').first().innerText(),/Schritt 2/);
 await page.locator('#ak-year').selectOption('2');assert.equal(await page.locator('.ak-lesson:visible').count(),11);

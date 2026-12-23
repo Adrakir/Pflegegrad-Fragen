@@ -192,6 +192,17 @@ for page in PAGES:
    card='<aside class="shared-next"><strong>Pflegeakademie</strong><p><a href="./pflegeakademie.html#rollenwegweiser">Mein Weg · acht Perspektiven</a> · <a href="./pflegeakademie.html#anatomie">Visuelle Anatomie</a> · <a href="./pflegeakademie.html#unterricht">33 Unterrichtseinheiten</a> · <a href="./pflegeakademie.html#pruefung">Prüfungstraining</a> · <a href="./pflegeakademie.html#therapiewerkstatt">Therapie</a> · <a href="./pflegeakademie.html#komplexe-faelle">Komplexe Fälle</a> · <a href="./pflegeakademie.html#kommunikationstafel">Wünsche zeigen</a> · <a href="./pflegeakademie.html#anatomie-atlas">Anatomieatlas</a> · <a href="./pflegeakademie.html#pruefungslabor">Prüfungslabor</a> · <a href="./pflegeakademie.html#entscheidungslabor">Entscheidungslabor</a> · <a href="./pflegeakademie.html#verlaufsstudio">Verlaufsstudio</a> · <a href="./pflegeakademie.html#dokumentationslabor">Dokumentation &amp; Übergabe</a> · <a href="./pflegeakademie.html#pflegeplanungssimulator">Pflegeplanungssimulator</a></p></aside>'
    html=html[:marker.end()]+card+html[marker.end():]
  (root/page).write_text(html);(root/'dist'/page).write_text(html)
+# Add the adult case without altering the existing case's form or storage.
+runpy.run_path(str(root/'build-melanie.py'))
+for page in PAGES:
+ html=(root/page).read_text()
+ link='<a class="subtle" href="./melanie.html">Melanie · 19 Jahre</a>'
+ html=re.sub(r'(<nav class="section-nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+link+m[3],html,count=1,flags=re.S)
+ if page in ['index.html','pflegewissen.html','fallbeispiel.html']:
+  marker=re.search(r'<main[^>]*>',html)
+  card='<aside class="shared-next"><strong><a href="./melanie.html">Melanie, 19 · Wenn die Kraft zum Aufstehen fehlt</a></strong><p>Depression, Fatigue und Hilfe durch die Mutter · <a href="./melanie.html#melanie-alltag">Bildergeschichte</a> · <a href="./melanie.html#melanie-woche">14 Tage</a> · <a href="./melanie.html#melanie-fragen">100 Fragen an Melanie</a></p></aside>'
+  html=html[:marker.end()]+card+html[marker.end():]
+ (root/page).write_text(html);(root/'dist'/page).write_text(html)
 # Theme assets must be in the offline allowlist; JS mounts after shared controls.
 # Shared public index, application comfort controls, and optional offline bundle.
 runpy.run_path(str(root/'build-sources.py'))

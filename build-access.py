@@ -75,7 +75,19 @@ for n in Parse((ROOT/'abrechnung.html').read_text()).root.all():
  if not (id.startswith('haus-fall-') or id.startswith('firma-') or id.startswith('bildfall-')):continue
  head=next(n.all('summary' if id.startswith('haus-fall-') else 'h3'))
  add('local-'+id,clean(head.text()),n.text(),'./abrechnung.html#'+id,'Firmen vor Ort' if id.startswith('firma-') else 'Beispiel',{'waesche':'Wäscherei Textilreinigung Wäsche Abholservice','essen':'Essen auf Rädern Menüservice Mahlzeiten Lieferung','fahrt':'Fahrdienst Taxi Krankenfahrt','fenster':'Fenster Reinigung','garten':'Gartenpflege'}.get(n.attrs.get('data-provider-type'),''))
-release={'version':'2026.12.13.12','date':'13.12.2026','changes':[
+# Only the authored, public examples enter the search and speech index.
+melanie=Parse((ROOT/'melanie.html').read_text()).root
+for n in melanie.all('section'):
+ id=n.attrs['id']
+ title=clean(next(n.all('h2')).text())
+ body=next(n.all('p')).text() if id=='melanie-fragen' else n.text()
+ add(id,'Melanie · '+title,body,'./melanie.html#'+id,'Melanie','Depression Fatigue')
+for n in melanie.all('details'):
+ if n.attrs.get('class')!='mq':continue
+ id=n.attrs['id']
+ add(id,'Melanie · '+clean(next(n.all('summary')).text()),'Fiktive Antwort. '+next(n.all('p')).text(),'./melanie.html#'+id,'Melanie')
+release={'version':'2026.12.23.1','date':'23.12.2026','changes':[
+{'title':'Melanie, 19 Jahre','items':['Neuer fiktiver Fall mit vier Illustrationen, zwei Perspektiven, 14 Tagebucheinträgen und 100 Fragen zur Begutachtung.']},
 {'title':'Pflegeplanungssimulator','items':['Vier bebilderte fiktive Fälle mit 20 Entscheidungen, Ziel-Ist-Vergleich, Musterplanung, Reflexion und Druck.']},
 {'title':'Dokumentations- und Übergabelabor','items':['Vier fiktive Dokumentationsfälle, 20 Zuordnungen mit Begründungen, vier SBAR-Muster und druckbare Übungen.']},
 {'title':'Therapeutisches Verlaufsstudio','items':['Drei fiktive vierwöchige Verläufe, 60 Beobachtungsgelegenheiten, interaktive Wochenvergleiche und druckbare Fallakten.']},
@@ -111,11 +123,11 @@ for asset in ['app-theme.css','app-theme.js']:
  shutil.copy2(ROOT/asset,ROOT/'dist'/asset)
 theme_css=hashlib.sha256((ROOT/'app-theme.css').read_bytes()).hexdigest()[:12]
 theme_js=hashlib.sha256((ROOT/'app-theme.js').read_bytes()).hexdigest()[:12]
-for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html']:
+for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html','melanie.html']:
  html=(ROOT/page).read_text().replace('</head>',f'<link rel="stylesheet" href="./app-access.css?v={css}"><link rel="stylesheet" href="./app-theme.css?v={theme_css}"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./assets/app-icon-192.png"></head>').replace('</body>',f'<script src="./care-reader.js?v={reader_js}"></script><script src="./app-access.js?v={js}"></script><script src="./app-theme.js?v={theme_js}"></script></body>')
  (ROOT/page).write_text(html);(ROOT/'dist'/page).write_text(html)
 # Cache only an explicit public allowlist; never cache arbitrary requests or runtime form state.
-pages=['./','./index.html','./pflegewissen.html','./fallbeispiel.html','./pflegegradrechner.html','./abrechnung.html','./gdb.html','./meine-vorbereitung.html','./kinderfall.html','./pflegezentrum.html','./pflegewerkstatt.html','./pflegecampus.html','./pflegeakademie.html']
+pages=['./','./index.html','./pflegewissen.html','./fallbeispiel.html','./pflegegradrechner.html','./abrechnung.html','./gdb.html','./meine-vorbereitung.html','./kinderfall.html','./pflegezentrum.html','./pflegewerkstatt.html','./pflegecampus.html','./pflegeakademie.html','./melanie.html']
 assets=set(['./app-public.json','./manifest.webmanifest','./assets/app-icon-192.png','./assets/app-icon-512.png'])
 for page in pages[1:]:
  for url in re.findall(r'(?:src|href)="(\./[^"#]+)"',(ROOT/page[2:]).read_text()):
