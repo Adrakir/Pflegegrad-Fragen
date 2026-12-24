@@ -80,16 +80,18 @@ melanie=Parse((ROOT/'melanie.html').read_text()).root
 for n in melanie.all('section'):
  id=n.attrs['id']
  title=clean(next(n.all('h2')).text())
- body=next(n.all('p')).text() if id=='melanie-fragen' else n.text()
+ body=next(n.all('p')).text() if id in ('melanie-fragen','melanie-woche') else n.text()
  add(id,'Melanie · '+title,body,'./melanie.html#'+id,'Melanie','Depression Fatigue')
 for n in melanie.all('details'):
+ if n.attrs.get('class')=='day':
+  add(n.attrs['id'],'Melanie · '+clean(next(n.all('summary')).text()),n.text(),'./melanie.html#'+n.attrs['id'],'Melanie','Pflegetagebuch Beispiel')
  if n.attrs.get('class')!='mq':continue
  id=n.attrs['id']
  add(id,'Melanie · '+clean(next(n.all('summary')).text()),'Fiktive Antwort. '+next(n.all('p')).text(),'./melanie.html#'+id,'Melanie')
 add('system-jahre','Systemintegrator · Jahresvergleich','Übung zur Selbstversorgung mit den Regeln für 2026 und 2027.','./fallbeispiel.html#system-jahre','Jahresvergleich')
-release={'version':'2026.12.23.2','date':'23.12.2026','changes':[
+release={'version':'2026.12.24.1','date':'24.12.2026','changes':[
 {'title':'Pflegegrade 2026 und 2027','items':['Stichtag und Besitzstand prüfen, Module in den Rechnern vergleichen und Restbudgets für 2027 berechnen.']},
-{'title':'Melanie, 19 Jahre','items':['Neuer fiktiver Fall mit vier Illustrationen, zwei Perspektiven, 14 Tagebucheinträgen und 100 Fragen zur Begutachtung.']},
+{'title':'Melanie, 19 Jahre','items':['Ausgefülltes Pflegetagebuch mit 97 Beobachtungen, 14 Tagesverläufen und PDF. Die 100 Fragen und die Rechenübung greifen die Musterwochen auf.']},
 {'title':'Pflegeplanungssimulator','items':['Vier bebilderte fiktive Fälle mit 20 Entscheidungen, Ziel-Ist-Vergleich, Musterplanung, Reflexion und Druck.']},
 {'title':'Dokumentations- und Übergabelabor','items':['Vier fiktive Dokumentationsfälle, 20 Zuordnungen mit Begründungen, vier SBAR-Muster und druckbare Übungen.']},
 {'title':'Therapeutisches Verlaufsstudio','items':['Drei fiktive vierwöchige Verläufe, 60 Beobachtungsgelegenheiten, interaktive Wochenvergleiche und druckbare Fallakten.']},

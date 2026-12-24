@@ -24,9 +24,9 @@ console.log('PASS: public search records including GdB, direct case/criterion ta
 const melanie=fs.readFileSync('melanie.html','utf8');
 assert.equal(melanie,fs.readFileSync('dist/melanie.html','utf8'));
 const melanieRecords=data.records.filter(r=>r.group==='Melanie');
-assert.equal(melanieRecords.length,107);
+assert.equal(melanieRecords.length,121);
 assert.equal(melanieRecords.filter(r=>/^melanie-f\d+$/.test(r.id)).length,100);
-assert.equal(new Set(melanieRecords.map(r=>r.id)).size,107);
+assert.equal(new Set(melanieRecords.map(r=>r.id)).size,121);
 assert(melanieRecords.every(r=>melanie.includes('id="'+r.id+'"')));
 assert(A.findPublic(data.records,'Melanie Fatigue').some(r=>r.group==='Melanie'));
 for(const file of ['melanie.html','assets/melanie.webp','melanie.css','melanie.js']){
@@ -36,3 +36,24 @@ for(const file of ['melanie.html','assets/melanie.webp','melanie.css','melanie.j
 assert.equal((melanie.match(/class="day"/g)||[]).length,14);
 assert.equal((melanie.match(/class="scene s/g)||[]).length,4);
 assert(!/__\w+__/.test(melanie));
+
+const days=JSON.parse(fs.readFileSync('melanie-verlauf.json','utf8'));
+assert.equal(days.length,14);
+assert.equal(melanieRecords.filter(r=>/^melanie-tag\d+$/.test(r.id)).length,14);
+assert.equal(days.flatMap(d=>d.entries).length,97);
+assert.equal((melanie.match(/<time datetime="/g)||[]).length,97);
+const pdf='formulare/Melanie_Pflegetagebuch_Beispiel.pdf';
+assert.deepEqual(fs.readFileSync(pdf),fs.readFileSync('dist/'+pdf));
+assert.ok(fs.readFileSync('sw.js','utf8').includes('./'+pdf));
+for (const [i,day] of days.entries()) {
+ const page=i+3+(i>=7?1:0);
+ assert.ok(melanie.includes(pdf+'#page='+page+'"'));
+ const record=melanieRecords.find(r=>r.id==='melanie-tag'+(i+1));
+ assert.ok(record.text.includes(day.weekday));
+ assert.ok(record.text.includes(day.entries[0].text));
+}
+for(const [i,mins,ml] of [[0,1068,8760],[7,860,8420]]){
+ const entries=days.slice(i,i+7).flatMap(d=>d.entries);
+ assert.equal(entries.reduce((s,d)=>s+d.minutes,0),mins);
+ assert.equal(entries.reduce((s,d)=>s+(d.ml||0),0),ml);
+}

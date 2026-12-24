@@ -145,3 +145,38 @@ footer h2{font-size:1.5rem}
  body[data-print="diary"] main #melanie-woche,body[data-print="questions"] main #melanie-fragen,body[data-print="plan"] main #melanie-plan{display:block!important;break-before:auto}
  main:before{content:"Melanie, 19 Jahre   ·   Fiktives Fallbeispiel zur Pflegebegutachtung";font-weight:700}
 }
+
+/* Tagebuch und Einzelbeobachtungen */
+.journal-jump{display:inline-block;margin:.6rem 0 0 .4rem;padding:.65rem .25rem;font-weight:650}
+.journal-book{display:grid;grid-template-columns:1fr auto;align-items:center;gap:1.25rem;border-block:1px solid var(--line);border-left:4px solid var(--green);background:var(--sage);margin:1rem 0 2rem;padding:clamp(1rem,3vw,2rem);border-radius:0 16px 16px 0}
+.journal-pdf{display:grid;justify-items:center;gap:.45rem}
+.journal-pdf .go{margin:0;align-items:center}
+.journal-pdf a[download]{padding:.4rem;font-weight:600}
+#melanie-kalender{scroll-margin-top:1rem}
+.diary h4{font-family:Georgia,serif;font-size:1.4rem;margin:1.7rem 0 .55rem}
+.day .day-log{margin:.65rem 1rem}
+.day .day-log summary{font-weight:600}
+.day-log blockquote{margin:1rem;font-size:1.15rem}
+.day-log ol{list-style:none;padding:0 1rem;margin:0}
+.day-log li{display:grid;grid-template-columns:4rem 1fr;border-top:1px solid var(--line);padding:.9rem 0;gap:.25rem}
+.day-log time{color:var(--green);font-weight:650;font-variant-numeric:tabular-nums}
+.day-log li span{color:var(--muted);font-size:.92em;display:inline-block;margin-left:.4rem}
+.day-log li p{margin:.25rem 0 0;padding:0;max-width:70ch}
+.day-log p.day-total{background:var(--sage);padding:.8rem 1rem}
+.day-links{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:0 1rem .55rem;gap:.2rem 1rem}
+.day-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media(max-width:720px){
+ .journal-book{grid-template-columns:1fr;gap:.75rem}
+ .journal-pdf{border-top:1px solid var(--line);padding-top:1rem}
+ .journal-pdf .go{justify-content:center;width:100%}
+ .journal-jump{margin:.5rem 0 0}
+ .day .day-log{margin:.6rem .5rem}
+ .day-log li{grid-template-columns:1fr}
+ .day-log li span{display:block;margin-left:0}
+ .day-log ol{padding:0 .75rem}
+}
+@media print{
+ .journal-jump,.journal-pdf,.day-links,.day-log{display:none!important}
+ .journal-book{display:block;padding:.5rem .75rem;margin:.5rem 0 1rem}
+ .diary h4{break-after:avoid}
+}

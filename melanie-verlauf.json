@@ -1,0 +1,758 @@
+[
+  {
+    "weekday": "Montag",
+    "quote": "Ich hatte das Trinken ganz vergessen. Als Mama mich erinnert hat, konnte ich das Glas selbst nehmen.",
+    "entries": [
+      {
+        "time": "07.40",
+        "topic": "Tagesbeginn",
+        "text": "Melanie war wach, blieb aber liegen. Auf meinen ersten Vorschlag reagierte sie kaum. Ich kam zweimal zurück, bot zwei Möglichkeiten an und wartete. Sie wählte Frühstück vor der Wäsche.",
+        "minutes": 22
+      },
+      {
+        "time": "08.10",
+        "topic": "Frühstück",
+        "text": "Das Wasser stand noch unberührt am Bett. Nach zwei Ansprachen blieb ich sitzen. Melanie hob das Glas selbst. Ich öffnete den Joghurt und half ihr nach zwei Pausen weiterzuessen. Sie aß etwa die Hälfte.",
+        "minutes": 24,
+        "ml": 120
+      },
+      {
+        "time": "10.15",
+        "topic": "Toilette",
+        "text": "Melanie rief mich. Ich begleitete sie bis zur Tür, wartete draußen und ging mit ihr zurück. Kein Anheben. Ihre Kleidung richtete sie selbst. Zurück im Bett trank sie nach Erinnerung.",
+        "minutes": 10,
+        "ml": 200
+      },
+      {
+        "time": "11.35",
+        "topic": "Waschen",
+        "text": "Ich brachte die Schüssel und reichte ihr den Lappen. Sie wusch das Gesicht selbst, legte den Lappen weg und wollte wieder liegen. Weitere Wäsche fiel aus. Ich stellte die Sachen weg.",
+        "minutes": 13
+      },
+      {
+        "time": "13.20",
+        "topic": "Mittagessen",
+        "text": "Ich zerteilte das Gemüse. Nach wenigen Bissen stoppte sie. Ich fragte nach der Pause nochmals, setzte mich dazu und begleitete sie, bis etwa zwei Drittel gegessen waren. Sie führte die Gabel selbst.",
+        "minutes": 29,
+        "ml": 300
+      },
+      {
+        "time": "16.10",
+        "topic": "Beschäftigung",
+        "text": "Melanie hatte auf die Frage nach Musik zunächst nicht reagiert. Ich spielte zwei kurze Ausschnitte an. Sie wählte einen davon. Ich blieb für das Lied, danach bat sie um Ruhe und trank auf meinen Hinweis.",
+        "minutes": 14,
+        "ml": 250
+      },
+      {
+        "time": "19.05",
+        "topic": "Abend und Nacht",
+        "text": "Nach mehreren Pausen ermunterte ich sie zum Weiteressen. Sie schaffte eine halbe Scheibe Brot und etwas Quark. Sie putzte nach Vorbereitung selbst die Zähne. Wir vereinbarten die nächste Weckzeit. Bis Mitternacht kein Hilferuf.",
+        "minutes": 28,
+        "ml": 320
+      }
+    ],
+    "review": "Ohne meinen zweiten Besuch blieben Glas und Frühstück zunächst unberührt. Die Gesamtmenge zwischen meinen Besuchen kenne ich nicht."
+  },
+  {
+    "weekday": "Dienstag",
+    "quote": "Das Shirt habe ich ausgesucht. Beim zweiten Ärmel kam ich nicht mehr weiter.",
+    "entries": [
+      {
+        "time": "08.30",
+        "topic": "Aufstehen",
+        "text": "Nach dem Wecker blieb Melanie zugedeckt. Ich kam nach einer Pause wieder, fragte nach ihrem ersten Wunsch und besprach mit ihr das Aufsetzen in kleinen Schritten. Sie drückte sich selbst hoch.",
+        "minutes": 19
+      },
+      {
+        "time": "09.20",
+        "topic": "Tee und Brot",
+        "text": "Melanie sagte, sie habe den Tee vergessen. Ein Hinweis genügte. Ich konnte den Becher stehen lassen. Zum Essen kam ich zurück. Mit mehreren Pausen und Zuspruch aß sie ein halbes Brötchen.",
+        "minutes": 21,
+        "ml": 220
+      },
+      {
+        "time": "10.10",
+        "topic": "Kleidung",
+        "text": "Ich legte zwei Shirts hin. Sie wählte das grüne, zog das alte aus und den ersten Arm selbst durch. Ich hielt den zweiten Ärmel auf. Ich zog ihr die Hose über beide Füße und half an den Knien. Sie zog sie im Liegen hoch.",
+        "minutes": 16
+      },
+      {
+        "time": "11.50",
+        "topic": "Körperpflege",
+        "text": "Ich begleitete den Toilettenweg. Nach ihrer Rückkehr wusch Melanie selbst Hände und Gesicht. Mit ihrer Zustimmung wusch und trocknete ich Brust und Achseln. Beim Kämmen übernahm ich den Hinterkopf.",
+        "minutes": 22,
+        "ml": 200
+      },
+      {
+        "time": "13.40",
+        "topic": "Mittagessen",
+        "text": "Ich schnitt das Fleisch vor. Nach drei Bissen legte sie die Gabel weg. Erst als ich mich wieder dazusetzte und mit ihr eine zweite Pause vereinbarte, aß sie weiter. Etwa die Hälfte der Portion blieb übrig.",
+        "minutes": 30,
+        "ml": 300
+      },
+      {
+        "time": "16.35",
+        "topic": "Angst",
+        "text": "Beim Klingeln erstarrte Melanie und antwortete nicht mehr. Ich klärte, wer vor der Tür war, erklärte ihr die Situation und wartete mit ihr, bis sie sich beruhigte. Dann bat sie selbst darum, heute keinen Besuch hereinzulassen.",
+        "minutes": 18,
+        "ml": 240
+      },
+      {
+        "time": "19.10",
+        "topic": "Abend und Nacht",
+        "text": "Ich half ihr, das Abendessen nach dem ersten Abbruch fortzusetzen. Sie aß eine kleine Schale Suppe. Ich legte die Zahnbürste bereit und erinnerte ans Schlafengehen. Bis Mitternacht kein Hilferuf.",
+        "minutes": 27,
+        "ml": 350
+      }
+    ],
+    "review": "Beim ersten Trinken konnte ich weggehen. Beim Essen brauchte sie mich über längere Zeit. Das ist bei ihr ein wichtiger Unterschied."
+  },
+  {
+    "weekday": "Mittwoch",
+    "quote": "Bitte lies mir die Nachricht nicht noch einmal vor. Ich möchte das Handy weglegen.",
+    "entries": [
+      {
+        "time": "08.05",
+        "topic": "Tagesbeginn",
+        "text": "Ich musste mehrmals wiederkommen. Melanie sah mich an, konnte aber keinen ersten Schritt wählen. Ich schlug erst das Aufsetzen und später das Waschen vor. Sie setzte sich langsam auf, blieb im Bett.",
+        "minutes": 25
+      },
+      {
+        "time": "08.45",
+        "topic": "Trinkversuch",
+        "text": "Sie schob das Glas weg. Ich fragte nach Beschwerden und akzeptierte die Pause. Beim zweiten Versuch trank sie in meiner Gegenwart selbst wenige Schlucke. Vom Frühstück nahm sie zwei Löffel.",
+        "minutes": 18,
+        "ml": 60
+      },
+      {
+        "time": "09.35",
+        "topic": "Versorgung",
+        "text": "Da sie seit dem Aufwachen erst wenige Schlucke getrunken hatte, rief ich mit ihrem Einverständnis die Praxis an. Ich schilderte die beobachtete Menge und dass sie das Haus kaum verlassen kann. Wir vereinbarten die weitere Abklärung.",
+        "minutes": 12
+      },
+      {
+        "time": "10.50",
+        "topic": "Angst",
+        "text": "Nach einer Nachricht aus der Schulzeit wurde sie ganz still und zitterte. Ich setzte mich zu ihr, sprach ruhig mit ihr und schaltete auf ihren Wunsch den Ton aus. Danach konnte sie mir sagen, was sie brauchte.",
+        "minutes": 26,
+        "ml": 180
+      },
+      {
+        "time": "12.40",
+        "topic": "Waschen und WC",
+        "text": "Ich begleitete sie hin und zurück. Sie wollte die Tür schließen. Für die spätere Intimwäsche legte ich ihr auf Wunsch alles hin. Sie sagte, dass sie es damit selbst schaffe. Die Haare blieben ungewaschen.",
+        "minutes": 15,
+        "ml": 180
+      },
+      {
+        "time": "14.05",
+        "topic": "Mittagessen",
+        "text": "Ich gab ihr Zeit und bot nach dem Abbruch zweimal kleinere Portionen an. Melanie hielt den Löffel. Sie aß mit viel Zuspruch eine halbe Schale Kartoffelbrei. Das Getränk nahm sie auf Erinnerung selbst.",
+        "minutes": 32,
+        "ml": 280
+      },
+      {
+        "time": "18.30",
+        "topic": "Abend und Nacht",
+        "text": "Ich bot das Abendbrot nochmals in kleinen Portionen an und begleitete zwei Essversuche. Sie aß etwas Brot und einen Joghurt. Ich erinnerte noch einmal an das Getränk. Am späten Abend war sie wach, rief mich aber nicht.",
+        "minutes": 33,
+        "ml": 340
+      }
+    ],
+    "review": "Morgens gelang kaum etwas. Ich habe um 09.35 Uhr mit der Praxis telefoniert. Ein Arztbesuch fand an diesem Tag nicht statt."
+  },
+  {
+    "weekday": "Donnerstag",
+    "quote": "Ich wusste, wo das Bad ist. Ich konnte den Weg in diesem Moment trotzdem nicht zu Ende gehen.",
+    "entries": [
+      {
+        "time": "08.15",
+        "topic": "Tagesbeginn",
+        "text": "Als der Wecker klingelte, blieb Melanie liegen. Ich schlug ihr vor, sich aufzusetzen. Ich ließ ihr Zeit und kam zweimal zurück. Als ich bei ihr blieb, setzte sie sich aus eigener Kraft auf.",
+        "minutes": 24
+      },
+      {
+        "time": "09.05",
+        "topic": "Frühstück",
+        "text": "Erst als ich wiederkam und mich neben sie setzte, nahm sie den Becher. Nach einer Pause trank sie weiter. Ich musste ihr noch zweimal helfen, mit dem Frühstück weiterzumachen. Sie aß etwa die Hälfte des Müslis.",
+        "minutes": 27,
+        "ml": 200
+      },
+      {
+        "time": "10.25",
+        "topic": "Weg zum Bad",
+        "text": "Wir wollten zum Waschen ins Bad. An der Zimmertür blieb Melanie stehen und wollte zurück. Ich ging mit ihr wieder zum Bett. Sie legte sich hin. Das Duschen fiel aus.",
+        "minutes": 12
+      },
+      {
+        "time": "11.30",
+        "topic": "Zähne und Haare",
+        "text": "Ich brachte Bürste und Becher ans Bett. Sie hielt die Zahnbürste still, bis ich noch einmal fragte. Sie putzte dann selbst. Ich löste auf ihren Wunsch einen Knoten am Hinterkopf.",
+        "minutes": 15,
+        "ml": 220
+      },
+      {
+        "time": "13.00",
+        "topic": "Mittagessen",
+        "text": "Das Essen stand fast unberührt da. Ich setzte mich dazu und half beim Zerteilen. Mit mehreren Pausen und meinem Zuspruch aß Melanie ungefähr zwei Drittel. Sie hielt das Besteck selbst.",
+        "minutes": 31,
+        "ml": 300
+      },
+      {
+        "time": "16.20",
+        "topic": "Planänderung",
+        "text": "Ein Rückruf verschob sich. Melanie blieb wartend liegen. Ich notierte die neue Zeit, besprach mit ihr die Pause und begleitete sie zur Toilette. Zurück im Zimmer trank sie nach Erinnerung.",
+        "minutes": 17,
+        "ml": 250
+      },
+      {
+        "time": "19.00",
+        "topic": "Abend und Nacht",
+        "text": "Ich blieb bei ihr, bis sie eine halbe Portion Nudeln gegessen hatte, und half beim Wechsel der Hose. Sie zog diese ab den Knien hoch. Ich erinnerte ans Ausschalten des Lichts. Bis Mitternacht kein weiterer Einsatz. Der Ruf um 02.15 Uhr steht am Freitag.",
+        "minutes": 29,
+        "ml": 300
+      }
+    ],
+    "review": "Beim geplanten Gang zur Körperpflege kehrten wir um. Der spätere Toilettengang gelang begleitet. Ich habe beides festgehalten."
+  },
+  {
+    "weekday": "Freitag",
+    "quote": "Heute habe ich von mir aus getrunken. Ich bin froh, dass das auch in unserem Heft steht.",
+    "entries": [
+      {
+        "time": "02.15",
+        "topic": "Angst in der Nacht",
+        "text": "Melanie rief mich aus Angst vor einem anstehenden Gespräch. Ich hörte zu und wir besprachen den ersten Schritt für den Morgen. Sie beruhigte sich und wollte wieder allein sein. Diese Hilfe notiere ich nur als Angstereignis.",
+        "minutes": 20
+      },
+      {
+        "time": "08.35",
+        "topic": "Getränk",
+        "text": "Beim Eintreten sah ich, wie Melanie selbst nach dem bereitgestellten Glas griff. Sie trank ohne Aufforderung. Ich beobachtete die Menge. Für diesen Trinkversuch war keine aktive Hilfe nötig.",
+        "minutes": 0,
+        "ml": 180
+      },
+      {
+        "time": "09.05",
+        "topic": "Tagesbeginn",
+        "text": "Um mit dem Frühstück zu beginnen, brauchte sie mehrere Anläufe. Ich besprach mit ihr wiederholt nur den nächsten Schritt und blieb, bis sie einen Joghurt gegessen hatte. Sie wählte ein frisches Shirt aus.",
+        "minutes": 26,
+        "ml": 170
+      },
+      {
+        "time": "11.15",
+        "topic": "Duschen",
+        "text": "Nach mehreren Pausen erreichten wir gemeinsam das Bad. Melanie wusch im Sitzen Gesicht und Brust. Auf ihre Bitte übernahm ich den übrigen Körper, Haarwäsche und Abtrocknen. Danach half ich bei Hose und Socken. Sie ruhte im Bett.",
+        "minutes": 38
+      },
+      {
+        "time": "14.20",
+        "topic": "Mittagessen",
+        "text": "Als Melanie wieder Kraft zum Essen hatte, wärmte ich die Mahlzeit auf. Ich schnitt alles klein und musste mit ihr wiederholt neu beginnen. Sie aß eine halbe Portion mit eigener Gabel.",
+        "minutes": 26,
+        "ml": 300
+      },
+      {
+        "time": "16.45",
+        "topic": "Kontakt",
+        "text": "Ich fragte nach der Nachricht einer Freundin. Auf Wunsch las ich sie vor. Melanie wollte heute nicht antworten. Ich respektierte das, begleitete den Weg zur Toilette und erinnerte anschließend an den Tee.",
+        "minutes": 15,
+        "ml": 260
+      },
+      {
+        "time": "19.30",
+        "topic": "Abend",
+        "text": "Nach mehrmaligem Zuspruch aß Melanie eine kleine Portion Brot mit Käse. Sie trank, als ich den Becher in Reichweite stellte. Wir vereinbarten den nächsten Morgen. Sie zog ihr Shirt mit einer kurzen Hilfe aus.",
+        "minutes": 24,
+        "ml": 330
+      }
+    ],
+    "review": "Ein selbstständiger Griff zum Glas und erhebliche Hilfe beim Duschen waren am selben Tag möglich. Nach dem Duschen verschob sich das Mittagessen."
+  },
+  {
+    "weekday": "Samstag",
+    "quote": "Ich brauche eine Pause. Bitte frag mich nachher noch einmal, ob ich weiteressen möchte.",
+    "entries": [
+      {
+        "time": "09.20",
+        "topic": "Tagesbeginn",
+        "text": "Sie erzählte von einer unruhigen Nacht ohne Hilferuf. Ich versuchte zweimal, mit ihr das Aufsetzen zu beginnen. Erst nach einer weiteren Pause und ruhigem Zuspruch setzte sie sich selbst an die Bettkante.",
+        "minutes": 23
+      },
+      {
+        "time": "10.00",
+        "topic": "Frühstück",
+        "text": "Das Glas stand noch voll da. Ich bot Tee an, wartete und erinnerte erneut. Sie trank selbst. Nach zwei Bissen legte sie den Löffel weg. Mit Pause und Zuspruch aß sie noch etwas Joghurt. Etwa die Hälfte blieb übrig.",
+        "minutes": 30,
+        "ml": 180
+      },
+      {
+        "time": "11.40",
+        "topic": "Teilwäsche",
+        "text": "Ich stellte die Schüssel hin. Sie wusch Gesicht und Hände. Ich übernahm mit ihrem Einverständnis das Waschen und Abtrocknen des übrigen vorderen Oberkörpers. Sie wollte die Haare heute nicht kämmen.",
+        "minutes": 19,
+        "ml": 200
+      },
+      {
+        "time": "13.35",
+        "topic": "Toilette",
+        "text": "Melanie rief mich. Ich begleitete sie bis zur Tür und auf dem Rückweg. Sie sagte, Kleidung und Reinigung seien ihr allein gelungen. Ich half ihr später mit der frischen Hose und zog ihr die Socken an.",
+        "minutes": 17,
+        "ml": 160
+      },
+      {
+        "time": "14.20",
+        "topic": "Mittagessen",
+        "text": "Ich stellte den Teller bereit. Erst mit wiederholtem Motivieren und zwei Unterbrechungen gelang eine kleine Portion Reis mit Gemüse. Melanie aß mit dem Löffel selbst. Sie trank nach einem Hinweis.",
+        "minutes": 29,
+        "ml": 300
+      },
+      {
+        "time": "17.30",
+        "topic": "Freie Zeit",
+        "text": "Sie ließ das Handy liegen. Ich schlug ein Hörbuch vor, suchte mit ihr eine Stelle und startete es. Sie hörte mit mir fünf Minuten zu. Danach bat sie mich, es auszuschalten.",
+        "minutes": 13,
+        "ml": 180
+      },
+      {
+        "time": "20.00",
+        "topic": "Abend und Nacht",
+        "text": "Ich half ihr nach mehreren Pausen beim Essen einer kleinen Schale Suppe. Sie putzte nach Bereitstellen der Sachen selbst die Zähne. Ich besprach die Ruhezeit mit ihr. Bis Mitternacht kein Hilferuf.",
+        "minutes": 27,
+        "ml": 300
+      }
+    ],
+    "review": "Die Nacht war für Melanie anstrengend. Ich habe nachts nicht geholfen. Ein langsames Frühstück mit mehreren Anläufen war heute wichtiger als unser ursprünglicher Tagesplan."
+  },
+  {
+    "weekday": "Sonntag",
+    "quote": "Heute möchte ich lieber Musik hören. Das Zeichnen fehlt mir, aber ich möchte das Buch nicht aufmachen.",
+    "entries": [
+      {
+        "time": "08.30",
+        "topic": "Tagesbeginn",
+        "text": "Ich öffnete nach Rückfrage den Vorhang. Auf meinen ersten Vorschlag reagierte sie kaum. Ich kam wieder und ging mit ihr langsam durch, was als Nächstes passieren soll. Mit mir daneben setzte sie sich auf.",
+        "minutes": 21
+      },
+      {
+        "time": "09.10",
+        "topic": "Tee und Frühstück",
+        "text": "Ein kurzer Hinweis auf den Tee reichte und ich konnte gehen. Später fand ich das Frühstück unangetastet. Ich setzte mich dazu und half ihr nach zwei Abbrüchen weiterzumachen. Sie aß ein halbes Brötchen.",
+        "minutes": 24,
+        "ml": 200
+      },
+      {
+        "time": "10.55",
+        "topic": "Wäsche und WC",
+        "text": "Ich begleitete den Toilettengang. Sie wusch Gesicht und Hände. Ich übernahm Achseln und Abtrocknen. Für die Intimwäsche bereitete ich nach Rückfrage die Sachen vor und ließ sie allein.",
+        "minutes": 22,
+        "ml": 220
+      },
+      {
+        "time": "13.15",
+        "topic": "Mittagessen",
+        "text": "Ich schnitt festes Gemüse kleiner und schenkte Wasser ein. Melanie legte die Gabel weg. Erst als ich nach der Pause nochmals mit ihr anfing, aß sie weiter. Etwa zwei Drittel waren gegessen.",
+        "minutes": 28,
+        "ml": 310
+      },
+      {
+        "time": "15.30",
+        "topic": "Beschäftigung",
+        "text": "Ich legte das Skizzenbuch in Reichweite. Sie wollte es geschlossen lassen. Ich suchte mit ihr ein Lied, stellte die Lautstärke ein und hörte mit ihr zu. Sie entschied selbst, wann Schluss war.",
+        "minutes": 16,
+        "ml": 210
+      },
+      {
+        "time": "17.05",
+        "topic": "Nächste Woche",
+        "text": "Ich sammelte mit ihr die Fragen für die Praxis und notierte die Rückrufzeit. Sie entschied mit, dass ich das Gespräch eröffnen darf. Wir vereinbarten, dass sie jederzeit eine Pause anzeigen kann.",
+        "minutes": 14,
+        "ml": 150
+      },
+      {
+        "time": "19.15",
+        "topic": "Abend und Nacht",
+        "text": "Ich half ihr mit mehreren Unterbrechungen, ein kleines Brot und Quark zu essen. Melanie putzte nach einer Erinnerung die Zähne selbst. Wir legten das Telefon in Reichweite. Bis Mitternacht kein Hilferuf.",
+        "minutes": 27,
+        "ml": 300
+      }
+    ],
+    "review": "Melanie konnte klar sagen, was sie wollte. Die Wahl der Musik gelang gemeinsam. Ich habe ihren Wunsch akzeptiert, das Zeichnen zu lassen."
+  },
+  {
+    "weekday": "Montag",
+    "quote": "Ich wollte hingehen. Aber schon beim Gedanken an das Wartezimmer wurde mir ganz eng.",
+    "entries": [
+      {
+        "time": "08.50",
+        "topic": "Aufwachen",
+        "text": "Beim Klingeln des Weckers drehte Melanie sich weg. Ich kam später wieder. Sie bat mich zu bleiben. Während wir über den Morgen sprachen, nahm sie selbst den Becher.",
+        "minutes": 19,
+        "ml": 160
+      },
+      {
+        "time": "09.25",
+        "topic": "Frühstück",
+        "text": "Die Brothälfte blieb liegen. Erst als ich sie klein schnitt, griff Melanie zu. Nach der ersten Pause aß sie mit mir noch zwei Stücke.",
+        "minutes": 18,
+        "ml": 120
+      },
+      {
+        "time": "10.10",
+        "topic": "Angst vor dem Termin",
+        "text": "Sie saß auf der Bettkante und zitterte. Wir besprachen ruhig, was am Telefon möglich wäre. Ich legte die Jacke weg und blieb, bis sie sich beruhigt hatte.",
+        "minutes": 24
+      },
+      {
+        "time": "10.40",
+        "topic": "Praxis anrufen",
+        "text": "Melanie nickte, als ich fragte, ob ich anrufen dürfe. Ich sagte den Termin in der Praxis ab und fragte nach einem Hausbesuch. Wir vereinbarten einen Rückruf.",
+        "minutes": 8
+      },
+      {
+        "time": "12.05",
+        "topic": "Toilettenweg",
+        "text": "Ich ging neben ihr. Vor der Tür wartete ich auf ihren Ruf. Auf dem Rückweg blieb sie kurz stehen. Sie stützte sich nicht auf mich.",
+        "minutes": 13,
+        "ml": 210
+      },
+      {
+        "time": "13.30",
+        "topic": "Mittag und Ruhe",
+        "text": "Ich reichte ihr die Schüssel. Nach drei Löffeln hörte sie auf. Ich kam nach einer Pause zurück. Sie aß eine halbe Portion und bat danach um Ruhe.",
+        "minutes": 25,
+        "ml": 230
+      },
+      {
+        "time": "16.45",
+        "topic": "Haare",
+        "text": "Melanie kämmte vorne selbst. Ich half hinten. Sie zeigte auf das Getränk und trank, als ich es näher heranstellte.",
+        "minutes": 9,
+        "ml": 180
+      },
+      {
+        "time": "19.45",
+        "topic": "Abend",
+        "text": "Ich legte die Wäsche bereit, half bei den Socken und erinnerte zweimal an den Tee. Beim Abendessen brauchte sie mich nur am Anfang.",
+        "minutes": 21,
+        "ml": 300
+      }
+    ],
+    "review": "Schon im Zimmer war klar, dass Melanie den Weg nicht schaffen würde. Das Telefonat war kein Praxisbesuch. Ich notiere, welche Hilfe wir trotzdem brauchten."
+  },
+  {
+    "weekday": "Dienstag",
+    "quote": "Ich hatte gar nicht gemerkt, dass das Glas immer noch voll war.",
+    "entries": [
+      {
+        "time": "09.30",
+        "topic": "Erster Versuch",
+        "text": "Melanie wollte weder Tee noch Wasser. Nach einer Pause trank sie in meiner Gegenwart einige Schlucke. Sie nahm nur einen Löffel Quark.",
+        "minutes": 15,
+        "ml": 50
+      },
+      {
+        "time": "10.00",
+        "topic": "Anruf",
+        "text": "Nach Rücksprache mit Melanie rief ich die Praxis an. Ich schilderte die geringe Trinkmenge und fragte, wie wir die Versorgung heute sicherstellen können.",
+        "minutes": 10
+      },
+      {
+        "time": "10.50",
+        "topic": "Rückruf",
+        "text": "Melanie sprach zunächst selbst. Mit ihrer Erlaubnis ergänzte ich die beobachtete Menge. Wir vereinbarten die weitere medizinische Abklärung. Ich schrieb die Absprachen auf.",
+        "minutes": 17,
+        "ml": 120
+      },
+      {
+        "time": "12.20",
+        "topic": "Toilette und Essen",
+        "text": "Ich begleitete den Weg. Danach half ich ihr mit einer sauberen Hose. Das vorbereitete Brot blieb liegen. Mit mehreren Pausen aß sie stattdessen etwas Joghurt.",
+        "minutes": 32,
+        "ml": 190
+      },
+      {
+        "time": "15.10",
+        "topic": "Erneutes Angebot",
+        "text": "Ich zeigte ihr den Becher. Sie sagte, sie habe ihn vergessen. Ich blieb sitzen, während sie trank. Sie legte sich anschließend wieder hin.",
+        "minutes": 14,
+        "ml": 220
+      },
+      {
+        "time": "18.15",
+        "topic": "Abendessen",
+        "text": "Ich blieb beim Essen. Wir unterbrachen zweimal. Melanie führte den Löffel selbst, schaffte aber nur einen Teil der Portion. Wir besprachen die nächsten Schritte mit der Praxis.",
+        "minutes": 33,
+        "ml": 260
+      },
+      {
+        "time": "20.30",
+        "topic": "Vor dem Schlafen",
+        "text": "Nach einem Hinweis griff Melanie selbst zum Getränk. Ich stellte das Telefon in Reichweite. Wir wiederholten, wann sie mich rufen möchte.",
+        "minutes": 11,
+        "ml": 180
+      }
+    ],
+    "review": "Die geringe Aufnahme fiel morgens auf. Wir haben die Praxis am selben Vormittag einbezogen und den weiteren Kontakt abgesprochen."
+  },
+  {
+    "weekday": "Mittwoch",
+    "quote": "Bitte warte draußen. Ich sage dir, wenn ich zurück möchte.",
+    "entries": [
+      {
+        "time": "08.15",
+        "topic": "Trinken",
+        "text": "Ich bot Tee oder Wasser an. Melanie zeigte auf Wasser. Erst als ich blieb und ein zweites Mal fragte, griff sie selbst zum Glas.",
+        "minutes": 16,
+        "ml": 210
+      },
+      {
+        "time": "09.10",
+        "topic": "Frühstück",
+        "text": "Ich öffnete die Packung und half ihr nach einer Unterbrechung weiterzuessen. Sie schaffte einen kleinen Becher Joghurt.",
+        "minutes": 14,
+        "ml": 170
+      },
+      {
+        "time": "10.25",
+        "topic": "Toilette",
+        "text": "Melanie meldete sich von sich aus. Ich ging den kurzen Weg mit ihr und wartete vor der geschlossenen Tür. Als sie rief, begleitete ich sie zum Bett zurück.",
+        "minutes": 12
+      },
+      {
+        "time": "12.45",
+        "topic": "Mittagessen",
+        "text": "Ich schnitt das Gemüse und schenkte ein. Sie aß selbst. Als ich wiederkam, war die halbe Portion noch da. Nach einem kurzen Gespräch aß sie etwas weiter.",
+        "minutes": 23,
+        "ml": 280
+      },
+      {
+        "time": "16.20",
+        "topic": "Nachricht",
+        "text": "Als eine Freundin schrieb, fragte ich, ob ich vorlesen solle. Melanie diktierte einen Satz. Sie las ihn und schickte ihn selbst ab. Danach schloss sie die Augen.",
+        "minutes": 15,
+        "ml": 250
+      },
+      {
+        "time": "19.30",
+        "topic": "Abend",
+        "text": "Mit einer Erinnerung ging das Trinken gut. Ich half beim Wechsel der Hose und reichte die Zahnbürste. Sie putzte selbst und entschied, die Haarpflege auf morgen zu verschieben.",
+        "minutes": 22,
+        "ml": 320
+      }
+    ],
+    "review": "Ich konnte beobachten, wie der Weg gelang. Was hinter der geschlossenen Tür passierte, weiß nur Melanie. Ich schreibe es deshalb nicht als eigene Beobachtung auf."
+  },
+  {
+    "weekday": "Donnerstag",
+    "quote": "Ich möchte die Hände waschen. Für die Haare ist es mir heute zu viel.",
+    "entries": [
+      {
+        "time": "09.15",
+        "topic": "Tee",
+        "text": "Ich wies auf die Tasse hin. Melanie nahm sie und trank selbst. Wie viel sie nach meinem Weggehen noch getrunken hat, habe ich nicht gesehen.",
+        "minutes": 5,
+        "ml": 150
+      },
+      {
+        "time": "10.00",
+        "topic": "Waschen",
+        "text": "Ich brachte die Schüssel ans Bett. Melanie wusch ihre Hände. Sie wollte die Haare heute nicht waschen. Ich half mit dem Handtuch und räumte die Schüssel weg.",
+        "minutes": 12
+      },
+      {
+        "time": "11.00",
+        "topic": "Toilette und Frühstück",
+        "text": "Ich ging neben ihr bis zur Tür und zurück. Wir teilten ein Brötchen. Ich half beim Bestreichen. Nach zwei Anläufen hatte sie eine Hälfte gegessen.",
+        "minutes": 26,
+        "ml": 240
+      },
+      {
+        "time": "12.40",
+        "topic": "Angst",
+        "text": "Eine unbekannte Nummer erschien auf dem Handy. Melanie wurde blass und brachte kein Wort heraus. Ich blieb, sprach ruhig mit ihr und wir legten zusammen fest, wer zurückruft.",
+        "minutes": 19
+      },
+      {
+        "time": "14.15",
+        "topic": "Mittag",
+        "text": "Ich schnitt das Essen klein. Nach der ersten Pause bat sie mich zu bleiben. Sie aß mit der Gabel selbst und trank auf meinen Hinweis.",
+        "minutes": 20,
+        "ml": 310
+      },
+      {
+        "time": "17.30",
+        "topic": "Ruhe",
+        "text": "Ich schlug Musik vor. Melanie wollte Stille. Ich stellte das Glas näher und zog auf ihren Wunsch den Vorhang zu. Sie entschied selbst, wann sie ruhen wollte.",
+        "minutes": 8,
+        "ml": 210
+      },
+      {
+        "time": "20.10",
+        "topic": "Abendessen",
+        "text": "Sie aß erst, nachdem ich ihr eine kleinere Portion aufgetan hatte. Ich half bei den Socken und legte das Telefon bereit.",
+        "minutes": 17,
+        "ml": 270
+      }
+    ],
+    "review": "Bei der Körperpflege half es, eine Sache auszuwählen. Eine Stunde später konnte Melanie mit meiner Begleitung wieder kurz aufstehen."
+  },
+  {
+    "weekday": "Freitag",
+    "quote": "Mir fiel ein, dass ich früher gern gezeichnet habe. Heute habe ich nur eine Linie geschafft.",
+    "entries": [
+      {
+        "time": "08.40",
+        "topic": "Wasser",
+        "text": "Ich kam herein, als sie bereits nach dem bereitgestellten Glas griff. Sie trank ohne einen Hinweis. Ich habe bei diesem Trinkversuch nicht geholfen.",
+        "minutes": 0,
+        "ml": 200
+      },
+      {
+        "time": "09.25",
+        "topic": "Frühstück und Bad",
+        "text": "Melanie entschied sich für Brot. Ich half beim Schneiden, wartete nach einer Pause und ging anschließend mit ihr ins Bad. Sie wusch selbst das Gesicht. Ich half beim Abtrocknen.",
+        "minutes": 24,
+        "ml": 190
+      },
+      {
+        "time": "11.50",
+        "topic": "Zeichnen",
+        "text": "Melanie bat um einen Stift. Ich holte ihr das Buch und legte ein Kissen unter ihren Arm. Nach einer Linie legte sie den Stift weg. Ich räumte die Sachen auf ihren Wunsch zur Seite.",
+        "minutes": 7,
+        "ml": 170
+      },
+      {
+        "time": "13.40",
+        "topic": "Mittagessen",
+        "text": "Ich öffnete das Getränk und erinnerte sie ans Trinken. Sie aß zunächst allein. Als ich zurückkam, half ich ihr nach einer Pause, noch etwas zu essen.",
+        "minutes": 17,
+        "ml": 320
+      },
+      {
+        "time": "19.15",
+        "topic": "Abend",
+        "text": "Vom Nachmittag fehlen mir Beobachtungen. Am Abend begleitete ich den Toilettenweg, reichte Melanie das Essen und half beim Schlafanzug. Sie putzte die Zähne selbst.",
+        "minutes": 28,
+        "ml": 310
+      }
+    ],
+    "review": "Die kurze Beschäftigung ging von Melanie aus. Beim Aufstehen brauchte sie mich weiterhin. An diesem Tag habe ich nur fünf Situationen notiert."
+  },
+  {
+    "weekday": "Samstag",
+    "quote": "Ich war so aufgeregt, dass ich nicht wusste, was ich zuerst tun sollte.",
+    "entries": [
+      {
+        "time": "02.40",
+        "topic": "Angst in der Nacht",
+        "text": "Melanie rief mich. Ich setzte mich ans Bett und sprach mit ihr darüber, wie wir den Morgen beginnen. Sie wurde ruhiger. Als sie sich wieder hinlegte, ging ich zurück ins eigene Zimmer.",
+        "minutes": 27
+      },
+      {
+        "time": "09.40",
+        "topic": "Getränk",
+        "text": "Ich erinnerte zweimal an den Tee. Melanie bat mich zu bleiben. Nach einer Pause nahm sie selbst die Tasse und trank.",
+        "minutes": 21,
+        "ml": 180
+      },
+      {
+        "time": "10.20",
+        "topic": "Frühstück",
+        "text": "Der Teller stand noch voll da. Ich schlug eine kleinere Portion vor, setzte mich wieder dazu und erinnerte sie nach mehreren Pausen ans Weiteressen. Etwa die Hälfte blieb übrig.",
+        "minutes": 30,
+        "ml": 140
+      },
+      {
+        "time": "11.45",
+        "topic": "Waschen",
+        "text": "Ich reichte ihr den Lappen. Melanie wusch die Hände. Ich übernahm mit ihrem Einverständnis die Achseln und half beim frischen Shirt. Die Haare blieben ungewaschen.",
+        "minutes": 21
+      },
+      {
+        "time": "13.10",
+        "topic": "Toilette",
+        "text": "Wir gingen gemeinsam hin und zurück. Ich hielt die Tür offen und wartete draußen. Nach dem Rückweg musste Melanie sich hinlegen.",
+        "minutes": 14,
+        "ml": 170
+      },
+      {
+        "time": "14.35",
+        "topic": "Mittag",
+        "text": "Ich gab ihr Zeit, erneut anzufangen. Sie aß eine kleine Portion mit dem Löffel. Nach zwei Unterbrechungen trank sie auf meinen Hinweis.",
+        "minutes": 27,
+        "ml": 280
+      },
+      {
+        "time": "17.10",
+        "topic": "Kontakt",
+        "text": "Ich las die Nachricht einer Freundin auf Wunsch vor. Melanie wollte morgen antworten. Ich notierte ihre Bitte, sie daran zu erinnern.",
+        "minutes": 13,
+        "ml": 200
+      },
+      {
+        "time": "19.50",
+        "topic": "Abend",
+        "text": "Beim Abendbrot blieb ich dabei. Ich zog die Hose über beide Füße und half an den Knien. Den Rest schaffte sie selbst. Ich stellte das Telefon neben das Bett.",
+        "minutes": 29,
+        "ml": 300
+      }
+    ],
+    "review": "Der nächtliche Einsatz steht nur heute im Heft. Am Vormittag brauchte Melanie nach der kurzen Nacht mehr Pausen als am Freitag."
+  },
+  {
+    "weekday": "Sonntag",
+    "quote": "Schreib bitte Gesicht und Hände. Sonst klingt es so, als hätte ich mich ganz gewaschen.",
+    "entries": [
+      {
+        "time": "08.55",
+        "topic": "Wasser",
+        "text": "Beim zweiten Angebot griff Melanie zum Glas. Ich blieb, bis sie es selbst abstellte, und fragte, wann ich wiederkommen soll.",
+        "minutes": 14,
+        "ml": 180
+      },
+      {
+        "time": "09.45",
+        "topic": "Frühstück",
+        "text": "Ich schnitt Obst klein. Nach wenigen Bissen hielt sie inne. Mit zwei Pausen und Zuspruch aß sie den Joghurt und etwas Obst.",
+        "minutes": 22,
+        "ml": 180
+      },
+      {
+        "time": "11.15",
+        "topic": "Teilwäsche",
+        "text": "Ich stellte die Schüssel hin und reichte das Handtuch. Melanie wusch Gesicht und Hände. Die übrige Körperwäsche fiel aus. Ich begleitete später den Toilettenweg.",
+        "minutes": 20,
+        "ml": 200
+      },
+      {
+        "time": "13.30",
+        "topic": "Mittagessen",
+        "text": "Ich zerteilte das Essen und erinnerte ans Trinken. Nach einer Pause brauchte sie mich noch einmal. Sie aß etwa zwei Drittel selbst.",
+        "minutes": 23,
+        "ml": 310
+      },
+      {
+        "time": "15.45",
+        "topic": "Kontakt",
+        "text": "Ich erinnerte an die Nachricht von gestern. Melanie entschied sich für eine kurze Sprachnachricht. Ich öffnete die Unterhaltung. Sie nahm die Nachricht selbst auf.",
+        "minutes": 9,
+        "ml": 160
+      },
+      {
+        "time": "17.00",
+        "topic": "Tagebuch",
+        "text": "Ich las die Einträge abschnittsweise vor. Melanie korrigierte die Körperwäsche. Wir hielten eine Pause ein und notierten danach ihre beiden wichtigsten Fragen für das Gespräch.",
+        "minutes": 19
+      },
+      {
+        "time": "19.15",
+        "topic": "Abend",
+        "text": "Ich blieb zum Essen. Nach einem Hinweis trank sie selbst. Sie bat um Hilfe mit den Socken und entschied, wann wir das Licht ausschalten.",
+        "minutes": 17,
+        "ml": 300
+      }
+    ],
+    "review": "Die Korrektur von Melanie war wichtig. Wir nehmen ihre Formulierung mit. Beim Termin möchte sie zuerst selbst sprechen und bei Bedarf auf die Notizen zeigen."
+  }
+]

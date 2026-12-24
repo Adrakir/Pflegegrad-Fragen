@@ -11,9 +11,9 @@ data=json.loads(read('care-benefits.json'))['reform']
 budget=read('wechsel-budget.html.inc').replace('__RW_LIMITS__',json.dumps(data,separators=(',',':'))).replace('__RW_CAP_ROWS__',''.join('<tr><th scope="row">Pflegegrad '+str(i)+'</th><td>'+format(n,',').replace(',','.')+' Euro</td></tr>' for i,n in enumerate(data['caps'],1) if n))
 def demo(mel):
  key='melanie-jahre' if mel else 'system-jahre'
- raw='0,0,7,19,0,7' if mel else '0,2,7,3,1,1'
- para=('Welche Hilfe braucht Melanie, um wirklich zu trinken? Ein Glas bereitzustellen, mehrfach zum Trinken anzuleiten oder es zum Mund zu führen sind unterschiedliche Hilfen. Dass sie im Bett bleibt, belegt für sich noch keine motorische Einschränkung.' if mel else 'Erinnerungen an Medikamente und Begleitung zum Arzt werden anders beurteilt als die Unterstützung beim Waschen. Erschöpfung allein sagt wenig darüber aus, welche Handlung jemand übernehmen muss.')
- choices=[9,10,19,25] if mel else [2,3,4,8]
+ raw='0,0,8,20,0,10' if mel else '0,2,7,3,1,1'
+ para=('Welche Hilfe braucht Melanie, um wirklich zu trinken? Ein Glas bereitzustellen, mehrfach zum Trinken anzuleiten oder es zum Mund zu führen sind unterschiedliche Hilfen. Allein aus der Zeit im Bett folgt keine motorische Einschränkung. Die Startwerte entsprechen Beispiel A der Broschüre. Für die Übung nehmen wir in Modul 3 acht, in Modul 4 zwanzig und in Modul 6 zehn Einzelpunkte an. Die Nullen sind Platzhalter für offene Angaben. Vergleichen Sie anschließend mit 26 Einzelpunkten in Modul 4 wie in Beispiel B.' if mel else 'Erinnerungen an Medikamente und Begleitung zum Arzt werden anders beurteilt als die Unterstützung beim Waschen. Erschöpfung allein sagt wenig darüber aus, welche Handlung jemand übernehmen muss.')
+ choices=[9,10,19,20,24,25,26] if mel else [2,3,4,8]
  opts=''.join(f'<option value="{n}"'+(' selected' if n==int(raw.split(',')[3]) else '')+f'>{n} Einzelpunkte</option>' for n in choices)
  return f"""<details class="rw-case" id="{key}" data-example-raw="{raw}"><summary>Übung · dieselbe Hilfe 2026 und 2027 vergleichen</summary>
  <p>{para}</p><p><strong>Frei gewählte Übungswerte.</strong> Die sechs Modulsummen sind keine Bewertung der Person im Fall. Ändern Sie die Summe für die Selbstversorgung und vergleichen Sie die beiden Spalten. Die übrigen fünf Summen bleiben gleich.</p>

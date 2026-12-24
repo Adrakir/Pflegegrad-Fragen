@@ -200,7 +200,7 @@ for page in PAGES:
  html=re.sub(r'(<nav class="section-nav"[^>]*>)(.*?)(</nav>)',lambda m:m[1]+m[2]+link+m[3],html,count=1,flags=re.S)
  if page in ['index.html','pflegewissen.html','fallbeispiel.html']:
   marker=re.search(r'<main[^>]*>',html)
-  card='<aside class="shared-next"><strong><a href="./melanie.html">Melanie, 19 · Wenn die Kraft zum Aufstehen fehlt</a></strong><p>Depression, Fatigue und Hilfe durch die Mutter · <a href="./melanie.html#melanie-alltag">Bildergeschichte</a> · <a href="./melanie.html#melanie-woche">14 Tage</a> · <a href="./melanie.html#melanie-fragen">100 Fragen an Melanie</a></p></aside>'
+  card='<aside class="shared-next"><strong><a href="./melanie.html">Melanie, 19 · Wenn die Kraft zum Aufstehen fehlt</a></strong><p>Depression, Fatigue und Hilfe durch die Mutter · <a href="./melanie.html#melanie-alltag">Bildergeschichte</a> · <a href="./melanie.html#melanie-woche">Beispieltagebuch · 14 Tage</a> · <a href="./formulare/Melanie_Pflegetagebuch_Beispiel.pdf">Ausgefülltes PDF</a> · <a href="./melanie.html#melanie-fragen">100 Fragen an Melanie</a></p></aside>'
   html=html[:marker.end()]+card+html[marker.end():]
  (root/page).write_text(html);(root/'dist'/page).write_text(html)
 # Theme assets must be in the offline allowlist; JS mounts after shared controls.

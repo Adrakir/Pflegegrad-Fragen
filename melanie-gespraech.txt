@@ -26,11 +26,11 @@ Hilft es, wenn das Essen fertig neben Ihnen steht?|Allein das Hinstellen reicht 
 Können Sie etwas mundgerecht zerteilen?|Ein weiches Brötchen kann ich auseinanderbrechen. Bei festen Speisen schneidet meine Mutter vor. Ob ich das an besseren Tagen selbst könnte, haben wir nicht geprüft.
 Wie führen Sie das Essen zum Mund?|Den Löffel halte ich selbst. Wenn ich ihn ablege, brauche ich häufig noch einmal Ansprache, um weiterzuessen.
 Was geschieht, wenn Sie mitten im Essen aufhören?|Meine Mutter fragt, ob ich eine Pause brauche oder fertig bin. Manchmal esse ich danach weiter. Manchmal bleibt fast alles übrig.
-Wie nehmen Sie Durst wahr?|Von mir aus frage ich kaum nach einem Getränk. Ob ich keinen Durst spüre oder mir der Antrieb fehlt, kann ich schwer auseinanderhalten.
+Wie nehmen Sie Durst wahr?|Ich trinke wenig und vergesse oft, dass ich etwas trinken wollte. Manchmal steht das volle Glas neben mir, bis meine Mutter mich daran erinnert.
 Können Sie sich selbst etwas eingießen?|Aus einer kleinen offenen Flasche gelingt mir das im Sitzen. Meist gießt meine Mutter ein, weil ich noch liege. Sie stellt das Glas in Reichweite.
-Was brauchen Sie zum Trinken selbst?|Ich kann das Glas greifen und selbst trinken. Häufig fange ich erst an, wenn meine Mutter mich direkt anspricht und dabeibleibt.
+Was brauchen Sie zum Trinken selbst?|Ich kann das Glas halten und selbst trinken. Manchmal genügt eine Erinnerung. Oft brauche ich mehrere Anläufe und meine Mutter bleibt bei mir. An beiden Freitagen griff ich morgens von selbst zum Glas.
 Woher wissen Sie, wie viel Sie getrunken haben?|Am Stand des Glases allein sehe ich das nicht sicher. Meine Mutter notiert, was sie beobachtet hat. Für die Zeit dazwischen lassen wir die Menge offen.
-Gibt es Beschwerden beim Schlucken?|Im Beispiel kann ich die angebotenen Schlucke ohne Hilfe schlucken. Mein fehlendes Interesse am Trinken sagt darüber für sich genommen nichts aus.
+Gibt es Beschwerden beim Schlucken?|Ich kann die Getränke im Beispiel selbst schlucken. Meine Schwierigkeit ist, mit dem Trinken anzufangen und weiterzutrinken.
 # Körperpflege und Kleidung
 Wie erleben Sie heute die Körperpflege?|Früher habe ich mir Zeit für meine Haare genommen. Jetzt fehlt mir selbst beim Gesichtwaschen das Interesse. Ich möchte trotzdem gefragt werden, bevor mir jemand hilft.
 Wie waschen Sie Ihr Gesicht?|Meine Mutter stellt die Schüssel hin und reicht mir den Waschlappen. Ich wasche mein Gesicht selbst, wenn sie mich durch den Anfang begleitet.
@@ -38,15 +38,15 @@ Wie gelingt die Körperwäsche am Bett?|Ich schaffe mit einzelnen Hinweisen Hän
 Was ist beim Zähneputzen nötig?|Meine Mutter bringt mir Zahnbürste und Becher. Manchmal bleibt die Bürste in meiner Hand liegen, bis sie mich noch einmal anspricht. Putzen kann ich selbst.
 Wie klappt das Kämmen?|Vorne kann ich die Haare selbst kämmen. Am Hinterkopf hilft mir meine Mutter auf meinen Wunsch, wenn ich die Arme nicht länger oben halten mag.
 Wie gehen Sie mit der Intimpflege um?|Darüber möchte ich ohne meine Mutter sprechen. Ich brauche die Sachen in Reichweite. Welche Handgriffe ich dabei schaffe, möchte ich in Ruhe erklären.
-Können Sie duschen?|Meist schaffe ich schon den Weg ins Bad nicht. An diesen Tagen versuchen wir eine Teilwäsche am Bett. Wie viel Hilfe unter der Dusche nötig wäre, ist damit noch offen.
-Wie wechseln Sie das Oberteil?|Meine Mutter legt zwei Shirts hin. Ich suche eins aus. Sie hält es auf, wenn ich nach dem Ausziehen erschöpft bin. Die Arme stecke ich selbst hinein.
+Können Sie duschen?|Am ersten Donnerstag kam ich nur bis zur Zimmertür. Am Freitag schaffte ich es mit Pausen ins Bad. Im Sitzen wusch ich Gesicht und Brust. Meine Mutter übernahm den Rest, die Haare und das Abtrocknen. Danach musste ich mich hinlegen.
+Wie wechseln Sie das Oberteil?|Meine Mutter legt zwei Shirts hin. Ich suche eins aus. Am ersten Dienstag schaffte ich den ersten Ärmel allein. Beim zweiten hielt sie mir den Ärmel auf.
 Wie gelingt der Wechsel von Hose und Socken?|Im Bett ziehe ich die Hose mit Pausen hoch, wenn meine Mutter sie mir über die Füße gezogen hat. Bei den Socken übernimmt sie an schweren Tagen beide Seiten.
 Welche Hilfe brauchen Sie auf der Toilette selbst?|Wenn ich dort bin, möchte ich allein sein. Beim letzten Mal konnte ich Kleidung und Reinigung selbst übernehmen. Den Weg haben wir getrennt davon notiert.
 # Angst und Antrieb
 Woran merken Sie, dass die Angst zunimmt?|Schon beim Klingeln denke ich, dass ich gleich etwas erklären muss. Ich werde ganz still und kann die erste Frage nicht mehr beantworten.
 Wie hilft Ihre Mutter dann konkret?|Sie fragt, ob sie die Tür übernehmen soll, und erklärt mir, wer da ist. Sie bleibt bei mir, bis ich wieder selbst entscheiden kann, ob ich sprechen möchte.
 Reicht die Anwesenheit Ihrer Mutter?|An manchen Tagen ja. Bei starker Angst brauche ich ein ruhiges Gespräch mit Pausen. Dass sie irgendwo zu Hause ist, hilft dann allein nicht.
-Wie oft benötigen Sie aktive Unterstützung bei Angst?|Wir halten die einzelnen Situationen fest, in denen meine Mutter mich beruhigen musste. Die kurzen Ausschnitte im Tagebuch ergeben noch keine vollständige Häufigkeit.
+Wie oft benötigen Sie aktive Unterstützung bei Angst?|Meine Mutter hat in jeder der beiden Wochen an drei Tagen aufgeschrieben, wie sie mir geholfen hat, wieder ruhiger zu werden. Ob das auch über längere Zeit so häufig ist, müssen wir noch klären.
 Was passiert vor einem Termin?|Ich liege oft schon vorher wach. Meine Mutter geht mit mir durch, wer teilnehmen soll. Manchmal ist das Gespräch darüber alles, was ich an diesem Morgen schaffe.
 Was passiert, wenn Sie jemand zur Eile drängt?|Dann kann ich oft gar nichts mehr sagen. Mir hilft es, wenn meine Mutter die anderen bittet, kurz zu warten.
 Wann reicht ein einzelner Hinweis nicht?|Beim Waschen sagt meine Mutter manchmal erst, dass alles bereitsteht. Wenn ich liegen bleibe, kommt sie später wieder, setzt sich dazu und geht jeden Schritt einzeln mit mir durch.
@@ -65,7 +65,7 @@ Wie teilen Sie mit, was Sie brauchen?|Ich kann sagen, dass ich Ruhe brauche. Wen
 Wie reagieren Sie auf eine einfache Bitte?|Ich verstehe sie meistens gleich. Bis ich sie umsetzen kann, vergeht oft Zeit. Manchmal schaffe ich die Bewegung überhaupt nicht mehr.
 Was hilft bei längeren Gesprächen?|Eine Frage nach der anderen. Am Schluss wiederhole ich, was ich verstanden habe. Meine Mutter ergänzt mit meinem Einverständnis, wenn etwas fehlt.
 # Schlaf, Kraft und Tagesstruktur
-Wie ist Ihre Nacht verlaufen?|Ich war lange wach und habe über den nächsten Tag nachgedacht. Meine Mutter habe ich in dieser Nacht nicht gerufen.
+Wie ist Ihre Nacht verlaufen?|In der ersten Woche war ich in der Nacht zum Samstag lange wach, ohne zu rufen. Eine Nacht zuvor, am Freitag um 2.15 Uhr, hatte ich Angst. Meine Mutter kam zu mir und wir sprachen über den Morgen.
 Wann brauchen Sie nachts jemanden?|Einmal habe ich meine Mutter gerufen, weil ich Angst vor dem Termin hatte. Sie hat mit mir besprochen, was wir am Morgen zuerst tun. Andere Nächte bin ich allein wach.
 Wer plant Ihren Tag?|Meine Mutter erinnert mich an das, was ansteht. Ich entscheide mit ihr, was zuerst kommt. Ein ganzer Plan auf einmal überfordert mich.
 Was tun Sie, wenn ein Plan sich ändert?|Wenn die Praxis den Rückruf verschiebt, warte ich oft einfach weiter. Meine Mutter schreibt die neue Uhrzeit auf und hilft mir, vorher etwas zu essen.
@@ -76,7 +76,7 @@ Wie gestalten Sie den Abend?|Meine Mutter stellt mir alles für die Nacht bereit
 Was bleibt ohne Hilfe liegen?|Wenn meine Mutter später kommt, bleiben oft das Frühstück und die Waschsachen unberührt. Es fehlen mir sowohl der Anfang als auch die Kraft zum Weitermachen.
 Wie planen Sie für die nächsten Tage?|Meine Mutter trägt Termine ein. Ich kann oft erst am selben Tag sagen, ob ein Gespräch möglich ist. Wir vereinbaren vorher, wer bei einem Ausfall anruft.
 # Behandlung und Termine
-Welche Behandlung erhalten Sie?|Ich möchte die aktuellen Angaben mit der Praxis abgleichen. Im Übungsfall stehen keine gesicherte Behandlungsliste und keine festen Therapietermine fest.
+Welche Behandlung erhalten Sie?|Ich möchte die aktuellen Angaben mit der Praxis abgleichen. Meine Mutter und ich haben die Behandlung und die genauen Termine hier noch nicht eingetragen.
 Welche Medikamente nehmen Sie?|Dazu liegt hier kein bestätigter Plan vor. Ich würde den aktuellen Plan zeigen und ergänzen, was ich tatsächlich einnehme.
 Wer bereitet Medikamente vor?|Das müssen wir anhand meiner tatsächlichen Verordnungen klären. Aus der Hilfe beim Frühstück lässt sich das nicht ableiten.
 Wie würden Sie Hilfe bei der Einnahme beschreiben?|Wenn ich Unterstützung brauche, würde ich einzeln sagen, wer mich erinnert, wer etwas bereitstellt und ob jemand bei der Einnahme bleiben muss. Das ist bei mir noch offen.
@@ -105,6 +105,6 @@ Wie erreichen Sie Ihre Mutter?|Das Telefon liegt in Reichweite. An schweren Tage
 Was geschieht, wenn Ihre Mutter ausfällt?|Es gibt im Beispiel noch keine verlässlich vereinbarte Vertretung. Wir möchten mit der Pflegeberatung klären, wer bei den Mahlzeiten und den Wegen helfen könnte.
 Wie erfassen Sie wiederholte Hilfe?|Wir schreiben die einzelnen Versuche auf. Wenn meine Mutter später wiederkommt, ist das ein weiterer Kontakt. Die Zeit allein dazwischen führen wir getrennt.
 Was bedeutet „nicht geschafft“ in Ihren Notizen?|Bei der Dusche kann es heißen, dass ich schon den Weg ins Bad nicht geschafft habe. Wir schreiben dazu, ob stattdessen eine Teilwäsche möglich war.
-Ist das Tagebuch vollständig?|Nein. Es zeigt pro Morgen einen Trinkversuch und eine weitere Beobachtung. Über den Rest des Tages kann meine Mutter nur berichten, was sie wirklich gesehen hat.
+Ist das Tagebuch vollständig?|Nein. Meine Mutter hat in zwei Wochen 97 Situationen festgehalten. Sie war nicht immer dabei. Was ich zwischen ihren Besuchen allein getrunken habe, wissen wir oft nicht genau.
 Wobei möchten Sie selbst bestimmen?|Wer im Zimmer ist, wer meine Antworten hört und wobei mich jemand berührt. Ich möchte auch sagen dürfen, wenn ich heute nicht mehr kann.
 Was soll am Ende des Gesprächs festgehalten werden?|Dass ich einzelne Dinge selbst kann und trotzdem täglich Hilfe brauche. Bitte fragen Sie mich zum Schluss, ob die Zusammenfassung für mich stimmt.

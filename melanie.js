@@ -33,7 +33,7 @@
     target.scrollIntoView({block:'start'});
   }
   addEventListener('hashchange', reveal);
-  for (const link of all('.calendar a')) link.onclick = () => { if(link.hash===location.hash) reveal(); };
+  for (const link of all('a[href^="#melanie-tag"]')) link.onclick = () => { if(link.hash===location.hash) reveal(); };
   function sync() {
     for (const b of all('[data-expand]')) {
       const list = all(b.dataset.expand).filter(el => !el.hidden);
@@ -72,7 +72,7 @@
     const saved=all('main details,.qgroup').map(el => [el,el.open,el.hidden]);
     for (const [el] of saved) {
       if (mode !== 'questions') el.hidden=false;
-      if (el.tagName==='DETAILS') el.open=true;
+      if (el.tagName==='DETAILS') el.open=!el.classList.contains('day-log');
     }
     restore=() => {
       for (const [el,open,hidden] of saved) {el.hidden=hidden;if (el.tagName==='DETAILS') el.open=open;}
