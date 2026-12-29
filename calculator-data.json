@@ -432,7 +432,7 @@
         {
           "id": "3.2",
           "label": "Nächtliche Unruhe",
-          "hint": "Nächtliche Aktivität, die aktive Hilfe erfordert; reine Einschlafprobleme zählen hier nicht automatisch.",
+          "hint": "Nächtliche Unruhe mit Bedarf an aktiver Beruhigung oder anderer personeller Hilfe. Bloßes Wachliegen oder Einschlafprobleme zählen hier nicht; angstbedingte Ereignisse innerhalb von Modul 3 nur einmal einordnen.",
           "kind": "behavior",
           "examples": [
             {
@@ -648,7 +648,7 @@
         {
           "id": "3.11",
           "label": "Antriebslosigkeit bei depressiver Stimmung",
-          "hint": "Wenn wiederholt jemand aktiv motivieren oder anleiten muss, damit notwendige Aktivitäten beginnen.",
+          "hint": "Schwere Antriebslosigkeit bei depressiver Stimmung: Die Person benötigt aufwendige aktive Motivation, um Tätigkeiten aufzunehmen oder fortzusetzen. Eine kurze Erinnerung allein oder Erschöpfung allein genügt nicht.",
           "kind": "behavior",
           "examples": [
             {
@@ -902,71 +902,71 @@
         {
           "id": "4.8",
           "label": "Essen aufnehmen",
-          "hint": "Bereitgestellte Nahrung zum Mund führen, kauen und schlucken. Dieses Kriterium zählt dreifach.",
+          "hint": "Bereitgestellte, mundgerecht vorbereitete Nahrung selbst aufnehmen. Auch notwendige Motivation und Anleitung zur ausreichenden Nahrungsaufnahme zählen. Doppelte Erfassung bloßer Vorbereitungshilfe vermeiden. Dieses Kriterium zählt dreifach.",
           "kind": "independence",
           "factor": 3,
           "examples": [
             {
               "value": "0",
-              "text": "Bereitgestellte Nahrung wird selbst aufgenommen; ein selbst benutztes Spezialbesteck ist möglich."
+              "text": "Die Person nimmt das bereitstehende Essen in ausreichender Menge ohne personelle Hilfe auf, gegebenenfalls mit selbst bedientem Spezialbesteck."
             },
             {
               "value": "1",
-              "text": "Einzelne Anstöße oder kleine Hilfen reichen, damit der größte Teil selbst gegessen wird."
+              "text": "Ein kurzer Anstoß zum Essen oder punktuelle Hilfe genügt; danach nimmt die Person den größten Teil der Mahlzeit selbst auf."
             },
             {
               "value": "2",
-              "text": "Die Hilfsperson muss die Nahrung überwiegend reichen; kleine Anteile werden selbst aufgenommen."
+              "text": "Die Person führt den Löffel selbst, braucht aber aufwendige Motivation, um weiterzuessen; alternativ muss ihr der größte Teil der Nahrung gereicht werden."
             },
             {
               "value": "3",
-              "text": "Die Nahrung muss vollständig oder fast vollständig gereicht werden."
+              "text": "Fast die gesamte Nahrung muss gereicht werden; die Person kann nur minimal oder gar nicht selbst essen."
             }
           ]
         },
         {
           "id": "4.9",
           "label": "Trinken",
-          "hint": "Bereitgestellte Getränke aufnehmen. Dieses Kriterium zählt doppelt.",
+          "hint": "Bereitstehende Getränke selbst aufnehmen. Auch nötige Erinnerungen, Motivation und die tatsächlich getrunkene Menge beachten; die Fähigkeit, ein Glas zu halten, genügt allein nicht. Dieses Kriterium zählt doppelt.",
           "kind": "independence",
           "factor": 2,
           "examples": [
             {
               "value": "0",
-              "text": "Ein bereitgestelltes Getränk wird selbst zum Mund geführt und getrunken."
+              "text": "Die Person trinkt aus bereitstehenden Getränken in ausreichender Menge ohne Hilfe anderer."
             },
             {
               "value": "1",
-              "text": "Einzelne Anstöße oder punktuelle Hilfe genügen; der größte Teil gelingt selbst."
+              "text": "Ein Hinweis ans Trinken oder das Platzieren des Glases unmittelbar in Reichweite genügt; danach trinkt die Person allein ausreichend."
             },
             {
               "value": "2",
-              "text": "Bei den meisten Trinkvorgängen muss die Hilfsperson das Gefäß führen oder umfangreich helfen."
+              "text": "Das Glas muss in die Hand gegeben werden oder die Person braucht nahezu bei jedem Schluck aktive Motivation; sie kann dabei selbst schlucken."
             },
             {
               "value": "3",
-              "text": "Das Trinken muss vollständig oder fast vollständig übernommen werden."
+              "text": "Getränke müssen fast vollständig oder vollständig gereicht werden."
             }
           ]
         },
         {
           "id": "4.10",
           "label": "Toilette oder Toilettenstuhl benutzen",
-          "hint": "Auch Kleidung, Hinsetzen, Aufstehen und Intimhygiene. Dieses Kriterium zählt doppelt.",
+          "hint": "Der gesamte Toilettengang zählt: Hin- und Rückweg, Hinsetzen, Aufstehen, Sitzen, Intimhygiene und Richten der Kleidung. Dieses Kriterium zählt doppelt.",
           "kind": "independence",
           "factor": 2,
           "examples": [
             {
               "value": "0",
-              "text": "Toilettenbenutzung einschließlich Kleidung und Intimhygiene gelingt ohne Personenhilfe."
+              "text": "Toilettenbenutzung einschließlich Weg, Kleidung und Intimhygiene gelingt ohne Personenhilfe."
             },
             {
               "value": "1",
-              "text": "Einzelne Hilfen, etwa bei einem Verschluss oder beim Aufstehen, reichen aus."
+              "text": "Die Person benötigt beispielsweise nur Begleitung auf dem Weg zur Toilette oder punktuelle Hilfe an der Kleidung; den übrigen Ablauf bewältigt sie allein."
             },
             {
               "value": "2",
-              "text": "Bei den meisten Teilhandlungen ist umfangreiche Hilfe nötig; einzelne Anteile gelingen noch selbst."
+              "text": "Andere müssen die meisten Teile des Toilettengangs übernehmen; einzelne Schritte wie das Richten der Kleidung gelingen noch selbst."
             },
             {
               "value": "3",

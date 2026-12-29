@@ -24,7 +24,7 @@ console.log('PASS: public search records including GdB, direct case/criterion ta
 const melanie=fs.readFileSync('melanie.html','utf8');
 assert.equal(melanie,fs.readFileSync('dist/melanie.html','utf8'));
 const melanieRecords=data.records.filter(r=>r.group==='Melanie');
-assert.equal(melanieRecords.length,122);assert.equal(melanieRecords.filter(r=>r.id==='melanie-kurz').length,1);
+assert.equal(melanieRecords.length,122);assert.match(melanie,/id="melanie-von-beobachtung"/);assert.equal((melanie.match(/class="exercise"/g)||[]).length,5);assert.match(melanieRecords.find(r=>r.id==='melanie-module').text,/keine Punkte pro Glas/);assert.match(data.records.find(r=>r.id==='criterion-4.9').text,/nahezu bei jedem Schluck aktive Motivation/);assert.equal(melanieRecords.filter(r=>r.id==='melanie-kurz').length,1);
 assert.equal(melanieRecords.filter(r=>/^melanie-f\d+$/.test(r.id)).length,100);
 assert.equal(new Set(melanieRecords.map(r=>r.id)).size,122);
 assert(melanieRecords.every(r=>melanie.includes('id="'+r.id+'"')));

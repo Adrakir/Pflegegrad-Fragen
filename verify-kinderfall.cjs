@@ -36,6 +36,8 @@ for(const file of ['Pflegegrad_3_Illustrierte_Fallmappe_Leon.pdf','Pflegetagebuc
 assert.ok(records.some(r=>r.url.endsWith('#kind-unterlagen')));
 const model=require('./leon-case-data.json'), E=require('./calculator-engine.js'), D=require('./calculator-data.json');
 assert.equal(model.criteria.length,64);
+const leonScript=fs.readFileSync('leon-case.js','utf8');assert.match(leonScript,/\['6','Täglich zusätzlich zur oralen Ernährung/);assert.match(leonScript,/\['3','Ausschließlich oder nahezu ausschließlich/);
+assert.match(html,/Vor dem Überschreiben eigener Änderungen wird nachgefragt/);
 const result=E.calculate(D,model.answers);
 assert.equal(result.total,51.25);assert.equal(result.grade,3);assert.equal(result.modules[1].raw,6);
 assert.equal(model.weeks.flat().length,14);

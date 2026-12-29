@@ -35,6 +35,26 @@ for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegeg
  await page.goto(base+'/kinderfall.html#kind-rechner');await checkDate();
  assert.match(await page.locator('#leon-score').textContent(),/41,25 Punkte/);
  assert.match(await page.locator('#rw-output').textContent(),/51,25 Punkte/);
+ const leonTube=page.locator('#leon-c-4-13');
+ await leonTube.evaluate(el=>el.closest('details').open=true);
+ assert.match(await leonTube.locator('option[value="6"]').innerText(),/Täglich zusätzlich.*6 Einzelpunkte/);
+ assert.match(await leonTube.locator('option[value="3"]').innerText(),/Ausschließlich.*3 Einzelpunkte/);
+ await leonTube.selectOption('6');assert.match(await page.locator('#rw-output .rw-table tr').nth(4).textContent(),/15 Einzelpunkte/);
+ await leonTube.selectOption('3');assert.match(await page.locator('#rw-output .rw-table tr').nth(4).textContent(),/12 Einzelpunkte/);
+ page.once('dialog',d=>d.dismiss());await hit('#leon-reset');assert.equal(await leonTube.inputValue(),'3');
+ page.once('dialog',d=>d.accept());await hit('#leon-reset');assert.equal(await leonTube.inputValue(),'0');
+ await hit('#leon-clear');
+ const first=page.locator('#leon-c-1-1');await first.evaluate(el=>el.closest('details').open=true);
+ await first.locator('..').locator('input[type="checkbox"]').check();
+ assert.match(await page.locator('#leon-score').textContent(),/0 von 64 Kriterien beantwortet · 1 unsicher/);
+ const medical=page.locator('#leon-c-5-12');await medical.evaluate(el=>el.closest('details').open=true);await medical.selectOption('help');
+ const medicalRow=medical.locator('..'), freq=medicalRow.locator('.leon-frequency');
+ assert.equal(await freq.locator('input').getAttribute('aria-invalid'),'true');
+ await freq.locator('select').selectOption('day');assert.equal(await freq.locator('input').inputValue(),'1');assert.equal(await freq.locator('input').getAttribute('readonly'),'');
+ assert.equal(await freq.locator('input').getAttribute('aria-invalid'),'false');
+ page.once('dialog',d=>d.accept());await hit('#leon-reset');assert.match(await page.locator('#leon-score').textContent(),/41,25 Punkte/);
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3),false,name+' Leon overflow');
+
  await page.goto(base+'/pflegewerkstatt.html#kinderrechner');await hit('#wk-demo');await checkDate();
  assert.match(await page.locator('#wk-result').textContent(),/Bewertung 2027/);
  await page.goto(base+'/melanie.html#melanie-module');
@@ -47,6 +67,10 @@ for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegeg
 }
 await page.goto(base+'/melanie.html');
 assert.equal(await page.locator('.mq').count(),100);
+assert.equal(await page.locator('.exercise').count(),5);
+await page.locator('#melanie-uebung-trinken [data-ok]').click();assert.match(await page.locator('#melanie-uebung-trinken [role=status]').innerText(),/typischen Hilfebedarf/);
+await page.locator('#melanie-uebung-nacht [data-ok]').click();assert.match(await page.locator('#melanie-uebung-nacht [role=status]').innerText(),/nicht zugleich/);
+
 assert.equal(await page.locator('.day').count(),14);
 assert.equal(await page.locator('button.scene').count(),4);
 assert(await page.locator('.intro .scene img').evaluate(img=>img.naturalWidth>0));
