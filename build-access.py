@@ -83,13 +83,16 @@ for n in melanie.all('section'):
  body=next(n.all('p')).text() if id in ('melanie-fragen','melanie-woche') else n.text()
  add(id,'Melanie · '+title,body,'./melanie.html#'+id,'Melanie','Depression Fatigue')
 for n in melanie.all('details'):
+ if n.attrs.get('id')=='melanie-kurz':
+  add('melanie-kurz','Melanie · 14 Tage in Stichpunkten',n.text(),'./melanie.html#melanie-kurz','Melanie','Pflegetagebuch Kurzfassung Stichpunkte')
  if n.attrs.get('class')=='day':
   add(n.attrs['id'],'Melanie · '+clean(next(n.all('summary')).text()),n.text(),'./melanie.html#'+n.attrs['id'],'Melanie','Pflegetagebuch Beispiel')
  if n.attrs.get('class')!='mq':continue
  id=n.attrs['id']
  add(id,'Melanie · '+clean(next(n.all('summary')).text()),'Fiktive Antwort. '+next(n.all('p')).text(),'./melanie.html#'+id,'Melanie')
 add('system-jahre','Systemintegrator · Jahresvergleich','Übung zur Selbstversorgung mit den Regeln für 2026 und 2027.','./fallbeispiel.html#system-jahre','Jahresvergleich')
-release={'version':'2026.12.24.1','date':'24.12.2026','changes':[
+release={'version':'2026.12.29.1','date':'29.12.2026','changes':[
+{'title':'Qualitätsprüfung und Fehlerkorrekturen','items':['Kinderrechner: Punktwerte der Sondenernährung korrigiert, Schutz vor versehentlichem Löschen und Wechsel der Sicherungsdatei.','Pflegewissen: Jahr im Link, vollständige Punkteskala, verständliche Startwege, Betragsprüfung und bessere Lesbarkeit im Dunkelmodus.','Melanie: korrigierte Nachtbeobachtungen und 14 Tage in kurzen druckbaren Stichpunkten.']},
 {'title':'Pflegegrade 2026 und 2027','items':['Stichtag und Besitzstand prüfen, Module in den Rechnern vergleichen und Restbudgets für 2027 berechnen.']},
 {'title':'Melanie, 19 Jahre','items':['Ausgefülltes Pflegetagebuch mit 97 Beobachtungen, 14 Tagesverläufen und PDF. Die 100 Fragen und die Rechenübung greifen die Musterwochen auf.']},
 {'title':'Pflegeplanungssimulator','items':['Vier bebilderte fiktive Fälle mit 20 Entscheidungen, Ziel-Ist-Vergleich, Musterplanung, Reflexion und Druck.']},
