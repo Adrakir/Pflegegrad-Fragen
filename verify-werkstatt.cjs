@@ -3,6 +3,8 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),W=require('./we
 assert.equal(W.norm('4.8',19),2);assert.equal(W.norm('4.8',20),1);assert.equal(W.norm('4.8',30),0);
 assert.equal(W.norm('6.2',131),1);assert.equal(W.norm('6.2',132),0);assert.equal(W.norm('2.8',119),1);assert.equal(W.norm('2.8',120),0);
 const food=data.modules[3].items[7];assert.equal(W.rawPoints(food,'3',20),6);assert.equal(W.rawPoints(food,'1',20),0);
+const tube=data.modules[3].items.find(i=>i.kind==='tube');assert.equal(W.rawPoints(tube,'6',72),6);assert.equal(W.rawPoints(tube,'3',72),3);
+const js=fs.readFileSync('werkstatt.js','utf8');assert(js.includes("['6','Täglich zusätzlich zur oralen Ernährung, Hilfe nötig']"));assert(js.includes("['3','Ausschließlich oder nahezu ausschließlich über Sonde / parenteral, Hilfe nötig']"));assert(js.includes('if(!confirmReset())'));
 const answers={};for(const m of data.modules)for(const i of m.items)answers[i.id]={choice:i.kind==='continence'?'na':'0'};
 assert.equal(W.calculate(data,answers,72,false,'','0').total,0);
 assert.equal(W.calculate(data,answers,12,true,'yes','0').grade,3); // 20 raw nutrition -> 30 weighted -> PG 3
