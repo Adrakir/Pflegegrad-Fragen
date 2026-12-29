@@ -28,3 +28,5 @@ Echte iPhones mit Safari/VoiceOver und Android-Geräte mit Chrome, Edge und Talk
 Rechtliche Inhalte und Kontaktdaten stehen in `gdb-data.json`, `care-benefits.json`, `billing-data.json` und `online-applications.json`. Bei einer inhaltlichen Änderung die offiziellen Quellen prüfen und das betreffende Inhaltsprüfdatum aktualisieren. Ein erfolgreicher automatisierter Linktest aktualisiert dieses Datum nicht.
 
 Die persönliche Vorbereitung verwendet ausschließlich `pflegegrad-workspace-v1`; Vorleseeinstellungen ausschließlich `pflegegrad-reader-preferences-v1`. Die bestehenden Speicherbereiche für Fallbeispiel, Rechner und Tagebuch sind davon unabhängig. Öffentliche Suche und Vorlesen lesen nur den beim Build erstellten öffentlichen Index.
+
+- Beratungswegweiser: neun Themen, Kombinationen, leere Auswahl, vier fiktive Beispiele, Status- und Jahreswechsel, direkter Link, Text-Export und Kopierfallback; keine Veränderung anderer lokaler Daten.

@@ -47,3 +47,27 @@ assert.match(elements.get('#gradeSummary').innerHTML,/50 bis unter 70/);
 assert.match(elements.get('#gradeExtras').innerHTML,/1.650/);
 run("$('#rw-y26').onclick()");
 assert.match(elements.get('#gradeSummary').innerHTML,/47,5 bis unter 70/);
+
+const BN=require('./beratungsweg.js');
+assert.equal(BN.topics.length,9);assert.equal(new Set(BN.topics).size,9);
+assert.deepEqual(BN.model('2','2027',['struktur','alltag','alltag','fremd']).selected,['alltag','struktur']);
+assert.equal(BN.model('bad','2028',null).stage,'');assert.equal(BN.model('bad','2028',null).year,'');
+assert.deepEqual(BN.model('','',[]).selected,[]);
+for(const stage of ['','none','pending','1','2','3','4','5','unknown'])for(const year of ['','2026','2027']){
+ const result=BN.model(stage,year,BN.topics);assert.equal(result.selected.length,9);assert.equal(result.stage,stage);assert.equal(result.year,year);assert(result.guidance.length>60);
+}
+assert.match(BN.model('1','2027',['alltag']).guidance,/Übergangsanspruch.*Leistungszeitraum 2027/);
+assert.match(BN.model('pending','2026',['antrag']).guidance,/Antrag läuft/);
+for(const example of Object.values(BN.examples))assert.deepEqual(new Set(BN.model(example.stage,example.year,example.needs).selected),new Set(example.needs));
+const publicIndex=require('./app-public.json');
+assert.equal(publicIndex.records.filter(r=>r.id==='index.html-beratungsweg').length,1);
+assert.match(publicIndex.records.find(r=>r.id==='index.html-beratungsweg').text,/Pflegeperson entlasten oder ersetzen/);
+assert.equal((html.match(/class="bn-card" id=/g)||[]).length,9);
+for(const file of ['beratungsweg.js','beratungsweg.css']){
+ assert(fs.existsSync('dist/'+file));assert.match(fs.readFileSync('sw.js','utf8'),new RegExp('./'+file.replace('.','\\.')+'\\?v='));
+}
+const registry=require('./source-registry.json').sources;
+assert(registry.some(s=>s.url.endsWith('/__7a.html')&&s.lastContentReview==='2026-12-30'));
+assert(registry.filter(s=>s.pages.includes('melanie-zukunft.html')).length>=89);
+assert.equal(fs.readFileSync('check-sources.py','utf8').includes("'melanie-zukunft.html'"),true);
+console.log('PASS: nine consultation topics, combinations, all grade/year/status variations, four examples, public index, offline assets, future-plan sources.');

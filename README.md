@@ -145,3 +145,7 @@ Der öffentlich recherchierte, fiktive Zukunftsweg ab 20 Jahren ist eine getrenn
 Die Zukunftsseite enthält jetzt eine freiwillige, im Hilfeplan exportierbare Kontakt-Auswahl, vorbereitete kopierbare Anfrage-Texte und eine Kapitelsuche. Die App-Suche bietet Bereichsfilter und Seitenwechsel für sämtliche Treffer. Der persönliche Melanie-Hilfeplan kann zusätzlich als unverschlüsselte JSON-Datei gesichert und nach einer geprüften Vorschau wiederhergestellt werden. Der Import ersetzt nur diesen Plan nach ausdrücklicher Bestätigung und verändert die Einwilligung zur Gerätespeicherung nicht.
 
 Der ausgewählte Hilfeplan unterstützt nun einen freiwilligen Kontaktstand pro Profil und vier direkte Einstiegspfade. Alle persönlichen Angaben bleiben ausschließlich bei explizit gewählter lokaler Speicherung erhalten.
+
+## Bedarfsorientierter Beratungswegweiser (30.12.2026)
+
+Der Einstieg `#beratungsweg` bildet neun Alltagsthemen als auswählbare Gesprächsanlässe ab und bietet vier fiktive Übungsfälle. Die Gesprächsliste enthält Fragen, Anlaufstellen und bestehende App-Verweise sowie die gewählte Antragssituation und den Leistungszeitraum. Alle Themen bleiben unabhängig vom Pflegegrad erreichbar. Keine Anspruchsberechnung, keine automatische Speicherung oder Vermittlung. Die gesetzliche Beratung ist über § 7a SGB XI und den BMG-Ratgeber verlinkt; Hilfsmittel über § 40 SGB XI. Melanies Zukunftsseite wird zusätzlich in `check-sources.py` und `build-sources.py` berücksichtigt.

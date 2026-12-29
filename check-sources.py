@@ -7,7 +7,7 @@ from urllib.request import Request,urlopen
 from urllib.error import HTTPError,URLError
 from concurrent.futures import ThreadPoolExecutor
 R=Path(__file__).parent
-PAGES=['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html','melanie.html']
+PAGES=['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html','melanie.html','melanie-zukunft.html']
 class Page(HTMLParser):
  def __init__(self,text):super().__init__();self.ids=[];self.links=[];self.assets=[];self.feed(text)
  def handle_starttag(self,tag,attrs):
@@ -29,6 +29,7 @@ def offline():
    if not (R/target).is_file():errors.append(f+': Datei fehlt: '+raw);continue
    if url.fragment and target in pages and url.fragment not in pages[target].ids:
     h=url.fragment
+    if target=='abrechnung.html' and h=='abrechnung-plan' and "planSection.id='abrechnung-plan'" in (R/'app-access.js').read_text():continue
     if h in aliases or re.fullmatch(r'q-\d+(?:-\d+)?|plan-(gdb|pflege|abrechnung|bescheid)',h):continue
     errors.append(f+': Sprungziel fehlt: '+raw)
  registry=json.loads((R/'source-registry.json').read_text())['sources']
