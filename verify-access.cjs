@@ -7,6 +7,20 @@ assert.ok(A.findPublic(data.records,'Oberkörper an auskleiden').some(r=>r.id===
 const long=Array.from({length:900},(_,i)=>'Wort'+i).join(' '),parts=A.speechChunks(long);assert.ok(parts.length>3);assert.equal(parts.join(' '),long);assert.ok(parts.every(p=>p.length<=650));
 for(const s of ['vp','eb','kp','tp','np','nh']){assert.ok(A.preparationPlan(s,'2','refund').form.endsWith('.pdf'));assert.ok(A.preparationPlan(s,'2','direct').docs.length>0);}
 assert.match(A.preparationPlan('vp','1','refund').note,/kein regulärer/);assert.match(A.preparationPlan('tp','1','refund').note,/kein eigener/);assert.match(A.preparationPlan('nh','unknown','direct').note,/ungeklärt/);assert.equal(A.preparationPlan('bogus','2'),null);
+for(const service of ['vp','eb','kp','tp','np','nh','acute'])for(const grade of ['1','2','3','4','5','unknown'])for(const payment of ['unknown','refund','direct']){const plan=A.preparationPlan(service,grade,payment,2027,'unknown');assert.ok(plan.docs.length>0&&plan.note.includes('keine Kostenübernahme'));assert.equal(plan.year,'2027');}
+assert.equal(A.preparationPlan('acute','2','direct',2026),null);
+assert.equal(A.preparationPlan('acute','2','direct',2027).form,null);
+assert.match(A.preparationPlan('acute','2','direct',2027).note,/Übergangsregel/);
+assert.match(A.preparationPlan('acute','2','direct',2027).docs.join(' '),/drei Kalendertagen/);
+assert.equal(A.preparationPlan('eb','1','direct',2027,'no').blocked,true);
+assert.equal(A.preparationPlan('nh','1','direct',2027,'unknown').blocked,true);
+assert.equal(A.preparationPlan('eb','1','direct',2027,'yes').blocked,false);
+assert.match(A.preparationPlan('eb','1','direct',2027,'yes').note,/30.06.2028/);
+assert.match(A.preparationPlan('vp','2','direct',2027).payment,/§ 35b/);
+assert.doesNotMatch(A.preparationPlan('vp','2','direct',2026).payment,/§ 35b/);
+assert.match(A.preparationPlan('vp','2','refund',2027).note,/Teilgrenze/);
+assert.equal(A.preparationPlan('eb','','refund',2027),null);
+assert.equal(A.preparationPlan('eb','2','refund',2028),null);
 assert.doesNotMatch(fs.readFileSync('app-access.js','utf8'),/sessionStorage|\.reload\(/);assert.ok(data.records.every(r=>r.url.startsWith('./')));
 const manifest=JSON.parse(fs.readFileSync('manifest.webmanifest'));assert.equal(manifest.scope,'./');assert.equal(manifest.start_url,'./');for(const icon of manifest.icons)assert.ok(fs.existsSync(icon.src.slice(2)));
 for(const page of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html']){const h=fs.readFileSync(page,'utf8');assert.match(h,/app-access\.js\?v=/);assert.match(h,/rel="manifest"/);assert.equal(h,fs.readFileSync('dist/'+page,'utf8'));}
