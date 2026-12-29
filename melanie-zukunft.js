@@ -4,12 +4,26 @@
  const filters=$('mz-filters'),query=$('mz-query'),cat=$('mz-category'),target=$('mz-target'),age=$('mz-age'),mode=$('mz-mode');
  const cards=[...document.querySelectorAll('.mz-contact')];
  const normalize=s=>s.toLocaleLowerCase('de-DE').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');
- const index=cards.map(el=>({el,text:normalize(el.textContent)}));
+ const fold=s=>normalize(s).replace(/ae/g,'a').replace(/oe/g,'o').replace(/ue/g,'u').replace(/[–—−]/g,'-');
+ const index=cards.map(el=>({el,text:fold(el.textContent)}));
+ const chapters=[...document.querySelectorAll('.mz-chapter')].map(el=>({el,text:fold(el.textContent)}));
+ const selected=new Set(),onlySaved=$('mz-only-saved');
+ function chapterFilter(){const words=fold($('mz-chapter-query').value.trim()).split(/\s+/).filter(Boolean);let n=0;for(const {el,text} of chapters){el.hidden=!words.every(w=>text.includes(w));if(!el.hidden)n++}$('mz-chapter-count').textContent=n+' von '+chapters.length+' Kapiteln'+(n?'':' – anderes Stichwort versuchen.')}
+ $('mz-chapter-filter').hidden=false;$('mz-chapter-query').addEventListener('input',chapterFilter);$('mz-chapter-reset').addEventListener('click',()=>{$('mz-chapter-query').value='';chapterFilter();$('mz-chapter-query').focus()});
+ for(const el of cards){const controls=document.createElement('div');controls.className='mz-actions mz-contact-controls';controls.setAttribute('data-private','');const mark=document.createElement('button');mark.type='button';mark.className='mz-secondary';mark.dataset.mark=el.id;mark.setAttribute('aria-pressed','false');mark.textContent='Kontakt merken';const draft=document.createElement('button');draft.type='button';draft.className='mz-secondary';draft.dataset.draft=el.id;draft.textContent='Anfrage vorbereiten';controls.append(mark,draft);el.append(controls)}
+ function refreshSelection(){for(const el of cards){const btn=el.querySelector('[data-mark]');const yes=selected.has(el.id);btn.setAttribute('aria-pressed',String(yes));btn.textContent=yes?'Gemerkt – entfernen':'Kontakt merken';btn.setAttribute('aria-label',(yes?'Kontakt entfernen: ':'Kontakt merken: ')+el.querySelector('h3').textContent)}
+  $('mz-saved-count').textContent=selected.size;$('mz-shortlist').hidden=!selected.size;const list=$('mz-saved-list');list.replaceChildren();for(const el of cards.filter(c=>selected.has(c.id))){const li=document.createElement('li'),a=document.createElement('a');a.href='#'+el.id;a.textContent=el.querySelector('h3').textContent;li.append(a);list.append(li)}apply()
+ }
+ const draftBox=document.createElement('dialog');draftBox.className='mz-draft';draftBox.setAttribute('aria-labelledby','mz-draft-title');draftBox.setAttribute('data-private','');draftBox.innerHTML='<h2 id="mz-draft-title">Unverbindliche Anfrage</h2><p>Vor dem Versenden prüfen und bei Bedarf ändern. Es wird nichts automatisch gesendet oder gespeichert.</p><label for="mz-draft-text">Text zum Kopieren<textarea rows="9" id="mz-draft-text"></textarea></label><p id="mz-draft-status" role="status"></p><div class="mz-actions"><button type="button" class="mz-primary" id="mz-copy-draft">Text kopieren</button><button type="button" class="mz-secondary" id="mz-close-draft">Schließen</button></div>';document.body.append(draftBox);
+ $('mz-close-draft').addEventListener('click',()=>draftBox.close());draftBox.addEventListener('close',()=>{$('mz-draft-text').value='';$('mz-draft-status').textContent=''});
+ $('mz-copy-draft').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('mz-draft-text').value);$('mz-draft-status').textContent='Text kopiert.'}catch{$('mz-draft-text').focus();$('mz-draft-text').select();$('mz-draft-status').textContent='Text ausgewählt. Bitte mit der Kopierfunktion Ihres Geräts kopieren.'}});
+ $('mz-contacts').addEventListener('click',e=>{const mark=e.target.closest('[data-mark]'),draft=e.target.closest('[data-draft]');if(mark){const id=mark.dataset.mark;if(selected.has(id))selected.delete(id);else selected.add(id);refreshSelection();save();if(!selected.has(id)&&onlySaved.checked)$('mz-only-saved').focus()}if(draft){const el=$(draft.dataset.draft),question=el.querySelector('details p').innerText;$('mz-draft-text').value=['Guten Tag,','ich möchte mich unverbindlich über Ihr Angebot informieren.','',question,'','Könnten Sie mir bitte schriftlich mitteilen, welche Voraussetzungen, Kosten und gegebenenfalls Wartezeiten bestehen?','','Vielen Dank und freundliche Grüße','[Name]'].join('\n');draftBox.showModal();$('mz-draft-text').focus()}});
+ $('mz-saved-clear').addEventListener('click',()=>{selected.clear();onlySaved.checked=false;refreshSelection();save();$('mz-only-saved').focus()});
  function apply(){
-  const words=normalize(query.value.trim()).split(/\s+/).filter(Boolean);let n=0;
+  const words=fold(query.value.trim()).split(/\s+/).filter(Boolean);let n=0;
   for(const {el,text} of index){
    const d=el.dataset;
-   const good=words.every(w=>text.includes(w))&&(!cat.value||cat.value===d.category)&&(!target.value||target.value===d.target)&&(!age.value||age.value===d.age||(age.value==='ab18'&&d.age==='jung'&&el.textContent.includes('18–25')))&&(!mode.value||mode.value===d.mode||(d.mode==='beides'&&['online','praesenz'].includes(mode.value)));
+   const good=words.every(w=>text.includes(w))&&(!cat.value||cat.value===d.category)&&(!target.value||target.value===d.target)&&(!age.value||age.value===d.age||(age.value==='ab18'&&d.age==='jung'&&el.querySelector('.mz-contact-area').textContent.includes('18–25'))||(age.value==='passend20'&&d.age!=='beruf'))&&(!onlySaved.checked||selected.has(el.id))&&(!mode.value||mode.value===d.mode||(d.mode==='beides'&&['online','praesenz'].includes(mode.value)));
    el.hidden=!good;if(good)n++;
   }
   $('mz-count').textContent=n+' von '+cards.length+' Kontaktprofilen';$('mz-empty').hidden=!!n;
@@ -21,7 +35,7 @@
   if(!location.hash)return;
   let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}
   const el=$(id);if(!el)return;
-  if(el.classList.contains('mz-contact')&&el.hidden){filters.reset();apply()}
+  if(el.classList.contains('mz-contact')&&el.hidden){filters.reset();apply()}if(el.classList.contains('mz-chapter')&&el.hidden){$('mz-chapter-query').value='';chapterFilter()}
   let node=el;while(node){if(node.tagName==='DETAILS')node.open=true;node=node.parentElement}
   requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));
  }
@@ -35,8 +49,8 @@
  $('mz-route').addEventListener('change',()=>{const r=routes[$('mz-route').value],out=$('mz-route-result');out.replaceChildren();if(!r){out.textContent='Die Auswahl zeigt mögliche nächste Fragen, keine persönliche Eignungsprüfung.';return}const p=document.createElement('p');p.textContent=r[0];const a=document.createElement('a');a.href='#'+r[1];a.textContent=r[2];out.append(p,a)});
  const tasks=[...document.querySelectorAll('[data-task]')],notes=$('mz-notes'),remember=$('mz-remember'),key='pflegegrad-melanie-zukunft-plan-v1',status=$('mz-storage-status');
  function progress(){const n=tasks.filter(x=>x.checked).length;$('mz-progress').value=n;$('mz-progress-text').textContent=n+' von '+tasks.length+' optionalen Aufgaben markiert'}
- function state(){return {checks:tasks.map(x=>x.checked),notes:notes.value}}
- function fill(s){if(!s||!Array.isArray(s.checks)||s.checks.length!==tasks.length||!s.checks.every(v=>typeof v==='boolean')||typeof s.notes!=='string')throw Error('Ungültiger Plan');tasks.forEach((t,i)=>t.checked=s.checks[i]);notes.value=s.notes.slice(0,4000);progress()}
+ function state(){return {checks:tasks.map(x=>x.checked),notes:notes.value,contacts:[...selected]}}
+ function fill(s){if(!s||!Array.isArray(s.checks)||s.checks.length!==tasks.length||!s.checks.every(v=>typeof v==='boolean')||typeof s.notes!=='string')throw Error('Ungültiger Plan');tasks.forEach((t,i)=>t.checked=s.checks[i]);notes.value=s.notes.slice(0,4000);selected.clear();if(Array.isArray(s.contacts))for(const id of s.contacts)if(cards.some(c=>c.id===id))selected.add(id);progress();refreshSelection()}
  try{const saved=localStorage.getItem(key);if(saved){fill(JSON.parse(saved));remember.checked=true;status.textContent='Gespeicherte Angaben auf diesem Gerät geladen. Sie können sie jederzeit löschen.'}}catch{status.textContent='Lokale Speicherung ist nicht verfügbar oder konnte nicht geladen werden. Die Seite bleibt nutzbar.'}
  function save(){
   progress();
@@ -45,8 +59,8 @@
  }
  tasks.forEach(t=>t.addEventListener('change',save));notes.addEventListener('input',save);
  remember.addEventListener('change',()=>{if(remember.checked){save();return}try{localStorage.removeItem(key);status.textContent='Lokale Speicherung beendet und gespeicherter Plan entfernt. Angaben bleiben auf dieser geöffneten Seite.'}catch{status.textContent='Die lokale Kopie konnte nicht entfernt werden. Bitte Browser-Einstellungen prüfen.'}});
- $('mz-clear').addEventListener('click',()=>{if(!confirm('Alle eigenen Häkchen und Notizen in diesem Hilfeplan löschen?'))return;remember.checked=false;tasks.forEach(t=>t.checked=false);notes.value='';progress();try{localStorage.removeItem(key);status.textContent='Eigene Angaben in diesem Hilfeplan gelöscht. Andere Bereiche der Pflegeapp bleiben unverändert.'}catch{status.textContent='Angaben auf dieser Seite gelöscht; lokale Kopie konnte nicht entfernt werden. Bitte Browser-Einstellungen prüfen.'}});
- function textPlan(){return ['MEIN FREIWILLIGER HILFEPLAN','Melanie – Zukunft und Teilhabe','Orientierung, keine Leistungsprüfung.','','Meine Auswahl:',...tasks.map(t=>(t.checked?'[x] ':'[ ] ')+t.closest('label').textContent.trim()),'','Meine Stichpunkte:',notes.value||'Keine eigenen Notizen.'].join('\n')}
+ $('mz-clear').addEventListener('click',()=>{if(!confirm('Alle eigenen Häkchen, gemerkten Kontakte und Notizen in diesem Hilfeplan löschen?'))return;remember.checked=false;tasks.forEach(t=>t.checked=false);notes.value='';selected.clear();onlySaved.checked=false;refreshSelection();progress();try{localStorage.removeItem(key);status.textContent='Eigene Angaben in diesem Hilfeplan gelöscht. Andere Bereiche der Pflegeapp bleiben unverändert.'}catch{status.textContent='Angaben auf dieser Seite gelöscht; lokale Kopie konnte nicht entfernt werden. Bitte Browser-Einstellungen prüfen.'}});
+ function textPlan(){return ['MEIN FREIWILLIGER HILFEPLAN','Melanie – Zukunft und Teilhabe','Orientierung, keine Leistungsprüfung.','','Meine Auswahl:',...tasks.map(t=>(t.checked?'[x] ':'[ ] ')+t.closest('label').textContent.trim()),'','Gemerkte Kontakte:',...(selected.size?cards.filter(c=>selected.has(c.id)).map(c=>c.querySelector('h3').textContent+' – '+c.querySelector('.mz-address').textContent+' – '+c.querySelector('.mz-source-links a').href):['Keine Kontakte gemerkt.']),'','Meine Stichpunkte:',notes.value||'Keine eigenen Notizen.'].join('\n')}
  $('mz-export').addEventListener('click',()=>{const blob=new Blob([textPlan()],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Mein_Hilfeplan.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)});
  $('mz-print').addEventListener('click',()=>{$('mz-print-plan').textContent=textPlan();document.body.classList.add('mz-plan-print');window.print()});
  window.addEventListener('afterprint',()=>{document.body.classList.remove('mz-plan-print');$('mz-print-plan').textContent=''});

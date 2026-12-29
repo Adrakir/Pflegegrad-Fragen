@@ -21,7 +21,7 @@ def age_group(v):
  if v=='ab 18':return 'ab18'
  return 'erwachsen'
 def contact(c):
- target='Frauen / FLINTA*' if c['target']=='frauen' else 'Allgemein'
+ target='Frauenbezogen' if c['target']=='frauen' else 'Allgemein'
  mode={'online':'Online','praesenz':'Präsenz','beides':'Online / Präsenz','unklar':'Zugang erfragen'}[c['mode']]
  return f'''<article class="mz-contact" id="{c['id']}" data-category="{e(c['category'])}" data-target="{c['target']}" data-age="{age_group(c['age'])}" data-mode="{c['mode']}">
  <div class="mz-tags"><span>{e(c['category'])}</span><span>{target}</span><span>{mode}</span></div>

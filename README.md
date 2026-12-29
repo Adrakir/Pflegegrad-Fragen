@@ -141,3 +141,5 @@ Die eigene Vorbereitung bietet zusätzlich „Tagebuch in Stichpunkten (kompakt)
 ## Melanie: Zukunft und Teilhabe
 
 Der öffentlich recherchierte, fiktive Zukunftsweg ab 20 Jahren ist eine getrennte Fortführung des Pflegegradbeispiels. `melanie-zukunft-data.json` enthält 31 Kapitel, 42 Kontakte und 89 Quellen (Stand 29.12.2026). `build-melanie-zukunft.py` erzeugt aus Vorlage und Daten die HTML-Seite; `build.py` bindet sie in Suche, Vorlesen und Offline-Paket ein. Eigene Plannotizen und Häkchen werden ausschließlich freiwillig lokal gespeichert. Das PDF und die vier KI-Symbolbilder sind öffentliche Lernmaterialien.
+
+Die Zukunftsseite enthält jetzt eine freiwillige, im Hilfeplan exportierbare Kontakt-Auswahl, vorbereitete kopierbare Anfrage-Texte und eine Kapitelsuche. Die App-Suche bietet Bereichsfilter und Seitenwechsel für sämtliche Treffer.
