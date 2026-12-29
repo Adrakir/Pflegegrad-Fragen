@@ -130,3 +130,10 @@ Die verschlüsselte Sicherung arbeitet mit Web Crypto (AES-GCM, PBKDF2-SHA-256, 
 ## Pflegecampus · acht Perspektiven
 Neue Seite `pflegecampus.html` mit Beratungsbegleiter, Gutachtenvergleich, Budget, sechs Gesprächsfragen, Pflegeprozess, zehn Praxis-Lernstationen, SBAR-Übergabe, drei zusätzlichen Fallverläufen, Therapie-Zielbogen, Tagesstruktur, 33 differenzierten Aufgaben zu elf Lernfeldern, elf Karteikarten und elf Prüfungsfragen, sechs Anatomie-Grundlagen, Unterrichtsplanung, Kompetenzbeobachtung, Kalender und einfacher Wunschansicht. Die Aufgaben sind Lernangebote, nicht unabhängig fachlich freigegeben. Campusdaten bleiben standardmäßig in der Sitzung; ausdrücklich lokal gespeicherte Campusstände können in die bestehende verschlüsselte Sicherung aufgenommen werden. Eigene Eingaben sind kein Bestandteil des öffentlichen Suchindex.
 Prüfen: `python build.py`, `node verify-campus.cjs`, `python check-sources.py`. Der zusätzliche Browserjob führt `verify-browser.cjs` mit Playwright in Desktop- und mobilen Viewports aus. Ein emulierter Viewport ersetzt keine reale Geräteprüfung.
+
+
+## Pflegetagebuch: PDF-Abgleich und kompakter Ausdruck (29.12.2026)
+
+Melanies ausführliches Beispiel-PDF enthält dieselben 97 Beobachtungen und Rückblicke wie `melanie-verlauf.json`. Die Kurzfassung auf zwei Seiten enthält jeweils ein bis zwei Stichpunkte pro Tag aus der Online-Fassung. `python verify-melanie-pdf.py` prüft beide PDF-Dateien einschließlich Tageswerten und Zuordnung der Seiten. Die PDF-Dateien sind fiktive Lernmaterialien, keine vollständigen Protokolle oder Pflegegutachten.
+
+Die eigene Vorbereitung bietet zusätzlich „Tagebuch in Stichpunkten (kompakt)“: Einträge werden chronologisch nach Datum gruppiert, die gewählten Filter und alle vorhandenen Angaben bleiben erhalten. Nicht gelesene alte Gerätedaten werden vor einer ausdrücklichen Ersetzung geschützt und können im Originalformat heruntergeladen werden. Ungespeicherte Eingaben werden vor dem Leeren oder Wechsel zu einem anderen Eintrag abgefragt. Für bereits gültige Sicherungen bleibt das Dateiformat der Version 1 erhalten.

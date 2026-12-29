@@ -35,6 +35,7 @@ jobs:
             node "$test"
           done
           python check-sources.py
+          python verify-melanie-pdf.py
       - name: Öffentliche Quellen technisch prüfen
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python check-sources.py --network

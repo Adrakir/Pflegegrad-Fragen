@@ -7,3 +7,5 @@
 @media(min-width:801px){.calc-side{max-height:calc(100dvh - 40px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:0 6px 10px 0}}
 
 .prep-heading h1:focus{outline:none}
+
+.prep-compact-day h3{margin:12pt 0 4pt;break-after:avoid;font-size:12pt}.prep-compact-day ul{padding-left:17pt;margin:0 0 8pt}.prep-compact-day li{margin:0 0 5pt;white-space:pre-wrap;overflow-wrap:anywhere;break-inside:avoid;font-size:10pt;line-height:1.35}.prep-compact-day strong{font-weight:700}.prep-toolbar .print-choice{min-width:0;max-width:100%}.prep-toolbar select{max-width:100%}.prep-form [aria-invalid="true"]{border:2px solid #b44b40}

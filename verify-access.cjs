@@ -57,3 +57,9 @@ for(const [i,mins,ml] of [[0,1068,8760],[7,860,8420]]){
  assert.equal(entries.reduce((s,d)=>s+d.minutes,0),mins);
  assert.equal(entries.reduce((s,d)=>s+(d.ml||0),0),ml);
 }
+
+const shortPdf='formulare/Melanie_Pflegetagebuch_Kurzfassung.pdf';
+assert.deepEqual(fs.readFileSync(shortPdf),fs.readFileSync('dist/'+shortPdf));
+assert.ok(fs.readFileSync('sw.js','utf8').includes('./'+shortPdf));
+assert.ok(melanie.includes(shortPdf));
+assert.match(melanieRecords.find(r=>r.id==='melanie-kurz').text,/Kurzfassung als PDF öffnen/);
