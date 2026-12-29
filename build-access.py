@@ -91,7 +91,8 @@ for n in melanie.all('details'):
  id=n.attrs['id']
  add(id,'Melanie · '+clean(next(n.all('summary')).text()),'Fiktive Antwort. '+next(n.all('p')).text(),'./melanie.html#'+id,'Melanie')
 add('system-jahre','Systemintegrator · Jahresvergleich','Übung zur Selbstversorgung mit den Regeln für 2026 und 2027.','./fallbeispiel.html#system-jahre','Jahresvergleich')
-release={'version':'2026.12.29.1','date':'29.12.2026','changes':[
+release={'version':'2026.12.29.2','date':'29.12.2026','changes':[
+{"title":"Pflegeakademie: Verständlichkeit und Bedienung","items":["33 Prüfungsfragen mit gemischter Reihenfolge, Antwortbestätigung, Zurück-Funktion und ausführlicher Auswertung; 18 Fragen überarbeitet.","Anatomieatlas: drei Markierungen korrigiert, Zufallsreihenfolge und eindeutige Rückmeldung; Quellen präzisiert.","Entscheidungs- und Dokumentationslabor erhalten den Bearbeitungsstand beim Fallwechsel. Abfragen schützen Lernentwürfe vor versehentlichem Verlust.","Therapiefalldruck mit begründeten Musterentscheidungen, besser lesbare Lernkontrollen und kontrollierte Animationen."]},
 {'title':'Qualitätsprüfung und Fehlerkorrekturen','items':['Kinderrechner: Punktwerte der Sondenernährung korrigiert, Schutz vor versehentlichem Löschen und Wechsel der Sicherungsdatei.','Pflegewissen: Jahr im Link, vollständige Punkteskala, verständliche Startwege, Betragsprüfung und bessere Lesbarkeit im Dunkelmodus.','Melanie: korrigierte Nachtbeobachtungen und 14 Tage in kurzen druckbaren Stichpunkten.']},
 {'title':'Pflegegrade 2026 und 2027','items':['Stichtag und Besitzstand prüfen, Module in den Rechnern vergleichen und Restbudgets für 2027 berechnen.']},
 {'title':'Melanie, 19 Jahre','items':['Ausgefülltes Pflegetagebuch mit 97 Beobachtungen, 14 Tagesverläufen und PDF. Die 100 Fragen und die Rechenübung greifen die Musterwochen auf.']},

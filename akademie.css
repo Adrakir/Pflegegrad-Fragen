@@ -9,3 +9,9 @@
 .ak-feedback:not(:empty){border-left:4px solid var(--green);padding:10px 12px;background:var(--sage);border-radius:4px}
 .ak-main button:focus-visible,.ak-main select:focus-visible{outline:3px solid var(--green);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.ak-main button{transition:none}}
+
+.ak-quiz-question{font-size:1.15rem;line-height:1.5;margin:12px 0}
+.ak-quiz-nav{margin-top:16px;justify-content:space-between}
+.ak-main .ak-answers button[aria-pressed=true]{background:var(--sage);border:2px solid var(--green);color:var(--ink);box-shadow:inset 0 0 0 1px var(--green)}
+.ak-review p{margin:5px 0}.ak-review strong{display:block}
+@media(max-width:680px){#ak-quiz .ak-answers{display:grid;grid-template-columns:1fr}#ak-quiz .ak-answers button{width:100%;overflow-wrap:anywhere}}

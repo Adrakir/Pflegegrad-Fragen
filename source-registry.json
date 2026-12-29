@@ -92,6 +92,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-29",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://github.com/Adrakir/Pflegegrad-Fragen",
       "pages": [
         "pflegeakademie.html"
@@ -944,14 +952,6 @@
       "reviewAfterDays": 90
     },
     {
-      "url": "https://www.gesundheitsinformation.de/",
-      "pages": [
-        "pflegeakademie.html"
-      ],
-      "lastContentReview": "2026-12-13",
-      "reviewAfterDays": 90
-    },
-    {
       "url": "https://www.gesundheitsinformation.de/alzheimer-demenz-leben-und-alltag.html",
       "pages": [
         "pflegeakademie.html"
@@ -993,6 +993,14 @@
     },
     {
       "url": "https://www.gesundheitsinformation.de/themengebiete/magen-darm-und-verdauung.html",
+      "pages": [
+        "pflegeakademie.html"
+      ],
+      "lastContentReview": "2026-12-13",
+      "reviewAfterDays": 90
+    },
+    {
+      "url": "https://www.gesundheitsinformation.de/wie-funktionieren-gelenke.html",
       "pages": [
         "pflegeakademie.html"
       ],
