@@ -24,9 +24,9 @@ console.log('PASS: public search records including GdB, direct case/criterion ta
 const melanie=fs.readFileSync('melanie.html','utf8');
 assert.equal(melanie,fs.readFileSync('dist/melanie.html','utf8'));
 const melanieRecords=data.records.filter(r=>r.group==='Melanie');
-assert.equal(melanieRecords.length,121);
+assert.equal(melanieRecords.length,122);assert.equal(melanieRecords.filter(r=>r.id==='melanie-kurz').length,1);
 assert.equal(melanieRecords.filter(r=>/^melanie-f\d+$/.test(r.id)).length,100);
-assert.equal(new Set(melanieRecords.map(r=>r.id)).size,121);
+assert.equal(new Set(melanieRecords.map(r=>r.id)).size,122);
 assert(melanieRecords.every(r=>melanie.includes('id="'+r.id+'"')));
 assert(A.findPublic(data.records,'Melanie Fatigue').some(r=>r.group==='Melanie'));
 for(const file of ['melanie.html','assets/melanie.webp','melanie.css','melanie.js']){
