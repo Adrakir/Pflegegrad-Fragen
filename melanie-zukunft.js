@@ -23,7 +23,7 @@
  $('mz-contacts').addEventListener('click',e=>{const mark=e.target.closest('[data-mark]'),draft=e.target.closest('[data-draft]');if(mark){const id=mark.dataset.mark;if(selected.has(id)){selected.delete(id);contactStages.delete(id)}else selected.add(id);refreshSelection();save();if(!selected.has(id)&&onlySaved.checked)$('mz-only-saved').focus()}if(draft)prepareDraft(draft.dataset.draft)});
  $('mz-saved-list').addEventListener('change',e=>{const select=e.target.closest('[data-contact-stage]');if(!select)return;const id=select.dataset.contactStage;if(!selected.has(id)||!stages.some(([key])=>key===select.value))return;if(select.value)contactStages.set(id,select.value);else contactStages.delete(id);$('mz-contact-status').textContent='Kontaktstand geändert: '+stageLabel(id)+'.';save()});
  $('mz-saved-list').addEventListener('click',e=>{const btn=e.target.closest('[data-saved-draft]');if(btn)prepareDraft(btn.dataset.savedDraft)});
- $('mz-saved-clear').addEventListener('click',()=>{selected.clear();contactStages.clear();$('mz-contact-status').textContent='';onlySaved.checked=false;refreshSelection();save();$('mz-only-saved').focus()});
+ $('mz-saved-clear').addEventListener('click',()=>{if(!selected.size||!confirm('Alle gemerkten Kontakte und Kontaktstände entfernen? Ihre übrigen Aufgaben und Notizen bleiben erhalten.'))return;selected.clear();contactStages.clear();$('mz-contact-status').textContent='';onlySaved.checked=false;refreshSelection();save();$('mz-only-saved').focus()});
  function apply(){
   const words=fold(query.value.trim()).split(/\s+/).filter(Boolean);let n=0;
   for(const {el,text} of index){
@@ -60,13 +60,64 @@
  function save(){
   progress();
   if(!remember.checked)return;
-  try{localStorage.setItem(key,JSON.stringify(state()));status.textContent='Nur auf diesem Gerät gespeichert. Keine Übertragung.'}catch{remember.checked=false;status.textContent='Speicherung fehlgeschlagen. Angaben bleiben in der geöffneten Seite. Bitte bei Bedarf als Text speichern.'}
+  try{localStorage.setItem(key,JSON.stringify(state()));status.textContent='Nur auf diesem Gerät gespeichert. Keine Übertragung.'}catch{remember.checked=false;status.textContent='Speicherung fehlgeschlagen. Angaben bleiben in der geöffneten Seite. Bitte bei Bedarf als Text oder Sicherungsdatei speichern.'}
  }
  tasks.forEach(t=>t.addEventListener('change',save));notes.addEventListener('input',save);
  remember.addEventListener('change',()=>{if(remember.checked){save();return}try{localStorage.removeItem(key);status.textContent='Lokale Speicherung beendet und gespeicherter Plan entfernt. Angaben bleiben auf dieser geöffneten Seite.'}catch{status.textContent='Die lokale Kopie konnte nicht entfernt werden. Bitte Browser-Einstellungen prüfen.'}});
- $('mz-clear').addEventListener('click',()=>{if(!confirm('Alle eigenen Häkchen, gemerkten Kontakte und Notizen in diesem Hilfeplan löschen?'))return;remember.checked=false;tasks.forEach(t=>t.checked=false);notes.value='';selected.clear();contactStages.clear();$('mz-contact-status').textContent='';onlySaved.checked=false;refreshSelection();progress();try{localStorage.removeItem(key);status.textContent='Eigene Angaben in diesem Hilfeplan gelöscht. Andere Bereiche der Pflegeapp bleiben unverändert.'}catch{status.textContent='Angaben auf dieser Seite gelöscht; lokale Kopie konnte nicht entfernt werden. Bitte Browser-Einstellungen prüfen.'}});
+ $('mz-clear').addEventListener('click',()=>{if(!confirm('Alle eigenen Häkchen, gemerkten Kontakte und Notizen in diesem Hilfeplan löschen?'))return;remember.checked=false;tasks.forEach(t=>t.checked=false);notes.value='';$('mz-backup-status').textContent='';selected.clear();contactStages.clear();$('mz-contact-status').textContent='';onlySaved.checked=false;refreshSelection();progress();try{localStorage.removeItem(key);status.textContent='Eigene Angaben in diesem Hilfeplan gelöscht. Andere Bereiche der Pflegeapp bleiben unverändert.'}catch{status.textContent='Angaben auf dieser Seite gelöscht; lokale Kopie konnte nicht entfernt werden. Bitte Browser-Einstellungen prüfen.'}});
  function textPlan(){return ['MEIN FREIWILLIGER HILFEPLAN','Melanie – Zukunft und Teilhabe','Orientierung, keine Leistungsprüfung.','','Meine Auswahl:',...tasks.map(t=>(t.checked?'[x] ':'[ ] ')+t.closest('label').textContent.trim()),'','Gemerkte Kontakte:',...(selected.size?cards.filter(c=>selected.has(c.id)).map(c=>c.querySelector('h3').textContent+' – '+c.querySelector('.mz-address').textContent+' – '+c.querySelector('.mz-source-links a').href+' | Mein Kontaktstand: '+stageLabel(c.id)):['Keine Kontakte gemerkt.']),'','Meine Stichpunkte:',notes.value||'Keine eigenen Notizen.'].join('\n')}
- $('mz-export').addEventListener('click',()=>{const blob=new Blob([textPlan()],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Mein_Hilfeplan.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)});
+ function download(content,type,filename){
+  const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download=filename;a.hidden=true;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+ }
+ $('mz-export').addEventListener('click',()=>download(textPlan(),'text/plain;charset=utf-8','Mein_Hilfeplan.txt'));
+ // Separate, opt-in file transfer. No external requests and no automatic change to storage consent.
+ const backupFormat='pflegegrad-melanie-hilfeplan',backupStatus=$('mz-backup-status'),backupFile=$('mz-backup-file'),backupOpen=$('mz-backup-open');
+ const contactIds=new Set(cards.map(c=>c.id)),validStages=new Set(stages.map(([k])=>k).filter(Boolean));
+ const isRecord=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
+ function validateBackup(source){
+  const b=JSON.parse(source.replace(/^\uFEFF/,''));
+  if(!isRecord(b)||b.format!==backupFormat||b.version!==1||!isRecord(b.plan))throw Error('Diese Datei ist keine unterstützte Hilfeplan-Sicherung.');
+  const p=b.plan;
+  if(!Array.isArray(p.checks)||p.checks.length!==tasks.length||!p.checks.every(v=>typeof v==='boolean')||typeof p.notes!=='string'||p.notes.length>4000)throw Error('Aufgaben oder Notizen sind nicht gültig.');
+  if(!Array.isArray(p.contacts)||p.contacts.some(id=>!contactIds.has(id))||new Set(p.contacts).size!==p.contacts.length)throw Error('Die Kontakt-Auswahl ist nicht gültig oder enthält hier unbekannte Kontakte.');
+  if(!isRecord(p.contactStages)||Object.entries(p.contactStages).some(([id,stage])=>!p.contacts.includes(id)||!validStages.has(stage)))throw Error('Mindestens ein Kontaktstand ist nicht gültig.');
+  // Rebuild only the documented fields from validated data.
+  return {checks:[...p.checks],notes:p.notes,contacts:[...p.contacts],contactStages:Object.fromEntries(Object.entries(p.contactStages))};
+ }
+ $('mz-backup-export').addEventListener('click',()=>{
+  download(JSON.stringify({format:backupFormat,version:1,plan:state()},null,2)+'\n','application/json;charset=utf-8','Mein_Hilfeplan_Sicherung.json');
+  backupStatus.textContent='Sicherungsdatei zum Speichern bereitgestellt. Bitte geschützt ablegen.';
+ });
+ const importBox=document.createElement('dialog');importBox.className='mz-draft';importBox.setAttribute('aria-labelledby','mz-import-title');importBox.setAttribute('data-private','');
+ importBox.innerHTML='<h2 id="mz-import-title">Sicherung prüfen</h2><p id="mz-import-summary"></p><ul id="mz-import-contacts"></ul><div class="mz-note" id="mz-import-warning"></div><div class="mz-actions"><button type="button" class="mz-secondary" id="mz-import-cancel" autofocus>Abbrechen</button><button type="button" class="mz-primary" id="mz-import-apply">Hilfeplan wiederherstellen</button></div>';
+ document.body.append(importBox);
+ let pendingImport=null,readAttempt=0;
+ backupOpen.addEventListener('click',()=>{backupFile.value='';backupFile.click()});
+ backupFile.addEventListener('change',async()=>{
+  const attempt=++readAttempt,file=backupFile.files?.[0];backupFile.value='';if(!file)return;
+  pendingImport=null;backupStatus.textContent='Sicherungsdatei wird geprüft …';
+  if(file.size>100000){backupStatus.textContent='Die Datei ist größer als 100 KB. Es wurden keine Angaben verändert.';return}
+  try{
+   const source=await file.text();if(attempt!==readAttempt)return;
+   pendingImport=validateBackup(source);
+   const p=pendingImport;
+   $('mz-import-summary').textContent='In der Datei: '+p.checks.filter(Boolean).length+' von '+tasks.length+' Aufgaben markiert, '+p.contacts.length+' Kontakte ('+Object.keys(p.contactStages).length+' mit Kontaktstand), '+p.notes.length+' Zeichen eigene Notizen.';
+   const list=$('mz-import-contacts');list.replaceChildren();
+   for(const id of p.contacts){const li=document.createElement('li');li.textContent=$(id).querySelector('h3').textContent+(p.contactStages[id]?' · '+stages.find(([k])=>k===p.contactStages[id])[1]:'');list.append(li)}
+   list.hidden=!p.contacts.length;
+   $('mz-import-warning').textContent='Nur mit Ihrer Bestätigung wird der aktuelle Hilfeplan ersetzt. Andere App-Bereiche bleiben unverändert. '+(remember.checked?'Da die Gerätespeicherung aktiviert ist, wird auch die lokale Kopie aktualisiert.':'Die Gerätespeicherung bleibt ausgeschaltet.');
+   backupStatus.textContent='Sicherung geprüft. Bitte Vorschau bestätigen oder abbrechen.';importBox.showModal();
+  }catch(error){if(attempt!==readAttempt)return;pendingImport=null;backupStatus.textContent=(error instanceof SyntaxError?'Die Sicherung ist keine gültige JSON-Datei.':error.message||'Die Sicherung konnte nicht gelesen werden.')+' Es wurden keine Angaben verändert.'}
+ });
+ $('mz-import-cancel').addEventListener('click',()=>importBox.close());
+ importBox.addEventListener('close',()=>{if(pendingImport){backupStatus.textContent='Wiederherstellung abgebrochen. Keine Angaben wurden verändert.';pendingImport=null}backupOpen.focus()});
+ $('mz-import-apply').addEventListener('click',()=>{
+  if(!pendingImport)return;
+  const plan=pendingImport;pendingImport=null;fill(plan);$('mz-contact-status').textContent='';save();
+  backupStatus.textContent='Hilfeplan wiederhergestellt. Bitte bei Bedarf die Gerätespeicherung oder eine neue Sicherungsdatei nutzen.';
+  importBox.close();
+ });
  $('mz-print').addEventListener('click',()=>{$('mz-print-plan').textContent=textPlan();document.body.classList.add('mz-plan-print');window.print()});
  window.addEventListener('afterprint',()=>{document.body.classList.remove('mz-plan-print');$('mz-print-plan').textContent=''});
  refreshSelection();progress();

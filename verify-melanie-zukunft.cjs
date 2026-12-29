@@ -22,3 +22,27 @@ for(const name of files){assert(fs.existsSync(name),name);assert(sw.includes('./
 assert(fs.readFileSync(files.at(-1)).subarray(0,5).toString()==='%PDF-');
 assert(!/__(?:CATEGORIES|CONTACTS|TASKS|SECTIONS|SOURCES)__/.test(html));assert.equal(new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1])).size,[...html.matchAll(/\bid="([^"]+)"/g)].length);
 console.log('PASS: 42 Kontakte, 31 Kapitel, 89 Quellen, 76 öffentliche Such-/Vorleseeinträge, ursprünglicher Melanie-Fall, alle 8 öffentlichen Offline-Dateien, kein privater Hilfeplan im Index.');
+
+// Run the actual import validator independently from the DOM.
+const vm=require('node:vm'),js=fs.readFileSync('melanie-zukunft.js','utf8');
+const validator=js.slice(js.indexOf(' const isRecord='),js.indexOf(" $('mz-backup-export')"));
+const context=vm.createContext({backupFormat:'pflegegrad-melanie-hilfeplan',tasks:Array(8).fill(null),contactIds:new Set(data.contacts.map(c=>c.id)),validStages:new Set(['vorbereitet','angefragt','antwort','termin','pause'])});
+vm.runInContext(validator,context);
+const restore=source=>{context.source=source;return JSON.parse(vm.runInContext('JSON.stringify(validateBackup(source))',context));};
+const backup={format:'pflegegrad-melanie-hilfeplan',version:1,plan:{checks:[true,false,false,false,false,false,false,false],notes:'Fiktiver Test – ä, ß, 🌿',contacts:['kontakt-01','kontakt-42'],contactStages:{'kontakt-01':'angefragt','kontakt-42':'pause'}}};
+assert.deepEqual(restore(JSON.stringify(backup)),backup.plan);
+assert.deepEqual(restore('\ufeff'+JSON.stringify(backup)),backup.plan);
+const withExtras=structuredClone(backup);withExtras.plan.untrustedHTML='<script>test</script>';assert.deepEqual(restore(JSON.stringify(withExtras)),backup.plan);
+for(const mutate of [
+ b=>b.version=2,b=>b.format='anderer-app-plan',b=>b.plan=null,
+ b=>b.plan.checks.pop(),b=>b.plan.checks[0]='true',b=>b.plan.notes='a'.repeat(4001),
+ b=>b.plan.contacts.push('kontakt-999'),b=>b.plan.contacts.push('kontakt-01'),
+ b=>b.plan.contactStages['kontakt-01']='fremd',b=>b.plan.contactStages['kontakt-02']='termin',
+ b=>b.plan.contactStages=[],b=>b.plan.contactStages=null
+]){
+ const invalid=structuredClone(backup);mutate(invalid);assert.throws(()=>restore(JSON.stringify(invalid)));
+}
+assert.throws(()=>restore('broken JSON'));
+assert(!pub.records.some(r=>r.text.includes('Fiktiver Test – ä')));
+assert.match(html,/id="mz-backup-file"[^>]+hidden/);
+console.log('PASS: JSON-Hilfeplan-Sicherung, vollständige Daten, Zeichencodierung, Versionsschutz, fehlerhafte Felder und fremde Kontaktstände abgewiesen.');

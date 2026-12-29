@@ -15,6 +15,7 @@ Vor Veröffentlichung im Chrome-Browser auf Desktop sowie in einer 375-Pixel-Inh
 - Aufgaben erstellen, bearbeiten, abhaken, entfernen und rückgängig machen
 - Dokumentstatus, Entwürfe, freiwillige Gerätespeicherung und Wiederladen
 - Sicherungsvorschau, Abbruch und Übernahme; anderer App-Bestand bleibt erhalten
+- Melanies Hilfeplan: JSON-Sicherung mit Kontaktständen, Wiederherstellung nur nach Bestätigung, beschädigte und unpassende Dateien zurückweisen, ältere lokale Pläne weiter laden, Speicherung nur nach bisheriger Einwilligung
 - freiwillige Vorleseeinstellungen über Seitenwechsel, deaktivierte Speicherung
 - Suche und Lesetext enthalten keine persönlichen Eingaben
 - große Schrift, Kontrast, beschriftete Felder, sichtbarer Fokus, Escape und kein seitlicher Überlauf

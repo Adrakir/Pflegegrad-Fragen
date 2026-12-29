@@ -79,6 +79,13 @@ __TASKS__
 <label class="mz-check"><input type="checkbox" id="mz-remember"> Auf diesem Gerät merken (freiwillig; nicht auf gemeinsam genutzten Geräten empfohlen)</label>
 <p id="mz-storage-status" role="status">Keine Speicherung aktiviert. Es werden keine persönlichen Daten gesendet.</p>
 <div class="mz-actions"><button type="button" class="mz-primary" id="mz-export">Hilfeplan als Text speichern</button><button type="button" class="mz-secondary" id="mz-print">Plan drucken</button><button type="button" class="mz-secondary" id="mz-clear">Eigene Angaben löschen</button></div>
+<details class="mz-backup" id="mz-backup">
+<summary>Hilfeplan sichern oder wiederherstellen</summary>
+<p>Eine Sicherungsdatei enthält Ihre Häkchen, gemerkten Kontakte, Kontaktstände und Stichpunkte. Sie lässt sich auf einem anderen Gerät in dieser Seite öffnen. Die Datei ist nicht verschlüsselt: bitte geschützt aufbewahren und nicht versehentlich weitergeben.</p>
+<div class="mz-actions"><button type="button" class="mz-secondary" id="mz-backup-export">Sicherung als JSON speichern</button><button type="button" class="mz-secondary" id="mz-backup-open" aria-haspopup="dialog">Sicherung öffnen</button></div>
+<input type="file" id="mz-backup-file" accept=".json,application/json" hidden aria-label="Hilfeplan-Sicherungsdatei auswählen">
+<p id="mz-backup-status" role="status" aria-atomic="true"></p>
+</details>
 <div id="mz-print-plan"></div>
 </div>
 </section>
