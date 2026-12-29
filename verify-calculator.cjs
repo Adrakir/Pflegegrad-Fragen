@@ -101,3 +101,35 @@ module.exports={boot,blank,data,E};
  for(const bad of [NaN,-1,1.001,Infinity,1e8,'100',null])assert.equal(W.planInvoice(W.budget(limits,2,false,[0,0,0,0]),'vp',bad),null);
  console.log('PASS: Jahreswechsel, Schutz, Stichtag, Leon, Budgets und Datensicherung.');
 }
+
+// Regression: individual review, undo, uncertain marks, and year-specific duration.
+{
+ const S=require('./calculator-session.js'),W=require('./wechsel.js'),raw=E.calculate(data,require('./leon-case-data.json').answers).modules.map(m=>m.raw);
+ assert.deepEqual(E.compare(raw).map(x=>[x.total,x.grade]),[[51.25,3],[41.25,2]]);
+ const input={reason:'raise',date:'2027-01-03',prior:'3'};
+ assert.deepEqual(W.lowerThanPrior(raw,input),{prior:3,old:3,current:2,reformOnly:true});
+ assert.match(W.protectionText(W.lowerThanPrior(raw,input)),/neue Bewertung allein rechtfertigt keine Herabstufung/);
+ assert.equal(W.lowerThanPrior(raw,{...input,date:'2026-12-31'}),null);
+ assert.equal(W.lowerThanPrior(raw,{...input,prior:''}),null);
+ assert.equal(W.lowerThanPrior(raw,{...input,prior:'2'}),null);
+ assert.equal(W.lowerThanPrior(raw,{...input,prior:'4'}).reformOnly,false);
+ assert.match(W.protectionText(W.lowerThanPrior(raw,{...input,prior:'4'})),/tatsächlichen Fähigkeiten/);
+ let ui=boot();
+ ui.run("go(7)");
+ assert.match(ui.q('#calcScreen').innerHTML,/data-review="1.3"/);
+ ui.run("answers={'1.1':{choice:'2'},'1.2':{choice:'1',uncertain:true}};go(1);clearAnswer('1.2')");
+ assert.equal(ui.run("answers['1.1'].choice"),'2');
+ assert.equal(ui.run("answers['1.2'].choice"),undefined);
+ assert.equal(ui.run("answers['1.2'].uncertain"),true);
+ ui.run("clearAnswer('1.1')");
+ assert.equal(ui.run("answers['1.1']"),undefined);
+ ui.run(`answers=${JSON.stringify(blank())};settings={duration:'yes',durationYear:2026,special:'no',transition:{date:'2027-01-01'}};go(7)`);
+ assert.match(ui.q('#calcScreen').innerHTML,/Dauer erneut prüfen/);
+ assert.doesNotMatch(ui.q('#calcScreen').innerHTML,/Nach Punkten:/);
+ ui.run("go(0)");assert.match(ui.q('#calcScreen').innerHTML,/Diese Antwort für 2027 bestätigen/);
+ ui.run("settings.durationYear=2027;go(7)");assert.match(ui.q('#calcScreen').innerHTML,/Nach Punkten: Unterhalb/);
+ const saved={answers:blank(),settings:{duration:'yes',durationYear:2026,special:'no',transition:{reason:'first',date:'2027-01-02',visit:'',prior:''}},step:7};
+ assert.deepEqual(S.read(data,S.backup(data,saved)),saved);
+ assert.equal(S.normalize(data,{duration:'yes',durationYear:2025}).settings.durationYear,undefined);
+ console.log('PASS: individual review/undo, duration year persisted, prior grade protection for new and old scales.');
+}

@@ -92,6 +92,30 @@ for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegeg
  assert.match(await page.locator('#rw-balance').textContent(),/393,00/);
  await page.goto(base+'/pflegegradrechner.html#rechtsstand');await checkDate();
  assert.match(await page.locator('label[for="duration"]').textContent(),/hoher Wahrscheinlichkeit/);
+ await page.locator('#duration').selectOption('yes');
+ await page.locator('#special').selectOption('no');
+ await page.locator('#rw-date').fill('2026-12-29');
+ await page.locator('#rw-date').dispatchEvent('change');
+ assert.equal(await page.locator('#duration').inputValue(),'yes');
+ assert.match(await page.locator('#durationReview').textContent(),/Dauer neu prüfen/);
+ await hit('[data-step="7"]');
+ assert.match(await page.locator('#calcScreen').textContent(),/Die Dauer muss für das neue Bewertungsjahr bestätigt werden/);
+ await hit('[data-step="0"]');
+ await hit('[data-confirm-duration]');
+ assert.equal(await page.locator('#durationReview').count(),0);
+ await hit('[data-step="7"]');
+ await page.locator('#calcScreen details.breakdown').first().locator('summary').click();
+ await hit('#calcScreen [data-review="1.3"]');
+ assert(await page.locator('#q-1-3').isVisible());
+ await page.locator('#q-1-3 input[type=radio][value="1"]').check();
+ await page.locator('#q-1-3 [data-uncertain]').check();
+ assert.match(await page.locator('#progressText').textContent(),/1 von 64 beantwortet/);
+ await hit('[data-clear-answer="1.3"]');
+ assert.equal(await page.locator('#q-1-3 input[type=radio]:checked').count(),0);
+ assert.equal(await page.locator('#q-1-3 [data-uncertain]').isChecked(),true);
+ assert.match(await page.locator('#progressText').textContent(),/0 von 64 beantwortet/);
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3),false,name+' individual review width');
+
  await page.goto(base+'/pflegegradrechner.html#vorbereitung');
  await page.locator('#diaryDate').fill('2026-12-20');
  await page.locator('#diaryActivity').fill('Fiktiver Test: Trinken');
@@ -110,6 +134,12 @@ for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegeg
  await page.goto(base+'/kinderfall.html#kind-rechner');await checkDate();
  assert.match(await page.locator('#leon-score').textContent(),/41,25 Punkte/);
  assert.match(await page.locator('#rw-output').textContent(),/51,25 Punkte/);
+ await page.locator('#rw-reason').selectOption('repeat');
+ await checkDate();
+ await page.locator('#rw-prior').selectOption('3');
+ assert.match(await page.locator('#leon-score').textContent(),/Bisher anerkannter Pflegegrad 3/);
+ assert.match(await page.locator('#leon-score').textContent(),/keine Herabstufung/);
+
  const leonTube=page.locator('#leon-c-4-13');
  await leonTube.evaluate(el=>el.closest('details').open=true);
  assert.match(await leonTube.locator('option[value="6"]').innerText(),/Täglich zusätzlich.*6 Einzelpunkte/);

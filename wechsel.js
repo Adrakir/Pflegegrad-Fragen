@@ -52,6 +52,17 @@ function picker(initial,changed){
  };
  return {set,read:refresh};
 }
+// A lower point-based band is not an entitlement decision or a new grade.
+function lowerThanPrior(raw,input,infant=false){
+ const c=E.context(input),pair=E.compare(raw,infant);
+ if(!pair||E.ruleYear(c)!==2027||!c.prior)return null;
+ const [old,now]=pair,prior=Number(c.prior);
+ return now.grade<prior?{prior,old:old.grade,current:now.grade,reformOnly:old.grade>=prior}:null;
+}
+function protectionText(drop){
+ if(!drop)return '';
+ return 'Bisher anerkannter Pflegegrad '+drop.prior+'. '+(drop.reformOnly?'Nach den bisherigen Grenzen ist dieser Grad mit denselben Angaben erreicht. Die neue Bewertung allein rechtfertigt keine Herabstufung.':'Auch nach den bisherigen Grenzen liegt der Punktwert unter dem bisherigen Grad. Ob sich die tatsächlichen Fähigkeiten verändert haben, muss anhand des alten Gutachtens geprüft werden; der Rechner kann keine Herabstufung feststellen.');
+}
 function comparison(raw,input,showGrade,infant=false){
  const pair=E.compare(raw,infant);if(!pair)return '';
  const c=E.context(input),year=E.ruleYear(c),[old,now]=pair;
@@ -129,5 +140,5 @@ function mount(){
  }
 }
 if(typeof document!=='undefined')document.addEventListener('DOMContentLoaded',mount);
-return {picker,note,comparison,budget,planInvoice};
+return {picker,note,comparison,budget,planInvoice,lowerThanPrior,protectionText};
 });
