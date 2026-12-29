@@ -28,7 +28,7 @@ const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript','.
   await p.locator('#mz-remember').uncheck();assert.equal(await p.evaluate(k=>localStorage.getItem(k),key),null);
   p.once('dialog',d=>d.accept());await p.locator('#mz-clear').click();assert.equal(await p.locator('#mz-notes').inputValue(),'');assert.equal(await p.locator('[data-task="0"]').isChecked(),false);
   await p.locator('#openAppSearch').click();await p.locator('#appQuery').fill('LINa Lebenshilfe Seelze');await p.locator('#appSearchResults a[href="./melanie-zukunft.html#kontakt-01"]').waitFor();await p.locator('#appSearchResults a[href="./melanie-zukunft.html#kontakt-01"]').click();assert(await p.locator('#kontakt-01').isVisible());
-  await p.locator('#openAppReader').click();await p.locator('#readGroup').waitFor();await p.waitForFunction(()=>document.querySelector('#readGroup').value==='Melanie · Zukunft');await p.locator('#appReader [data-close-dialog]').click();
+  await p.locator('#openAppReader').click();await p.locator('#readGroup').waitFor({state:'attached'});await p.waitForFunction(()=>document.querySelector('#readGroup').value==='Melanie · Zukunft');await p.locator('#appReader [data-close-dialog]').click();
   for(const size of [360,390,768,1280]){
    await p.setViewportSize({width:size,height:820});await p.evaluate(()=>{for(const img of document.querySelectorAll('main img'))img.loading='eager'});await p.waitForFunction(()=>[...document.querySelectorAll('main img')].every(i=>i.complete&&i.naturalWidth>0));
    assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'horizontal overflow '+size);

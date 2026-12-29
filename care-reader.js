@@ -18,7 +18,16 @@ function spokenText(text){
 }
 function sentences(text){
  const s=tidy(text);if(!s)return[];
- if(typeof Intl!=='undefined'&&Intl.Segmenter)return Array.from(new Intl.Segmenter('de',{granularity:'sentence'}).segment(s),x=>x.segment.trim()).filter(Boolean);
+ if(typeof Intl!=='undefined'&&Intl.Segmenter){
+  // Segmenter can split at punctuation inside a name (e.g. BAS!C).
+  // Join boundaries without original whitespace so speech never inserts spaces inside words.
+  const parts=[];let pending='';
+  for(const {segment} of new Intl.Segmenter('de',{granularity:'sentence'}).segment(s)){
+   if(pending&&!/\s$/u.test(pending))pending+=segment;
+   else{if(pending.trim())parts.push(pending.trim());pending=segment;}
+  }
+  if(pending.trim())parts.push(pending.trim());return parts;
+ }
  const result=[];let start=0;
  for(let i=0;i<s.length;i++)if(/[.!?]/.test(s[i])){let end=i+1;while(end<s.length&&/[.!?»”\"'’)]/.test(s[end]))end++;if(end===s.length||/\s/.test(s[end])){result.push(s.slice(start,end).trim());start=end;while(start<s.length&&/\s/.test(s[start]))start++;i=start-1;}}
  if(start<s.length)result.push(s.slice(start));return result.filter(Boolean);

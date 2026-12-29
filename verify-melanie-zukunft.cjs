@@ -1,4 +1,5 @@
 const assert=require('node:assert/strict'),fs=require('node:fs');
+const R=require('./care-reader.js');assert.equal(R.speechChunks('Berufsvorbereitung BAS!C für Autistinnen und Autisten.').join(' '),'Berufsvorbereitung BAS!C für Autistinnen und Autisten.');
 const data=require('./melanie-zukunft-data.json'),pub=require('./app-public.json');
 const html=fs.readFileSync('melanie-zukunft.html','utf8'),sw=fs.readFileSync('sw.js','utf8');
 assert.equal(data.sections.length,31);assert.equal(data.contacts.length,42);assert.equal(Object.keys(data.sources).length,89);
