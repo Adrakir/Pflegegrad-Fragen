@@ -27,7 +27,7 @@
   one('#reset').onclick = () => { filter(true); query.focus(); };
   function reveal() {
     const target = document.getElementById(location.hash.slice(1));
-    if (!target || !target.matches('.mq,.day')) return;
+    if (!target || !target.matches('.mq,.day,#melanie-kurz')) return;
     if (target.hidden) filter(true);
     target.open = true;
     target.scrollIntoView({block:'start'});
