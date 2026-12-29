@@ -75,6 +75,12 @@ function budget(data,grade,eligible,used){
  const remainder=limit-v-k-a;
  return {annual:Math.max(0,remainder)/100,sub:Math.max(0,Math.min(cap-v,remainder))/100,relief:Math.max(0,relief-e)/100,overAnnual:Math.max(0,-remainder)/100,overSub:Math.max(0,v-cap)/100,overRelief:Math.max(0,e-relief)/100};
 }
+// Read-only invoice preview. The recorded costs never change.
+function planInvoice(r,kind,cost){
+ if(!r||r.overAnnual||r.overSub||r.overRelief||!['vp','kp','acute','relief'].includes(kind)||typeof cost!=='number'||!Number.isFinite(cost)||cost<0||cost>1e7||Math.abs(cost*100-Math.round(cost*100))>=1e-5)return null;
+ const available=Math.round((kind==='vp'?r.sub:kind==='relief'?r.relief:r.annual)*100),c=Math.round(cost*100),covered=Math.min(available,c);
+ return {covered:covered/100,uncovered:(c-covered)/100,remaining:(available-covered)/100};
+}
 function mount(){
  const host=by('rw-response');
  if(host&&by('jahreswechsel'))picker({},()=>{});
@@ -86,23 +92,42 @@ function mount(){
  const panel=by('rw-budget');
  if(panel){
   const data=JSON.parse(panel.dataset.limits);
+  const quarter=by('rw-q'),reliefInput=by('rw-relief'),quarters=new Map(Array.from(quarter.options,o=>[o.value,'0']));
+  let lastQuarter=quarter.value;
+  reliefInput.addEventListener('input',()=>quarters.set(lastQuarter,reliefInput.value));
   function refresh(){
    const grade=Number(by('rw-grade').value),eligible=by('rw-existing').value==='yes';
    by('rw-existing-box').hidden=grade!==1;
    const uses=['vp','kp','acute','relief'].map(k=>by('rw-'+k).valueAsNumber);
    const r=budget(data,grade,eligible,uses);
    const eur=n=>n.toLocaleString('de-DE',{style:'currency',currency:'EUR'});
-   by('rw-limit').textContent=grade===1?'Kein Überbrückungsbetrag für Pflegegrad 1.':'Davon für Verhinderungspflege höchstens '+eur(data.caps[grade-1])+' im Jahr.';
+   by('rw-limit').textContent=grade===1?'Kein Überbrückungsbetrag für Pflegegrad 1. '+(eligible?'Bestätigter Übergangsanspruch auf Entlastung bis 30.06.2028.':by('rw-existing').value==='unknown'?'Übergangsanspruch ungeklärt: vorsorglich 0 Euro angesetzt.':'Ohne Übergangsanspruch kein Entlastungsbetrag.'):'Davon für Verhinderungspflege höchstens '+eur(data.caps[grade-1])+' im Jahr.';
+   const preview=by('rw-invoice-result'),invoice=by('rw-plan-amount');
+   preview.textContent='';
    const output=by('rw-balance');
-   if(!r){output.textContent='Bitte alle Beträge von 0 bis 10.000.000 mit höchstens zwei Nachkommastellen eingeben.';return;}
+   if(!r){output.textContent='Bitte alle bereits genutzten Beträge von 0 bis 10.000.000 mit höchstens zwei Nachkommastellen eingeben.';preview.textContent='Zuerst die bisherigen Beträge berichtigen.';return;}
    const balance=(title,n)=>'<div><b>'+title+'</b><strong>'+eur(n)+'</strong></div>';
    const over=[['Jahresgrenze',r.overAnnual],['Teilgrenze Verhinderungspflege',r.overSub],['Quartalsgrenze',r.overRelief]].filter(x=>x[1]>0);
-   output.innerHTML=(over.length?'<p><b>Eingaben prüfen.</b> '+over.map(([k,n])=>k+' um '+eur(n)+' überschritten.').join(' ')+' Die Überschreitungen nicht addieren.</p>':'')+'<div class="rw-totals">'+balance('Jahr · frei',r.annual)+balance('Davon höchstens für Ersatzpflege',r.sub)+balance(by('rw-q').value+' · Entlastung frei',r.relief)+'</div><p>Rechnerischer Rest unter den Höchstgrenzen. Nur von der Kasse anerkannte Beträge eintragen.</p>';
+   output.innerHTML=(over.length?'<p><b>Eingaben prüfen.</b> '+over.map(([k,n])=>k+' um '+eur(n)+' überschritten.').join(' ')+' Die Überschreitungen nicht addieren.</p>':'')+'<div class="rw-totals">'+balance('Jahr · frei',r.annual)+balance('Davon höchstens für Ersatzpflege',r.sub)+balance(by('rw-q').value+' · Entlastung frei',r.relief)+'</div><p>Rechnerischer Rest unter den Höchstgrenzen. Bereits genutzte, von der Kasse anerkannte Beträge eintragen.</p>';
+   if(invoice.value===''&&!invoice.validity.badInput){preview.textContent='Noch keine weitere Rechnung eingegeben.';return;}
+   const kind=by('rw-plan-kind').value,p=planInvoice(r,kind,invoice.valueAsNumber);
+   if(!p){preview.textContent=over.length?'Zuerst die angegebenen Überschreitungen mit der Kasse klären.':'Bitte einen gültigen Rechnungsbetrag mit höchstens zwei Nachkommastellen eingeben.';return;}
+   preview.innerHTML='<div class="rw-totals">'+balance('Rechnerisch deckbar',p.covered)+balance('Aus diesem Budget nicht gedeckt',p.uncovered)+balance('Danach frei · '+(kind==='vp'?'Teilgrenze':kind==='relief'?quarter.value:'Jahresbetrag'),p.remaining)+'</div><p>Nur Vorschau; die bisher genutzten Beträge bleiben unverändert. Andere Kostenträger und weitere Voraussetzungen sind gesondert zu prüfen.</p>';
   }
-  by('rw-q').onchange=()=>{by('rw-relief').value='0';refresh();};
+  quarter.onchange=()=>{
+   lastQuarter=quarter.value;
+   reliefInput.value=quarters.get(lastQuarter);
+   refresh();
+  };
+  by('rw-reset').onclick=()=>{
+   if(!window.confirm('Alle Budget- und Vorschaubeträge für 2027 auf dieser Seite zurücksetzen?'))return;
+   for(const k of ['vp','kp','acute'])by('rw-'+k).value='0';
+   for(const key of quarters.keys())quarters.set(key,'0');
+   reliefInput.value='0';by('rw-plan-amount').value='';refresh();
+  };
   panel.addEventListener('input',refresh);panel.addEventListener('change',refresh);refresh();
  }
 }
 if(typeof document!=='undefined')document.addEventListener('DOMContentLoaded',mount);
-return {picker,note,comparison,budget};
+return {picker,note,comparison,budget,planInvoice};
 });

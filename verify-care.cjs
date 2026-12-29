@@ -25,7 +25,7 @@ run('selectedGrade=1;renderGrade()');assert.equal(elements.get('#comboAvailable'
 run('selectedGrade=3;renderGrade()');assert.equal(elements.get('#comboAvailable').hidden,false);assert.match(elements.get('#cashRemaining').textContent,/299,50/);assert.match(elements.get('#gradeSummary').innerHTML,/47,5 bis unter 70/);
 assert.equal(run('sharedBudget(1000,800).remaining'),1739);assert.equal(run('sharedBudget(3539,0).remaining'),0);
 assert.equal(run('sharedBudget(3540,0).over'),1);assert.equal(run('sharedBudget(-1,0).valid'),false);assert.equal(run('sharedBudget(1.001,0).valid'),false);assert.equal(run('sharedBudget(1e100,0).valid'),false);
-assert.equal(run("sharedBudget('abc',0).valid"),false);assert.equal(run('sharedBudget(0.1,0.2).remaining'),3538.7);
+assert.equal(run("sharedBudget('abc',0).valid"),false);assert.equal(run("sharedBudget('',0).valid"),false);assert.equal(run('sharedBudget(null,0).valid'),false);assert.equal(run('sharedBudget(0.1,0.2).remaining'),3538.7);
 elements.get('#respiteSpent').value='3000';elements.get('#shortSpent').value='700';run('renderBudget()');assert.equal(elements.get('#budgetError').hidden,false);assert.match(elements.get('#budgetError').textContent,/161,00/);
 elements.get('#respiteSpent').validity={badInput:true};run('renderBudget()');assert.match(elements.get('#annualRemaining').textContent,/Eingaben prüfen/);delete elements.get('#respiteSpent').validity;
 assert.equal((html.match(/<div class="scale-marks"[^>]*>([\s\S]*?)<\/div>/)[1].match(/<span/g)||[]).length,7);

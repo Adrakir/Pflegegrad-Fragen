@@ -92,5 +92,12 @@ module.exports={boot,blank,data,E};
  assert.equal(W.budget(limits,4,false,[2376,0,0,0]).overSub,1);
  assert.equal(W.budget(limits,5,false,[2900,639,30,0]).overAnnual,30);
  assert.equal(W.budget(limits,5,false,[0,0,-1,0]),null);
+ assert.deepEqual(W.planInvoice(W.budget(limits,2,false,[900,1000,0,90]),'vp',250),{covered:200,uncovered:50,remaining:0});
+ assert.deepEqual(W.planInvoice(W.budget(limits,2,false,[900,1000,0,90]),'kp',1700),{covered:1639,uncovered:61,remaining:0});
+ assert.deepEqual(W.planInvoice(W.budget(limits,2,false,[900,1000,0,90]),'acute',250),{covered:250,uncovered:0,remaining:1389});
+ assert.deepEqual(W.planInvoice(W.budget(limits,2,false,[900,1000,0,90]),'relief',303.01),{covered:303,uncovered:.01,remaining:0});
+ assert.deepEqual(W.planInvoice(W.budget(limits,1,false,[0,0,0,0]),'relief',100),{covered:0,uncovered:100,remaining:0});
+ assert.equal(W.planInvoice(W.budget(limits,2,false,[1200,0,0,0]),'vp',10),null);
+ for(const bad of [NaN,-1,1.001,Infinity,1e8,'100',null])assert.equal(W.planInvoice(W.budget(limits,2,false,[0,0,0,0]),'vp',bad),null);
  console.log('PASS: Jahreswechsel, Schutz, Stichtag, Leon, Budgets und Datensicherung.');
 }

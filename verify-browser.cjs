@@ -28,6 +28,23 @@ for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegeg
  await page.goto(base+'/abrechnung.html#leistungen2027');
  await page.locator('#rw-vp').fill('900');await page.locator('#rw-kp').fill('1000');
  assert.match(await page.locator('#rw-balance').textContent(),/1.639,00.*200,00/);
+ await page.locator('#rw-plan-amount').fill('250');
+ assert.match(await page.locator('#rw-invoice-result').textContent(),/200,00.*50,00.*0,00/);
+ await page.locator('#rw-plan-kind').selectOption('kp');
+ assert.match(await page.locator('#rw-invoice-result').textContent(),/250,00.*0,00.*1.389,00/);
+ await page.locator('#rw-relief').fill('90');
+ await page.locator('#rw-q').selectOption('2. Quartal');
+ assert.equal(await page.locator('#rw-relief').inputValue(),'0');
+ await page.locator('#rw-relief').fill('250');
+ await page.locator('#rw-q').selectOption('1. Quartal');
+ assert.equal(await page.locator('#rw-relief').inputValue(),'90');
+ await page.locator('#rw-q').selectOption('2. Quartal');
+ assert.equal(await page.locator('#rw-relief').inputValue(),'250');
+ await page.locator('#rw-q').selectOption('3. Quartal');
+ assert.equal(await page.locator('#rw-relief').inputValue(),'0');
+ assert.equal(await page.locator('#rw-vp').inputValue(),'900');
+ await page.locator('#rw-plan-amount').fill('');
+
  await page.locator('#rw-grade').selectOption('1');await page.locator('#rw-existing').selectOption('yes');
  assert.match(await page.locator('#rw-balance').textContent(),/393,00/);
  await page.goto(base+'/pflegegradrechner.html#rechtsstand');await checkDate();

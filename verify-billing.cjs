@@ -16,6 +16,7 @@ assert.equal(run("budget(100,'')"),null);
 assert.equal(run("budget(100,'abc')"),null);
 assert.equal(run('budget(100,Infinity)'),null);
 assert.equal(run('budget(.3,.1,.2).remaining'),0);
+for(const bad of ['null','true','1.001','1e20','undefined'])assert.equal(run('budget(100,'+bad+')'),null);
 assert.equal(run("Object.keys(SERVICES).length"),5);
 assert.equal(run('SERVICES.kp.cost-SERVICES.kp.covered'),368);
 assert.equal(run('SERVICES.tp.cost-SERVICES.tp.covered'),109);
