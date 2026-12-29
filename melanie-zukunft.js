@@ -17,7 +17,7 @@
  const draftBox=document.createElement('dialog');draftBox.className='mz-draft';draftBox.setAttribute('aria-labelledby','mz-draft-title');draftBox.setAttribute('data-private','');draftBox.innerHTML='<h2 id="mz-draft-title">Unverbindliche Anfrage</h2><p>Vor dem Versenden prüfen und bei Bedarf ändern. Es wird nichts automatisch gesendet oder gespeichert.</p><label for="mz-draft-text">Text zum Kopieren<textarea rows="9" id="mz-draft-text"></textarea></label><p id="mz-draft-status" role="status"></p><div class="mz-actions"><button type="button" class="mz-primary" id="mz-copy-draft">Text kopieren</button><button type="button" class="mz-secondary" id="mz-close-draft">Schließen</button></div>';document.body.append(draftBox);
  $('mz-close-draft').addEventListener('click',()=>draftBox.close());draftBox.addEventListener('close',()=>{$('mz-draft-text').value='';$('mz-draft-status').textContent=''});
  $('mz-copy-draft').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('mz-draft-text').value);$('mz-draft-status').textContent='Text kopiert.'}catch{$('mz-draft-text').focus();$('mz-draft-text').select();$('mz-draft-status').textContent='Text ausgewählt. Bitte mit der Kopierfunktion Ihres Geräts kopieren.'}});
- $('mz-contacts').addEventListener('click',e=>{const mark=e.target.closest('[data-mark]'),draft=e.target.closest('[data-draft]');if(mark){const id=mark.dataset.mark;if(selected.has(id))selected.delete(id);else selected.add(id);refreshSelection();save();if(!selected.has(id)&&onlySaved.checked)$('mz-only-saved').focus()}if(draft){const el=$(draft.dataset.draft),question=el.querySelector('details p').innerText;$('mz-draft-text').value=['Guten Tag,','ich möchte mich unverbindlich über Ihr Angebot informieren.','',question,'','Könnten Sie mir bitte schriftlich mitteilen, welche Voraussetzungen, Kosten und gegebenenfalls Wartezeiten bestehen?','','Vielen Dank und freundliche Grüße','[Name]'].join('\n');draftBox.showModal();$('mz-draft-text').focus()}});
+ $('mz-contacts').addEventListener('click',e=>{const mark=e.target.closest('[data-mark]'),draft=e.target.closest('[data-draft]');if(mark){const id=mark.dataset.mark;if(selected.has(id))selected.delete(id);else selected.add(id);refreshSelection();save();if(!selected.has(id)&&onlySaved.checked)$('mz-only-saved').focus()}if(draft){const el=$(draft.dataset.draft),question=el.querySelector('details p').textContent.trim();$('mz-draft-text').value=['Guten Tag,','ich möchte mich unverbindlich über Ihr Angebot informieren.','',question,'','Könnten Sie mir bitte schriftlich mitteilen, welche Voraussetzungen, Kosten und gegebenenfalls Wartezeiten bestehen?','','Vielen Dank und freundliche Grüße','[Name]'].join('\n');draftBox.showModal();$('mz-draft-text').focus()}});
  $('mz-saved-clear').addEventListener('click',()=>{selected.clear();onlySaved.checked=false;refreshSelection();save();$('mz-only-saved').focus()});
  function apply(){
   const words=fold(query.value.trim()).split(/\s+/).filter(Boolean);let n=0;
@@ -39,7 +39,7 @@
   let node=el;while(node){if(node.tagName==='DETAILS')node.open=true;node=node.parentElement}
   requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));
  }
- window.addEventListener('hashchange',reveal);window.addEventListener('pflege:future-reveal',reveal);apply();reveal();
+ document.querySelector('main').addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)requestAnimationFrame(reveal)});window.addEventListener('hashchange',reveal);window.addEventListener('pflege:future-reveal',reveal);apply();reveal();
  const routes={
   alltag:['Zuerst Alltag und Gesundheit sichern. Holen Sie Hilfe bei einer behandelnden Praxis, EUTB und bei Bedarf Eingliederungshilfe.','kapitel-04','Hilfen für den Alltag'],
   orientierung:['Freiwillig Interessen erkunden und Reha-Beratung zur Eignungsabklärung anfragen. Noch keine verbindliche Ausbildung festlegen.','kapitel-10','Talente entdecken'],
@@ -64,5 +64,5 @@
  $('mz-export').addEventListener('click',()=>{const blob=new Blob([textPlan()],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Mein_Hilfeplan.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)});
  $('mz-print').addEventListener('click',()=>{$('mz-print-plan').textContent=textPlan();document.body.classList.add('mz-plan-print');window.print()});
  window.addEventListener('afterprint',()=>{document.body.classList.remove('mz-plan-print');$('mz-print-plan').textContent=''});
- progress();
+ refreshSelection();progress();
 })();

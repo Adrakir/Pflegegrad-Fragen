@@ -26,7 +26,7 @@ const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript','.
   await p.locator('#mz-query').fill('Buergeraktive');assert.equal(await p.locator('.mz-contact:visible').count(),1);await p.locator('#mz-query').fill('');
   await p.locator('#kontakt-01 [data-mark]').click();await p.locator('#kontakt-02 [data-mark]').click();assert.equal(await p.locator('#mz-saved-count').textContent(),'2');
   await p.locator('#mz-only-saved').check();assert.equal(await p.locator('.mz-contact:visible').count(),2);
-  await p.locator('#kontakt-01 [data-draft]').click();assert(await p.locator('#mz-draft-text').isVisible());assert.match(await p.locator('#mz-draft-text').inputValue(),/unverbindlich/);
+  await p.locator('#kontakt-01 [data-draft]').click();assert(await p.locator('#mz-draft-text').isVisible());assert.match(await p.locator('#mz-draft-text').inputValue(),/unverbindlich/);const expectedQuestion=(await p.locator('#kontakt-01 details p').textContent()).trim();assert(expectedQuestion.length>15);assert((await p.locator('#mz-draft-text').inputValue()).includes(expectedQuestion));
   await p.locator('#mz-close-draft').click();await p.locator('#mz-only-saved').uncheck();
   assert.equal(await p.evaluate(k=>localStorage.getItem(k),key),null);
   await p.locator('#mz-route').selectOption('ausbildung');assert.match(await p.locator('#mz-route-result').textContent(),/BBW/);
