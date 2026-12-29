@@ -8,7 +8,7 @@
 .bn-fields select{width:100%;min-height:44px;padding:9px 10px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:9px;font:inherit}
 .bn-guidance{margin:12px 0;padding:13px 15px;border:1px solid var(--line);border-left:4px solid var(--bn-accent);background:var(--bn-soft);border-radius:9px;color:var(--ink);overflow-wrap:anywhere}
 .bn-option{display:flex;gap:10px;align-items:flex-start;min-width:0;min-height:68px;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:11px 12px;cursor:pointer}
-.bn-option input{width:22px;height:22px;flex-shrink:0;margin:3px 0 0;accent-color:var(--bn-accent)}
+.bn-option input{width:24px;height:24px;flex:0 0 24px;align-self:flex-start;margin:3px 0 0;accent-color:var(--bn-accent);cursor:pointer}
 .bn-option span{min-width:0;overflow-wrap:anywhere}
 .bn-option strong,.bn-option small{display:block}
 .bn-option small{color:var(--muted);margin-top:3px}
@@ -30,5 +30,6 @@
 .bn-export textarea{width:100%;min-height:120px;resize:vertical;font:inherit;padding:12px}
 .bn-section :focus-visible{outline:3px solid var(--bn-accent);outline-offset:3px}
 html.contrast .bn-section{--bn-accent:#ffed65;--bn-soft:#222}
+@media(max-width:760px){.bn-section :is(button,input,select,summary,a,textarea,.bn-option){scroll-margin-block:16px calc(118px + env(safe-area-inset-bottom,0px));touch-action:manipulation}}
 @media(max-width:680px){.bn-fields,.bn-options,.bn-example-grid,.bn-cards{grid-template-columns:1fr}.bn-fieldset,.bn-example-grid article,.bn-card,.bn-export{padding:13px}.bn-options{gap:8px}.bn-actions button,.bn-actions a{flex:1 1 175px}.bn-links a{flex:1 1 150px}}
 @media print{.bn-controls,.bn-examples,.bn-export{display:none!important}.bn-card{break-inside:avoid}.bn-cards{display:block}.bn-card[hidden]{display:block!important}.bn-card{margin:10pt 0}.bn-card .bn-links{margin-top:6pt}}
