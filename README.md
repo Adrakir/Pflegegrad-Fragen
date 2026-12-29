@@ -137,3 +137,7 @@ Prüfen: `python build.py`, `node verify-campus.cjs`, `python check-sources.py`.
 Melanies ausführliches Beispiel-PDF enthält dieselben 97 Beobachtungen und Rückblicke wie `melanie-verlauf.json`. Die Kurzfassung auf zwei Seiten enthält jeweils ein bis zwei Stichpunkte pro Tag aus der Online-Fassung. `python verify-melanie-pdf.py` prüft beide PDF-Dateien einschließlich Tageswerten und Zuordnung der Seiten. Die PDF-Dateien sind fiktive Lernmaterialien, keine vollständigen Protokolle oder Pflegegutachten.
 
 Die eigene Vorbereitung bietet zusätzlich „Tagebuch in Stichpunkten (kompakt)“: Einträge werden chronologisch nach Datum gruppiert, die gewählten Filter und alle vorhandenen Angaben bleiben erhalten. Nicht gelesene alte Gerätedaten werden vor einer ausdrücklichen Ersetzung geschützt und können im Originalformat heruntergeladen werden. Ungespeicherte Eingaben werden vor dem Leeren oder Wechsel zu einem anderen Eintrag abgefragt. Für bereits gültige Sicherungen bleibt das Dateiformat der Version 1 erhalten.
+
+## Melanie: Zukunft und Teilhabe
+
+Der öffentlich recherchierte, fiktive Zukunftsweg ab 20 Jahren ist eine getrennte Fortführung des Pflegegradbeispiels. `melanie-zukunft-data.json` enthält 31 Kapitel, 42 Kontakte und 89 Quellen (Stand 29.12.2026). `build-melanie-zukunft.py` erzeugt aus Vorlage und Daten die HTML-Seite; `build.py` bindet sie in Suche, Vorlesen und Offline-Paket ein. Eigene Plannotizen und Häkchen werden ausschließlich freiwillig lokal gespeichert. Das PDF und die vier KI-Symbolbilder sind öffentliche Lernmaterialien.

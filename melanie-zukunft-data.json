@@ -1,0 +1,3567 @@
+{
+  "research": "29.12.2026",
+  "sections": [
+    {
+      "id": "kapitel-01",
+      "title": "Was Melanie braucht – und was nicht",
+      "intro": "Ihre derzeitige Erschöpfung darf nicht mit mangelnder Intelligenz, Motivation oder Eignung verwechselt werden.",
+      "blocks": [
+        {
+          "type": "h",
+          "args": [
+            "Autistische Erschöpfung verstehen"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Forschung beschreibt beim sogenannten autistischen Burnout eine oft länger andauernde Erschöpfung, geringere Reiztoleranz und zeitweise ein Nachlassen zuvor verfügbarer Fähigkeiten. Anhaltende Anpassungsanforderungen, fehlende Unterstützung und das Verbergen autistischer Bedürfnisse können eine Rolle spielen. Entlastung, passende Hilfen und Akzeptanz werden häufig als hilfreich beschrieben. Die Forschung ist noch nicht ausreichend, um eine feste Behandlung oder Genesungsdauer abzuleiten. [1–2]"
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Medizinische und psychologische Klärung"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "Mit einer von Melanie akzeptierten Hausarztpraxis und gegebenenfalls Fachärztin oder Facharzt klären, welche Beschwerden aktuell bestehen, wie Schlaf, Schmerzen, Ernährung, Medikamente und körperliche Faktoren zusammenspielen.",
+            "Auch auf gleichzeitig mögliche Depression, Angststörung, Traumafolgen oder andere Erkrankungen achten; nichts aus der Ferne diagnostizieren. Bei Bedarf geeignete Psychotherapie mit Kenntnis von Autismus und Mobbingfolgen suchen.",
+            "Autismusspezifische Unterstützung und ggf. ärztlich verordnete Ergotherapie können Alltag und Teilhabe unterstützen. Soziotherapie nur bei erfüllten medizinischen Voraussetzungen. [3]",
+            "Eine medizinische Reha oder RPK erst prüfen, wenn sie fachlich indiziert und Melanie für das jeweilige Setting ausreichend stabil ist. Akutbehandlung und langfristige Rehabilitation sind unterschiedliche Aufgaben."
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Was im persönlichen Umfeld zählt"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "Wenig parallele Anforderungen; Vorhersehbarkeit und Rückzug. Nicht jedes angenehme Hobby muss zu einem Training oder Berufsprojekt werden.",
+            "Melanie bestimmt, welche Kontakte, Termine und Informationen ihr guttun. Gespräche dürfen schriftlich vorbereitet, verkürzt oder begleitet werden.",
+            "Mobbingerfahrungen ernst nehmen: klare Beschwerdewege, respektvolle Kommunikation und Schutz vor erneuter Herabsetzung. Weder erzwungene Gruppenteilnahme noch das Ziel, Autismus zu „trainieren“ oder zu verstecken."
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Bei akuter Verschlechterung:</b> Ärztliche Hilfe zeitnah nutzen; außerhalb der Sprechzeiten medizinischer Bereitschaftsdienst 116117, in lebensbedrohlichen Notfällen 112. Bei fehlender Sicherheit oder schwerer akuter psychischer Krise nicht auf eine Rehamaßnahme warten. [4]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-02",
+      "title": "Belastbarkeit statt starrem Zeitplan",
+      "intro": "Die Stufen dürfen sich überschneiden, länger dauern oder wiederholt werden. Behördliche Annahmefristen sind etwas anderes als persönliche Genesungsziele.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Stufe",
+              "Mögliche Schritte",
+              "Woran orientieren?"
+            ],
+            [
+              [
+                "<b>0 · Entlasten</b>",
+                "Ruhe, Grundversorgung, Arztkontakt, eine verlässliche Bezugsperson. Anträge mit Unterstützung vorbereiten.",
+                "Alltag wird weniger bedrohlich; Erholung hat Raum. Keine Mindeststundenzahl."
+              ],
+              [
+                "<b>1 · Alltag öffnen</b>",
+                "Frei gewählte kurze Unternehmung, Interesse oder vertrauter Kontakt; passende Assistenz erproben.",
+                "Etwas Freude und Handlungsspielraum; keine anhaltende Verschlechterung nach Aktivitäten."
+              ],
+              [
+                "<b>2 · Erkunden</b>",
+                "Informationsgespräch digital/ruhig; kleine Aufgaben zu einem Interessengebiet; reizarmen Schnuppertag planen.",
+                "Melanie kann Interesse und Grenzen äußern. Nachwirkungen und Wege werden vertragen oder angepasst."
+              ],
+              [
+                "<b>3 · Erproben</b>",
+                "Formelle Eignungsabklärung, BvB, RPK oder andere Leistung, falls passend; schrittweise betriebliche Kontakte.",
+                "Vereinbarte Anforderungen sind nachhaltig bewältigbar; Unterstützungen funktionieren."
+              ],
+              [
+                "<b>4 · Qualifizieren</b>",
+                "Anerkannte Ausbildung oder beruflicher Einstieg mit Unterstützung, ggf. Teilzeit.",
+                "Lernfortschritt und Lebensqualität gehen zusammen; Möglichkeit zur Anpassung bleibt."
+              ]
+            ],
+            [
+              0.18,
+              0.43,
+              0.39
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Eine einfache Rückmeldeampel – freiwillig"
+          ]
+        },
+        {
+          "type": "table",
+          "args": [
+            [
+              "Signal",
+              "Konsequenz"
+            ],
+            [
+              [
+                "<b>Grün:</b> Belastung fühlt sich verträglich an, Erholung gelingt.",
+                "So belassen; gemeinsam entscheiden, ob sie eine Veränderung möchte."
+              ],
+              [
+                "<b>Gelb:</b> Reize, Schlaf, Anspannung oder Alltagsaufgaben werden deutlich schwieriger.",
+                "Dauer, Umgebung, Wege oder Anzahl der Anforderungen anpassen; Pause zulassen."
+              ],
+              [
+                "<b>Rot:</b> Deutliche oder anhaltende Verschlechterung, starke Überlastung.",
+                "Anforderungen stoppen bzw. reduzieren und bei Bedarf fachliche Hilfe einholen."
+              ]
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Wichtig: Rückmeldungen auch am nächsten Tag beachten. Ein guter Tag ist keine verbindliche Aussage über die dauerhaft mögliche Arbeitszeit. Die Ampel ist keine medizinische Skala und keine Leistungsprüfung. Melanie kann sie ganz weglassen.",
+            "small"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Erfolg heute:</b> Ein selbst entlasteter Alltag, eine erledigte Angelegenheit mit Hilfe oder ein schöner Moment können bereits sinnvolle Fortschritte sein. Der Wert eines Menschen hängt nicht davon ab, ob er arbeitet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-03",
+      "title": "Das Hilfenetz aufbauen",
+      "intro": "Anträge möglichst koordiniert stellen. Es braucht keinen festgestellten Pflegegrad oder Schwerbehindertenausweis, um eine Reha-Beratung oder die Prüfung von Teilhabeleistungen anzustoßen.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Stelle",
+              "Konkret für Melanie"
+            ],
+            [
+              [
+                "<b>EUTB</b><br/>Ergänzende unabhängige Teilhabeberatung",
+                "Unentgeltliche Orientierung, mit Melanie Hilfen sortieren, Wunschziele formulieren und Anträge vorbereiten. Kein Bewilligungsträger. Bassum und Diepholz. [5]"
+              ],
+              [
+                "<b>Behandelnde Fachpersonen</b>",
+                "Gesundheitliche Abklärung, bedarfsgerechte Behandlung, funktionale Einschränkungen und mögliche Reha beschreiben; konkrete Belastungsbedingungen statt pauschaler Arbeitsprognosen."
+              ],
+              [
+                "<b>Agentur für Arbeit – Team Reha</b>",
+                "Leistungen zur Teilhabe am Arbeitsleben (LTA), Eignungsabklärung, Vorbereitung, Ausbildung, Hilfsmittel und ggf. begleitende Leistungen prüfen. Bei Ersteingliederung häufig BA zuständig; Einzelfallklärung. [6–8]"
+              ],
+              [
+                "<b>Landkreis – Eingliederungshilfe</b>",
+                "Alltagsassistenz, Wohnen, autismusspezifische Unterstützung, Teilhabe an Bildung und sozialem Leben nach individuellem Bedarf prüfen. [9–12]"
+              ],
+              [
+                "<b>Jugendamt</b>",
+                "Mit 20 besteht Anlass, Hilfen für junge Volljährige nach § 41 SGB VIII zu prüfen; bis 21 regelmäßig, darüber in begründeten Fällen begrenzt. Übergang in Erwachsenenhilfen frühzeitig abstimmen. [13]"
+              ],
+              [
+                "<b>Pflegekasse / Landesamt</b>",
+                "Bei entsprechender Pflegebedürftigkeit Pflegegrad; Grad der Behinderung separat feststellen lassen. Beides unterschiedliche Prüfungen. [14–15]"
+              ]
+            ],
+            [
+              0.35,
+              0.65
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Koordination ausdrücklich wünschen"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Bei LTA Antragseingang bestätigen lassen. Die Zuständigkeitsprüfung nach § 14 SGB IX soll grundsätzlich binnen zwei Wochen erfolgen; das ist keine Zusage innerhalb von zwei Wochen. Bei mehreren Leistungsgruppen oder Trägern um abgestimmten Teilhabeplan bitten, in der Eingliederungshilfe um Gesamtplanverfahren. Melanies berechtigte Wünsche sind zu berücksichtigen. [8, 11, 16]"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Volljährig und selbstbestimmt:</b> Melanie entscheidet, wer sie begleitet oder vertreten darf. Beistand, ggf. begrenzte Vollmacht und eine separate, zweckgebundene Einwilligung für Gesundheitsdaten sind mögliche Werkzeuge, keine pauschale Voraussetzung für jedes Beratungsgespräch. [17]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-04",
+      "title": "Hilfen für den Alltag",
+      "intro": "Der erste Schritt in ein selbstständiges Leben muss keine Ausbildung sein. Unterstützte Alltagsführung kann die Grundlage dafür schaffen.",
+      "blocks": [
+        {
+          "type": "h",
+          "args": [
+            "Assistenz im eigenen Lebensumfeld (§ 78 SGB IX)"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Bei erfüllten Voraussetzungen kann Eingliederungshilfe Assistenz für selbstbestimmtes Leben ermöglichen. Die Intensität soll bedarfsbezogen statt nach einer vorher festgelegten Stundenzahl vereinbart werden. [9–12]"
+          ]
+        },
+        {
+          "type": "table",
+          "args": [
+            [
+              "Bereich",
+              "Beispiel für ein konkretes Hilfenziel"
+            ],
+            [
+              [
+                "Tagesstruktur",
+                "Mit einer vertrauten Assistenz einen überschaubaren Wochenplan erstellen; Anforderungen aufteilen und Rückzug einplanen."
+              ],
+              [
+                "Haushalt und Selbstversorgung",
+                "Einkauf, Essen, Wäsche, Ordnung oder Wege gemeinsam planen bzw. bei Bedarf begleiten; nicht alles dauerhaft für Melanie übernehmen."
+              ],
+              [
+                "Kommunikation",
+                "Behördenbriefe verstehen, Termine vorbereiten, Anrufe mit Zustimmung unterstützen, Kontakte nach Wunsch begleiten."
+              ],
+              [
+                "Teilhabe und Freizeit",
+                "Ein selbst gewähltes Hobby ermöglichen, z. B. Bibliothek, Natur, Kreativprojekt oder ein ruhiges Treffen; keine Pflicht zu Gruppen."
+              ],
+              [
+                "Sensorik und Übergänge",
+                "Hilfreiche Signale, Reizschutz, Rückzug, Absprachen bei Änderungen und einen Plan für Überlastung entwickeln."
+              ]
+            ],
+            [
+              0.3,
+              0.7
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Weitere Bausteine"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "Autismus-Therapiezentrum (ATZ): individuelle Erstberatung, Förderplanung oder Begleitung von Übergängen prüfen. ATZ Diepholz und Autismus-Therapie Weser-Ems (Bassum) sind mögliche Einstiege. [18–19]",
+            "Sozialpsychiatrischer Dienst: freiwillige Beratung, auch für Angehörige, Orientierung bei psychischen Krisen und auf Wunsch ggf. Hausbesuch. [20]",
+            "Persönliches Budget nach § 29 SGB IX als alternative Leistungsform prüfen, wenn Melanie Hilfe selbst organisieren möchte und die Voraussetzungen erfüllt sind. Kein zusätzliches pauschales Geld. [12]"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Erstes Ziel im Gesamtplan:</b> „Ich möchte meinen Alltag mit verlässlicher, autismussensibler Unterstützung so gestalten können, dass ich nicht regelmäßig überlastet bin und selbst gewählte Bildungs- oder Berufsangebote erkunden kann.“"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-05",
+      "title": "Finanzierung ohne falsche Versprechen",
+      "intro": "Hilfen, Lebensunterhalt, Ausbildungskosten und Wohnen gehören in eine abgestimmte Planung. Sie werden aber nicht nach denselben Kriterien bewilligt.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Leistung",
+              "Was prüfen?"
+            ],
+            [
+              [
+                "<b>Pflegegrad (SGB XI)</b>",
+                "Hilfebedarf bei alltäglicher Selbstständigkeit, z. B. Anleitung, Erinnerung oder Unterstützung, nicht Diagnose allein. Beeinträchtigung voraussichtlich mindestens sechs Monate. Antrag an Pflegekasse; Leistung grundsätzlich frühestens ab Antrag nach gesetzlichen Voraussetzungen. Pflegeberatung nutzen. [14]"
+              ],
+              [
+                "<b>GdB / Gleichstellung</b>",
+                "GdB beim Niedersächsischen Landesamt für Soziales, Jugend und Familie beantragen. Schwerbehinderung ab GdB 50. Bei GdB 30/40 kann Gleichstellung unter arbeitsbezogenen Voraussetzungen beantragt werden. Nachteilsausgleiche und Förderung sind nicht automatisch identisch. [15, 21]"
+              ],
+              [
+                "<b>Ausbildungs- und Rehakosten</b>",
+                "BA bzw. zuständiger Rehaträger: Maßnahmekosten, Ausbildungsgeld oder Übergangsgeld, ggf. Fahrtkosten, Unterbringung, Verpflegung, Hilfsmittel. Bei betrieblicher Ausbildung Vergütung und ggf. Berufsausbildungsbeihilfe (BAB) prüfen. Vor Beginn verbindlich klären. [6–8]"
+              ],
+              [
+                "<b>Lebensunterhalt</b>",
+                "Jobcenter (SGB II) bei grundsätzlicher Erwerbsfähigkeit und weiteren Voraussetzungen; Grenze grundsätzlich mindestens drei Stunden täglich unter üblichen Bedingungen des allgemeinen Arbeitsmarkts. Sozialamt (SGB XII) je nach vorübergehender oder dauerhafter voller Erwerbsminderung und Hilfebedarf. Keine Selbsteinstufung. [22]"
+              ],
+              [
+                "<b>Kindergeld / Krankenversicherung</b>",
+                "Familienkasse: Ausbildungs-/Übergangsregelungen bzw. Kindergeld für ein Kind mit vor dem 25. Geburtstag eingetretener Behinderung, sofern es sich deshalb nicht selbst unterhalten kann; weitere Voraussetzungen. Krankenversicherung vor Wechsel klären. [23]"
+              ],
+              [
+                "<b>Schulbildung / Wohnen</b>",
+                "Bei konkreter Schule BAföG-Amt, ggf. Bildungsteilhabe oder andere Fördermöglichkeiten prüfen. Wohnkosten, mögliche Eigenanteile bei Eingliederungshilfe und Lebensunterhalt gesondert klären. Kein Miet- oder Fernschulvertrag, bevor Kosten geklärt sind. [10, 24]"
+              ]
+            ],
+            [
+              0.34,
+              0.66
+            ]
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Ein Antrag ist keine Zusage. Bestehende Leistungen oder mögliche Anrechnungen offenlegen, damit Hilfen sinnvoll kombiniert und nicht doppelt abgerechnet werden. Leistungen und Beträge für den tatsächlichen Bewilligungszeitraum erfragen; deshalb bewusst keine pauschalen Eurobeträge.",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-06",
+      "title": "RPK, BTZ oder Berufsbildungswerk?",
+      "intro": "Das richtige Angebot richtet sich nach dem aktuellen Gesundheitszustand und dem Ziel – nicht allein nach der Autismusdiagnose.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Angebot / Ziel",
+              "Für Melanie sinnvoll, wenn …"
+            ],
+            [
+              [
+                "<b>RPK</b> – Rehabilitation psychisch erkrankter Menschen. Medizinische und berufliche Rehabilitation können verbunden werden.",
+                "… eine entsprechend fachärztlich festgestellte psychische Erkrankung und Rehabilitationsfähigkeit vorliegen, ein zusammenhängender Reha-Prozess nötig ist und das konkrete Setting passt. Keine Akutklinik."
+              ],
+              [
+                "<b>BTZ / berufliches Training</b> – berufliche Stabilisierung, Interessen, Belastungsbedingungen und praktische Erfahrungen.",
+                "… ihr Gesundheitszustand ein berufsbezogenes Training erlaubt, aber eine unmittelbare Ausbildung noch zu belastend wäre. Voraussetzungen (z. B. Vorqualifikation) und Umfang beim Anbieter klären."
+              ],
+              [
+                "<b>BBW</b> – berufliche Ersteingliederung junger Menschen mit Behinderungen; Eignung, Vorbereitung und Ausbildung.",
+                "… Melanie einen ersten Beruf erlernen möchte und behinderungsbedingt besondere Begleitung braucht. Nicht jedes BBW ist reizarm und nicht jede angebotene Ausbildung ist geeignet."
+              ]
+            ],
+            [
+              0.47,
+              0.53
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Tatsächlich recherchierte Einrichtungen"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "<b>RPK Verden (Neue Burg):</b> medizinische und berufliche Phasen; der Anbieter nennt mindestens vier Stunden tägliche Teilnahme und selbstständige Anreise als Aufnahmekriterien. Deshalb eher eine spätere Option bei ausreichender Stabilität. Beratung 04231 970800, rpk@neue-burg.de. [25]",
+            "<b>Reha-Zentrum am Hesselkamp, Osnabrück:</b> RPK mit ambulanten und stationären Möglichkeiten. Klinik fragen, ob Autismus, Alter und erste berufliche Orientierung berücksichtigt werden können; Einzelzimmer und Reizbedingungen prüfen. [26]",
+            "<b>zentegra, Oldenburg:</b> psychiatrische Rehabilitation mit medizinischer und beruflicher Ausrichtung; bei entsprechender Diagnose und Eignung anfragen. [27]",
+            "<b>Berufsförderungswerk Friedehorst, Bremen:</b> berufliches Training mit Orientierungs- und Praxisphasen. Ob eine 20-Jährige ohne abgeschlossene Berufsausbildung aufgenommen wird, ist gesondert zu klären. [28]"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Empfehlung:</b> Wenn schon mehrere Stunden regelmäßige Teilnahme zu deutlicher Verschlechterung führen, zunächst ambulante Hilfen und medizinische Stabilisierung stärken. Informationsgespräche sind auch dann möglich, eine Maßnahme muss nicht sofort beginnen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-07",
+      "title": "Konkrete Bildungsorte vergleichen",
+      "intro": "Die folgenden Anbieter haben recherchierte autismusspezifische oder unterstützte Angebote. Das ist keine Aussage über freie Plätze, tatsächliche Eignung oder bewilligte Kosten.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Einrichtung",
+              "Was ist interessant?",
+              "Was muss geklärt werden?"
+            ],
+            [
+              [
+                "<b>Nordic CAMPUS<br/>Bremen</b> [29–31]",
+                "Autismusbezogene Unterstützung, BvB, Praktika und Ausbildungen, u. a. Büromanagement. Wohnangebote. Relativ wohnortnah zur Region Diepholz.",
+                "Individuelle Eignungsabklärung, Raum und Gruppengröße, Rückzug, Unterkunft, Wege; regulärer Abschluss im Wunschberuf."
+              ],
+              [
+                "<b>DIAKOVERE Annastift<br/>Hannover</b> [32–34]",
+                "Breites Berufsangebot; Autismusspektrum-Konzept; Eignungsabklärung; Optionen für Wohnen und verzahnte Ausbildung mit Betrieben. Virtuelles Büromanagement (siehe nächste Seite).",
+                "Passende Form (pendeln/wohnen/virtuell), Startumfang, berufliche Interessen, verfügbare Plätze, aktuelle Aufnahmebedingungen."
+              ],
+              [
+                "<b>Bildungswerk Wittekindshof<br/>Bad Oeynhausen</b> [35]",
+                "Strukturierte Vorbereitung und Ausbildung mit spezifischer Begleitung für Menschen im Autismusspektrum; Rückzug und kleine Wohnkontexte erfragen.",
+                "Konkreter Ausbildungsgang, regulärer IHK-/HWK-Abschluss oder Fachpraktikerabschluss; individuelle Anforderungen und Wohnform."
+              ],
+              [
+                "<b>CJD BBW<br/>Hamburg</b> [36–37]",
+                "Spezielle Eignungsabklärung für autistische Menschen, bis zu zwölf Wochen; BAS!C als gesonderte Vorbereitung mit schrittweiser Heranführung.",
+                "BAS!C richtet sich laut Anbieter an Personen aus Hamburg bzw. täglichem Einzugsgebiet. Nicht gleich Eignungsabklärung. Finanzierung, Wohnen und Zugang aus Nds. klären."
+              ]
+            ],
+            [
+              0.25,
+              0.39,
+              0.36
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Terminplanung: 2027 am Annastift"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Veröffentlichte Planung des Anbieters: Eignungsabklärung ab 19.04.2027, weitere Einstiege im August sowie Ausbildungsstart am 04.08.2027. Je nach Angebot bestehen unterschiedliche Einstiegsfenster. Diese Termine sind Orientierung für Beratung, nicht Melanies persönliche Frist. Aktuelle Plätze und Termine bestätigen lassen. Aufnahme berufsvorbereitender Bereich: 0511 8603-515. [32]"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Vor einer Entscheidung:</b> möglichst zwei Anbieter vergleichen. Ein kurzes, möglichst ruhiges Kennenlernen ohne Verpflichtung, eine feste Kontaktperson und schriftliche Antworten sind wichtiger als ein Hochglanzprospekt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-08",
+      "title": "Virtuelle Ausbildung – ein echter Beruf",
+      "intro": "Besonders prüfenswert, falls Melanie gut mit digitalen Lernformen zurechtkommt und eine Präsenzumgebung wesentliche Barrieren verursacht.",
+      "blocks": [
+        {
+          "type": "h",
+          "args": [
+            "Annastift / BBS Cora Berliner in Hannover"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Reguläre dreijährige Ausbildung zur <b>Kauffrau für Büromanagement</b> mit IHK-Abschluss, online und mit angepassten Zeitstrukturen. Jährliches Treffen in Hannover, beaufsichtigte IHK-Prüfungen vor Ort. In der Regel Ausbildungsvertrag mit dem BBW; Wohnort bundesweit möglich. [33–34]"
+          ]
+        },
+        {
+          "type": "table",
+          "args": [
+            [
+              "Potenzial",
+              "Grenzen und zu klärende Punkte"
+            ],
+            [
+              [
+                "Weniger Anfahrten und Reize",
+                "Zielgruppe laut Anbieter Menschen mit erheblicher Behinderung bzw. Mobilitätseinschränkungen. Ob Melanies autismusbedingte Barrieren ausreichen, individuell erfragen."
+              ],
+              [
+                "Anerkannter Berufsabschluss",
+                "IHK-Prüfungen und ggf. Präsenztermine müssen organisiert und individuell zugänglich gestaltet werden. Nachteilsausgleich früh klären."
+              ],
+              [
+                "Struktur und Begleitung",
+                "Digitale Unterrichtszeiten, Kamera, spontane Gruppenarbeit, Erreichbarkeit, praktische Aufgaben und Ausfallregeln konkret erfragen."
+              ],
+              [
+                "Lernen im vertrauten Umfeld",
+                "Geeigneter Raum und ggf. Alltagsassistenz nötig. Laut Schule stellt der BBW-Partner die technische Ausstattung. Soziale Kontakte nach Melanies Wunsch ermöglichen."
+              ]
+            ],
+            [
+              0.37,
+              0.63
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "So könnte die Prüfung dieser Option aussehen"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "1. Interesse an Büroorganisation, Dokumentation und kaufmännischen Themen klären.",
+            "2. Online-Erstgespräch mit BBW und Schule; Reha-Beratung nach LTA für diese Form fragen.",
+            "3. Aufnahme, Technik, Lernbegleitung, Praxis-/Präsenzanteile und Prüfung klären. Laut Schule enthält das erfolgreiche Berufsschulabschlusszeugnis die Mittlere Reife; erweitert bei bestimmten Noten.",
+            "4. Probetermin, Finanzierung und Überlastungsplan klären. Alternative Berufe und Lernorte offenhalten."
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Wichtig:</b> „Online“ ist ein möglicher Nachteilsausgleich, aber nicht automatisch leichter. Das Ziel ist ein tragfähiges Lern- und Arbeitsumfeld, auch später im Betrieb. Keine Ausbildung nur deshalb wählen, weil sie online angeboten wird."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-09",
+      "title": "Braucht Melanie die Mittlere Reife?",
+      "intro": "Nicht automatisch. Der kürzeste Weg zu einem qualifizierten Beruf kann eine direkte Ausbildung sein, wenn Interessen, Eignung und Rahmenbedingungen stimmen.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Weg",
+              "Möglichkeiten und Bedingungen"
+            ],
+            [
+              [
+                "<b>A · Direkte duale Ausbildung</b>",
+                "Kein gesetzlich vorgeschriebener Mindestschulabschluss für die meisten dualen Berufe; Betriebe wählen nach eigenen Anforderungen. Reguläre Ausbildung im BBW oder Betrieb ggf. mit Unterstützung. [38]"
+              ],
+              [
+                "<b>B · Berufsvorbereitung (BvB)</b>",
+                "Orientierung, berufliche Grundlagen, Praktika und Stützangebote. Möglichkeit des Hauptschulabschlusses bzw. gleichwertigen Abschlusses; ein integrierter Realschulabschluss ist nicht allgemein garantiert. Konkrete BBW-Schulregelung erfragen. [39]"
+              ],
+              [
+                "<b>C · Mittlere Reife an VHS / zweiter Bildungsweg</b>",
+                "VHS Landkreis Diepholz bietet einen zweiten Bildungsweg an. Individuell prüfen: nächster Kurs, Stundenumfang, Anwesenheit, Aufnahme, Probephase, Nachteilsausgleich, Entgelt und Förderfähigkeit. [40]"
+              ],
+              [
+                "<b>D · Nichtschülerprüfung in Niedersachsen</b>",
+                "Selbstständige Vorbereitung auf externen staatlichen Abschluss. Zuständige Regionalstelle, Zulassung, Fristen, schriftliche und mündliche Prüfungen sowie individuelle Prüfungsanpassungen erfragen. [41]"
+              ],
+              [
+                "<b>E · Fernunterricht</b>",
+                "Flexiblere Vorbereitung zu Hause; zugelassener Fernlehrgang allein ist kein staatlicher Schulabschluss. Abschlussprüfung, Vertragskosten, Erreichbarkeit von Lehrkräften und Förderung vor Vertrag klären. BAföG für Fernunterricht nur unter besonderen gesetzlichen Bedingungen. [24]"
+              ]
+            ],
+            [
+              0.38,
+              0.62
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Entscheidungshilfe"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "Wenn Melanie einen klaren Ausbildungswunsch hat: Zugang zum regulären Beruf zuerst prüfen, nicht vorsorglich zwei zusätzliche Schuljahre voraussetzen.",
+            "Wenn ihr Wunschberuf einen höheren Abschluss verlangt oder sie selbst wieder lernen möchte: einen individuell passenden Weg zur Mittleren Reife wählen.",
+            "Wenn sie noch keine schulische oder berufliche Belastung tragen kann: keine neue Leistungsprüfung erzwingen. Orientierung und Unterstützung genügen vorerst."
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Perspektive:</b> Ein guter Berufsabschluss kann weitere Bildung ermöglichen. Je nach Abschluss, Berufsschule, Noten und Landesregelungen können sich höhere Schulabschlüsse oder später Fachschule, Weiterbildung und Studium eröffnen. Die Voraussetzungen sind dann separat zu prüfen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-10",
+      "title": "Talente entdecken – nicht Autismusklischees",
+      "intro": "Eine Berufswahl muss zu Melanies Interessen und Stärken passen. Die Beispiele sind offene Suchrichtungen, keine Eignungsdiagnose.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Berufsfeld / Beispiele",
+              "Möglicher Interesse-Test",
+              "Belastungen, die geprüft werden sollten"
+            ],
+            [
+              [
+                "<b>IT und Digitalisierung</b><br/>Fachinformatik, Softwaretest",
+                "Ein kleines digitales Problem lösen oder einen Ablauf dokumentieren.",
+                "Zeitdruck, Störungen, Tickets, wechselnde Prioritäten, Teamkommunikation."
+              ],
+              [
+                "<b>Büro und Verwaltung</b><br/>Büromanagement",
+                "Ein Formular, eine Liste oder einen Terminablauf gestalten.",
+                "Telefon, Publikumsverkehr, Unterbrechungen, Multitasking."
+              ],
+              [
+                "<b>Technik und Konstruktion</b><br/>Technisches Produktdesign",
+                "Ein einfaches Modell oder eine Zeichnung nach eigener Idee.",
+                "Präzision, Feedback, Werkstattreize, Projekttermine."
+              ],
+              [
+                "<b>Medien und Gestaltung</b><br/>Mediengestaltung Digital/Print",
+                "Ein Plakat, Layout, Foto- oder Illustrationsprojekt.",
+                "Kundenfeedback, Bildschirmzeit, Deadlines, kreative Anforderungen."
+              ],
+              [
+                "<b>Naturwissenschaft</b><br/>Chemie-, Biologie- oder andere Laborberufe",
+                "Fachthema recherchieren, Beobachtung schriftlich beschreiben.",
+                "Gerüche, Licht, Schutzkleidung, Arbeitssicherheit, Präsenz; Zugangsvoraussetzungen."
+              ],
+              [
+                "<b>Information und Bestände</b><br/>Archiv-, Bibliotheks- oder Dokumentationsbereiche",
+                "Eine kleine Sammlung katalogisieren oder Informationen ordnen.",
+                "Publikum, Wege, körperliche Aufgaben, begrenzte Ausbildungsplätze."
+              ]
+            ],
+            [
+              0.32,
+              0.32,
+              0.36
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Persönliches Interessenprofil (mit Melanie, nicht über sie)"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "<b>Was macht mir Spaß?</b> Was würde ich auch ohne Prüfungsdruck lernen? Möchte ich im Team arbeiten, lieber allein oder abwechselnd? Welche Fächer oder Hobbys lagen mir früher? Welche Aufgaben möchte ich ausdrücklich nicht machen? Wie viel Flexibilität, Bewegung, Kontakt und Stille brauche ich?"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Kurze freiwillige Projekte können erste Hinweise geben, ohne eine Mindestleistung zu fordern. Praktische Eignungsabklärung später fragt auch nach Arbeitsumgebung, Wegen, Kommunikation, schulischen Anforderungen und notwendiger Unterstützung. Kein berufliches Interesse aus einer Diagnose ableiten.",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-11",
+      "title": "Vom Lernen zum echten Arbeitsplatz",
+      "intro": "Reguläre betriebliche Ausbildung oder sozialversicherungspflichtige Beschäftigung ist das Ziel, wenn Melanie diesen Weg möchte und er tragfähig ist.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Modell",
+              "Wann und wie prüfen?"
+            ],
+            [
+              [
+                "<b>Betriebliche Ausbildung + AsA</b>",
+                "Assistierte Ausbildung (AsA) kann je nach Voraussetzungen bei Suche, Problemen in der Ausbildung und Lernen unterstützen; mit BA klären. Praktikum oder Einstiegsqualifizierung (EQ) als Brücke möglich. [42–43]"
+              ],
+              [
+                "<b>Teilzeitausbildung</b>",
+                "§ 7a BBiG ermöglicht vertragliche Reduzierung der täglichen oder wöchentlichen Ausbildungszeit um bis zu 50 %. Ausbildungsdauer verlängert sich entsprechend innerhalb gesetzlicher Grenzen. Keine automatische Teilzeit an Berufsschule. [44]"
+              ],
+              [
+                "<b>Verzahnte Ausbildung (VAmB)</b>",
+                "Bei geeigneten BBW findet ein Teil der Ausbildung im Betrieb statt, während das BBW unterstützt. Vorteil: geplanter Übergang, reale Betriebserfahrung, weiterhin Begleitung. [32]"
+              ],
+              [
+                "<b>Unterstützte Beschäftigung</b>",
+                "§ 55 SGB IX: betriebliche individuelle Qualifizierung für Menschen, die besondere Unterstützung benötigen; ggf. anschließende Berufsbegleitung. Ziel bezahlter Arbeitsplatz; nicht automatisch ein Berufsabschluss. [45]"
+              ],
+              [
+                "<b>Inklusionsbetrieb / begleitete Anstellung</b>",
+                "Kann reguläre Beschäftigung auf dem allgemeinen Arbeitsmarkt bieten. Echte Aufgaben, Vertrag, Arbeitszeit, Entlohnung und Unterstützung prüfen; nicht mit Werkstatt gleichsetzen."
+              ],
+              [
+                "<b>Budget für Ausbildung / Arbeit</b>",
+                "Spezielle Wege nur bei gesetzlichen Voraussetzungen: Ausbildungsbudget bei Anspruch nach § 57 oder § 58 SGB IX und Ausbildungsangebot; Arbeitsbudget bei Anspruch nach § 58 und entsprechendem Arbeitsvertrag. Kein Automatismus bei Autismus oder Pflegegrad. [46]"
+              ]
+            ],
+            [
+              0.36,
+              0.64
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Eine Werkstatt ist nicht zwingend"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Ein BBW ist eine Einrichtung der beruflichen Bildung, keine Werkstatt für behinderte Menschen (WfbM). Für Melanie sollten reguläre Ausbildung und unterstützter betrieblicher Einstieg zuerst ernsthaft geprüft werden. Werkstattbezogene Leistungen und Budgets sind nur bei entsprechender individueller Berechtigung und Eignung zu besprechen."
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Ein Arbeitsverhältnis ist nicht nur Vollzeit:</b> Eine sozialversicherungspflichtige, individuell passende Teilzeitstelle auf dem allgemeinen Arbeitsmarkt kann ein sehr gutes langfristiges Ergebnis sein. Arbeitszeit erst festlegen, wenn Belastbarkeit und Unterstützung gemeinsam geklärt sind."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-12",
+      "title": "Ein sicherer Einstieg in einen Betrieb",
+      "intro": "Am neuen Arbeitsplatz sollen Barrieren reduziert werden – nicht die fachlichen Maßstäbe einer anerkannten Ausbildung.",
+      "blocks": [
+        {
+          "type": "h",
+          "args": [
+            "Mögliche individuelle Anpassungen"
+          ]
+        },
+        {
+          "type": "table",
+          "args": [
+            [
+              "Bereich",
+              "Konkrete Vereinbarung, wenn hilfreich"
+            ],
+            [
+              [
+                "Reize und Raum",
+                "Ruhiger Arbeitsplatz, geplante Rückzugspausen, blendarmes Licht, ggf. geräuschmindernde Hilfen nach Arbeitsschutzregeln, ggf. Homeoffice für geeignete Aufgaben."
+              ],
+              [
+                "Aufgaben und Struktur",
+                "Schriftliche, klare priorisierte Aufgaben; planbare Einarbeitung; möglichst wenige parallele Anforderungen; Änderungen früh ankündigen."
+              ],
+              [
+                "Kontakt und Unterstützung",
+                "Verlässliche Ansprechperson, Einzelgespräche, geeignete Rückmeldeform; Jobcoaching oder Begleitung nach Bewilligung."
+              ],
+              [
+                "Schutz vor Mobbing",
+                "Anlaufstelle und Beschwerdeverfahren vorab benennen, respektvolle Regeln, vertrauliches Melden von Vorfällen ermöglichen. Bei Problemen auch externe Beratung nutzen."
+              ],
+              [
+                "Prüfungen",
+                "Früh bei zuständiger IHK/HWK oder Schule Antrag auf individuelle Erleichterungen stellen, z. B. mehr Zeit, Pausen, geeigneter Raum, bei erfüllten Voraussetzungen. Fachliche Anforderungen bleiben bestehen. [47]"
+              ]
+            ],
+            [
+              0.29,
+              0.71
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Rolle des Integrationsfachdienstes (IFD)"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Der IFD kann im Rahmen seines Auftrags beim Zugang zu Arbeit, der Arbeitsplatzgestaltung oder Sicherung der Beschäftigung unterstützen. Für die Region Diepholz/Verden ist der örtliche Integrationsfachdienst ein Ansprechpartner; früh nach Zugang, Auftrag und Kostenträger fragen. Nicht jede Person hat automatisch Anspruch auf jede Begleitung. [48]"
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Gesundheitsdaten und Kommunikation"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Melanie kann selbst entscheiden, wem sie welche Informationen mitteilt; erforderliche Angaben im jeweiligen Verfahren gezielt klären. Arbeitgeber nur über nötige funktionale Unterstützungen und mit angemessener Vertraulichkeit informieren. Rechte auf behinderungsgerechte Beschäftigung sind an gesetzliche Voraussetzungen gebunden, nicht jedes Wunschmodell ist automatisch einklagbar. [47, 49]"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Vor Arbeitsaufnahme vereinbaren:</b> Was passiert, wenn Reizbelastung, Wege oder Aufgaben dauerhaft zu viel werden? Wer nimmt ihre Rückmeldung auf? Anpassung der Bedingungen, Reduzierung, fachliche Beratung oder neuer Weg offenhalten – ohne Schuldzuweisung."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-13",
+      "title": "Rückzug, Unterstützung und Eigenständigkeit",
+      "intro": "Ein reizarmes Wohnumfeld kann wichtig sein. Ein Internat oder Wohnheim ist aber weder medizinische Therapie noch automatisch der beste Lebensort.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Wohnform",
+              "Was zu beachten ist"
+            ],
+            [
+              [
+                "<b>Vertrautes Zuhause + ambulante Hilfe</b>",
+                "Etwas Gewohntes erhalten, Wege sparen; geeignet, wenn dort ausreichend Sicherheit und Rückzug bestehen. Bei Konflikten oder Belastung alternative Wohnformen suchen."
+              ],
+              [
+                "<b>Eigene Wohnung mit Assistenz</b>",
+                "Ambulant unterstütztes Wohnen kann Eigenständigkeit fördern. Verlässlichkeit, Nächte, Krisenruf, Alltagshilfen und Mietkosten vorher klären."
+              ],
+              [
+                "<b>BBW-Wohnangebot</b>",
+                "Kann Schul- und Ausbildungswege vereinfachen; ruhiges eigenes Zimmer, freiwillige Gemeinschaft, Rückzug, Personal und Wochenendregelungen vorher erfragen."
+              ],
+              [
+                "<b>Autismusspezifische Wohnform</b>",
+                "Bei höherem Unterstützungsbedarf oder Wunsch nach sicherem Umfeld. Prüfen, ob individuelle Außenkontakte, Weiterbildung und Wege in den allgemeinen Arbeitsmarkt unterstützt werden."
+              ]
+            ],
+            [
+              0.38,
+              0.62
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Regionale Möglichkeiten für eine unverbindliche Anfrage"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "<b>PH – Persönliche Hilfen, Diepholz:</b> ambulante Unterstützung für Menschen mit seelischen Beeinträchtigungen; siehe Website. 05441 5924 200. Autismuserfahrung und passende Hilfeform erfragen. [50]",
+            "<b>Autismus Bremen:</b> Wohnen und ambulante Begleitung, darunter Hof Meyerwiede in Langwedel. Der Hof hat Wohn- und interne Beschäftigungsangebote; das ist nicht an sich ein Berufsbildungswerk oder eine reguläre Stelle auf dem allgemeinen Arbeitsmarkt. 0421 468868-0. [51]",
+            "<b>Nordic CAMPUS / Annastift / Wittekindshof:</b> bei geplantem Berufsbildungsweg Wohnalternativen und autismusspezifische Bedingungen parallel zur Ausbildung abklären. [29, 32, 35]"
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Nichtberufliche Ziele haben eigenen Wert"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Freizeit, Freundschaften, Bildung aus Interesse, Bewegung nach Möglichkeiten, Interessen und selbstbestimmtes Wohnen dürfen unabhängig vom Beruf wichtig bleiben. Ein geschütztes Wohnangebot muss nicht bedeuten, auf eine spätere Ausbildung zu verzichten."
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "Eine Einrichtung besichtigen, ohne sofort einzuziehen. Melanie soll – soweit möglich – selbst erleben, ob Geräusche, Gerüche, Privatsphäre, Personal, Wege und Tagesstruktur für sie passen. Einen Umzug erst nach Finanzierungs- und Vertragsklärung."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-14",
+      "title": "Die ersten Kontakte",
+      "intro": "Anstelle vieler gleichzeitiger Termine eine Kontaktperson auswählen, Aufgaben delegieren und Gespräche mit Melanies Zustimmung schriftlich oder digital beginnen.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Kontakt",
+              "Was konkret erfragen?"
+            ],
+            [
+              [
+                "<b>EUTB Landkreis Diepholz</b><br/>Bassum: Alte Poststraße 13<br/>0173 4384704<br/>info@eutb-diepholz.de [5]",
+                "Erstgespräch, unabhängige Hilfe bei Planung, LTA, Assistenz, Jugendhilfe und ggf. Pflegegrad. Auch Telefon-/Onlineberatung bzw. Hausbesuch nach Absprache."
+              ],
+              [
+                "<b>Agentur für Arbeit Nienburg-Verden</b><br/>0800 4 5555 00<br/>Nienburg-Verden.261-Reha@arbeitsagentur.de [6]",
+                "Team Reha/Ersteingliederung: LTA-Antrag, geeignete Eignungsabklärung und Ausbildungsangebote. Keine sofortige Standardvermittlung. Zuständigkeit nach Wohnort verifizieren."
+              ],
+              [
+                "<b>Landkreis Diepholz – Eingliederungshilfe</b><br/>Niedersachsenstraße 2, Diepholz<br/>05441 976-4217<br/>soziales@diepholz.de [10]",
+                "Basisantrag für Erwachsene, Assistenz/Wohnen, Gesamtplan, autismusspezifische Begleitung, notwendige Unterlagen. Jugendamt zu § 41 SGB VIII zusätzlich anfragen."
+              ],
+              [
+                "<b>ATZ Diepholz (HPH BSB)</b><br/>Rathausmarkt 13<br/>05441 92996-28 [18]",
+                "Erstberatung, Autismus und Erschöpfung bei Erwachsenen, Einzelangebote, Übergangshilfe und Kostenträger. Alternativ Weser-Ems/Bassum. [19]"
+              ],
+              [
+                "<b>Sozialpsychiatrischer Dienst</b><br/>Diepholz 05441 976-1801<br/>Syke 04242 976-4636 [20]",
+                "Freiwillige Beratung, Unterstützung bei Krise und Orientierung im Versorgungssystem, ggf. Hausbesuch vereinbaren."
+              ]
+            ],
+            [
+              0.47,
+              0.53
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Stiftungen als Ergänzung, nicht als Basisfinanzierung"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Die Bernhard-Hermann-Bosch-Stiftung nennt ausdrücklich auch Anträge von Einzelpersonen ab 18 aus Norddeutschland (besonders Region Hannover), im Rahmen ihres auf Erwachsene mit Asperger-Syndrom bezogenen Stiftungszwecks. Melanies konkrete Diagnose und Vorhaben erfragen, kein Anspruch. Die Eckhard Busch Stiftung bietet den MUT ATLAS als Hilfswegweiser. Die Robert-Enke-Stiftung schließt direkte finanzielle Förderung von Privatpersonen aus. [52–54]"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Kontakte und Webinformationen sind recherchiert, nicht telefonisch auf Erreichbarkeit, freie Plätze, Wartezeiten oder individuelle Aufnahme geprüft. E-Mails mit sensiblen Unterlagen erst nach Absprache über geeignete Übermittlungswege.",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-15",
+      "title": "Anfragen, die Melanie nutzen kann",
+      "intro": "Die Bausteine sind Vorschläge in Ich-Form. Melanie entscheidet, welche Aussagen stimmen, wer sie begleitet und ob die Anträge gestellt werden.",
+      "blocks": [
+        {
+          "type": "h",
+          "args": [
+            "1 · Arbeitsagentur – LTA und Reha-Ersteingliederung"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "„Ich bin 20 Jahre alt, habe einen Hauptschulabschluss und möchte langfristig eine anerkannte Ausbildung bzw. eine Beschäftigung auf dem allgemeinen Arbeitsmarkt aufnehmen. Aufgrund meiner autismusbedingten Einschränkungen und derzeit erheblichen Erschöpfung benötige ich Unterstützung. Hiermit beantrage ich Leistungen zur Teilhabe am Arbeitsleben. Bitte prüfen Sie mit mir eine autismusspezifische Eignungsabklärung, geeignete Vorbereitung bzw. Ausbildung, auch digitale oder individuell angepasste Formen. Ich möchte Überlastungen vermeiden. Bitte bestätigen Sie den Antragseingang und teilen Sie mir die nächsten Schritte mit.“",
+            "quote"
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "2 · Landkreis – Eingliederungshilfe"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "„Hiermit beantrage ich die Leistungen der Eingliederungshilfe zur sozialen Teilhabe, insbesondere bedarfsgerechter Assistenz im Alltag. Ich benötige derzeit Unterstützung bei den Alltagsaufgaben, die ich im Gespräch konkret beschreiben möchte. Mein Ziel ist selbstbestimmtes Wohnen, bessere Teilhabe und langfristig ein geeigneter Bildungs- und Berufsweg. Ich bitte um ein barrierearmes Beratungsgespräch, Bedarfsfeststellung und Abstimmung mit anderen Rehabilitationsträgern.“",
+            "quote"
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "3 · Einrichtung – unverbindliche Voranfrage"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "„Ich interessiere mich für Ihr Angebot für junge Erwachsene im Autismusspektrum. Ist eine schriftliche Erstinformation oder ein kurzes reizarmes Kennenlernen möglich? Wie gestalten Sie Aufnahme, Präsenzzeiten, Rückzug, Einarbeitung und Unterstützung bei Überlastung? Können Sie eine reguläre berufliche Qualifikation anbieten und wer muss die Finanzierung beantragen?“",
+            "quote"
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Unterlagenliste – nur soweit vorhanden und erforderlich"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "Schulzeugnisse und kurze Übersicht über Interessen, Vorerfahrungen und Wünsche; keine fiktiven Lebenslaufangaben.",
+            "Diagnostische Berichte und aktuelle ärztliche bzw. therapeutische Einschätzung zu Funktion, Unterstützung und Belastbarkeit; nur notwendige Daten mit Zustimmung weitergeben.",
+            "Bestehende Leistungsbescheide, falls vorhanden, und bisherige Anträge. Ein kurzer ausgewogener Alltagsbericht, ggf. begrenzte Vollmacht oder Begleitwunsch."
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Antragstellung möglichst mit nachweisbarem Eingang. Die EUTB kann helfen, Aussagen und Zuständigkeit individuell zu prüfen; keine Verträge oder Maßnahmen ungeprüft zusagen.",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-16",
+      "title": "Erste 30 und 90 Tage",
+      "intro": "Nur eine Orientierung für Organisation und Entscheidungen – keine zeitliche Vorgabe für Erholung oder Rückkehr in den Beruf.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Zeitraum",
+              "Sinnvolle nächste Schritte"
+            ],
+            [
+              [
+                "<b>In den nächsten Tagen</b>",
+                "Melanie fragen, welche Hilfe sie akzeptiert und welche Person sie unterstützen soll. Dringende medizinische und alltägliche Bedürfnisse priorisieren."
+              ],
+              [
+                "<b>Erste 2–4 Wochen</b>",
+                "EUTB kontaktieren; ärztliche Einschätzung anbahnen; falls Melanie einverstanden ist, Eingliederungshilfe und LTA-Antrag vorbereiten bzw. stellen, § 41 Jugendhilfe prüfen. Nur so viele Termine, wie sie verträgt."
+              ],
+              [
+                "<b>Wenn erste Entlastung gelingt</b>",
+                "Zwei Bildungs- oder Reha-Angebote auswählen, z. B. Nordic CAMPUS und Annastift mit virtueller Option; Informationsmaterial besprechen, Fragen schriftlich stellen. Kein Aufnahmezwang."
+              ],
+              [
+                "<b>Bis etwa 90 Tage</b>",
+                "Antragsstand überprüfen, konkrete Assistenz, Wohn- und Finanzierungsfragen bearbeiten; mit Melanie die möglichen Wege besprechen. Bei stabilerer Gesundheit freiwillige Erprobung planen, ansonsten Stufe 0/1 fortsetzen."
+              ],
+              [
+                "<b>Danach</b>",
+                "Mit behandelndem Team und Reha-Beratung über passenden Einstieg entscheiden. Bei Rückschritten Bedingungen anpassen, nicht die Person bewerten. Regelmäßig prüfen, ob der Weg noch zu Melanie passt."
+              ]
+            ],
+            [
+              0.33,
+              0.67
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Kurzer Wochenrückblick (wenige Stichpunkte genügen)"
+          ]
+        },
+        {
+          "type": "table",
+          "args": [
+            [
+              "Datum / Situation",
+              "Was war möglich? Welche Hilfe / Nachwirkung?"
+            ],
+            [
+              [
+                "Beispiel: Einkauf",
+                "Mit Begleitung und Liste möglich; danach Rückzug nötig."
+              ],
+              [
+                "Beispiel: freier Nachmittag",
+                "Zeichnen aus Interesse, keine Hilfe benötigt; erholsam."
+              ],
+              [
+                "Beispiel: Telefonat",
+                "Allein zu belastend; schriftliche Nachricht stattdessen."
+              ],
+              [
+                "Eigene Beobachtung",
+                "______________________________________________________"
+              ]
+            ],
+            [
+              0.37,
+              0.63
+            ]
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Beispiele ausschließlich zur Erläuterung, keine Behauptungen über Melanie. Typische bessere und schwierigere Tage dokumentieren; Bedarf ehrlich beschreiben, nicht nur schlechte Tage sammeln. Zeiten nur notieren, wenn sie etwas erklären. Keine Überwachung oder täglichen Leistungstests.",
+            "small"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Langfristig:</b> Stabile Lern- und Arbeitsbedingungen, ein qualifizierter Abschluss oder ein bezahlter, passender Arbeitsplatz, tragfähige Unterstützung, eigene Interessen und soziale Teilhabe. Melanie bleibt die Entscheiderin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-17",
+      "title": "Was bei jungen autistischen Frauen besonders wichtig sein kann",
+      "intro": "Nicht aus dem Geschlecht auf die Bedürfnisse einer Person schließen. Melanie darf selbst bestimmen, welche der beschriebenen Erfahrungen auf sie zutreffen.",
+      "blocks": [
+        {
+          "type": "h",
+          "args": [
+            "Unsichtbare Überlastung erkennen"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Manche autistischen Frauen entwickeln im Lauf ihres Lebens Strategien, um Erwartungen zu erfüllen, etwa bewusstes Nachahmen von Gesprächsverhalten oder Unterdrücken eigener Bedürfnisse (Camouflaging/Masking). Das kann dazu beitragen, dass Unterstützungsbedarf unterschätzt wird. Die Forschung beschreibt entsprechende Zusammenhänge, aber nicht jede autistische Frau maskiert und Masking ist nicht auf Frauen beschränkt. [55]"
+          ]
+        },
+        {
+          "type": "table",
+          "args": [
+            [
+              "Was andere sehen können",
+              "Was Melanie erleben könnte – Beispiele, keine Befunde"
+            ],
+            [
+              [
+                "Sie wirkt ruhig und freundlich.",
+                "Das Gespräch erfordert viel Konzentration; erst später zeigt sich die Erschöpfung."
+              ],
+              [
+                "Sie schafft eine einzelne Aufgabe sehr gut.",
+                "Häufiger Wechsel, Lärm oder mehrere Anforderungen gleichzeitig können viel schwerer sein."
+              ],
+              [
+                "Sie zieht sich nach einem Termin zurück.",
+                "Erholung kann notwendig sein. Das ist nicht automatisch Ablehnung oder mangelnder Wille."
+              ],
+              [
+                "Sie passt sich an, statt um Hilfe zu bitten.",
+                "Vielleicht kennt sie ihre eigenen Grenzen gerade nicht gut oder befürchtet erneute Ablehnung."
+              ]
+            ],
+            [
+              0.39,
+              0.61
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Was in Beratung, Behandlung und Ausbildung anders sein darf"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "Nach den Auswirkungen einer Aktivität <b>danach</b> fragen: Ist am Abend oder am nächsten Tag noch Kraft für Essen, Körperpflege, Interessen und soziale Kontakte vorhanden?",
+            "Eine verlässliche Bezugsperson und schriftliche Absprachen fördern; direkte, wertschätzende Kommunikation. Zustimmung, Privatsphäre und Rückzug respektieren.",
+            "Demasking nicht zur Pflicht machen: Melanie wählt, welchen Personen sie vertraut, wie sie sich zeigt und welche Selbstschutzstrategien sie beibehält.",
+            "Frauenbezogene Erfahrungen wie Geschlechtererwartungen, Leistungsdruck oder Schwierigkeiten im Gesundheitswesen nur ansprechen, wenn Melanie es möchte."
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Ein wichtiger Maßstab:</b> Was jemand kurzfristig leisten kann, ist nicht dasselbe wie das, was ohne gesundheitliche Verschlechterung dauerhaft möglich ist. Ziele werden mit Melanie vereinbart und angepasst. [1–2, 55–57]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-18",
+      "title": "Ein Leben, das zu Melanie passt",
+      "intro": "Hilfen sollen ihre Möglichkeiten vergrößern. Alltag, Zugehörigkeit, Ruhe, Vertrauen, Beziehungen und Freude sind eigene Ziele, nicht bloß Vorbereitung auf Erwerbsarbeit.",
+      "blocks": [
+        {
+          "type": "photo_side",
+          "args": [
+            "life",
+            "<b>Selbstgewählte Nähe und Freiraum</b><br/>Nicht der Umfang von Sozialkontakten ist entscheidend, sondern wie sicher und stimmig sie für Melanie sind. Ein vertrauter Spaziergang, ein schriftlicher Kontakt oder ein geteiltes Hobby kann wertvoll sein. Auch allein verbrachte Zeit darf selbstverständlich sein."
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Vier Lebensbereiche, die parallel wachsen können"
+          ]
+        },
+        {
+          "type": "table",
+          "args": [
+            [
+              "Bereich",
+              "Kleine selbstgewählte Möglichkeiten"
+            ],
+            [
+              [
+                "Sicherheit und Energie",
+                "Verlässliches Essen, Körperpflege nach eigener Routine, Reizschutz, Rückzugsort und individuell abgestimmte Hilfe."
+              ],
+              [
+                "Freizeit und Interessen",
+                "Lesen, Tiere, Fotografie, Natur, Kreativität, Spiele, Technik oder andere Interessen – ohne Leistungsauftrag."
+              ],
+              [
+                "Freundschaft und Zugehörigkeit",
+                "Frauen-/Peergruppe kennenlernen, gemeinsame Interessen teilen, Onlinekontakt oder ein Treffen zu zweit, wenn gewünscht."
+              ],
+              [
+                "Selbstbestimmung",
+                "Entscheiden, welche Hilfe passt, wer Informationen bekommt und welche Aufgaben sie delegiert. Unterstützung beim Wohnen oder bei Geldangelegenheiten möglich."
+              ]
+            ],
+            [
+              0.34,
+              0.66
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Ein sanfter Start"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Mit Melanie eine kleine Auswahl treffen: Was möchte sie in dieser Woche gern tun? Was muss erledigt werden? Was kann jemand anderes übernehmen? Was darf ganz entfallen? Hilfestellung kann ihr den Rücken freihalten, statt zusätzliche Erwartungen zu schaffen."
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "Es gibt keine Pflicht, täglich eine neue Aufgabe hinzuzufügen. Wenn eine Aktivität nicht gelingt, ist das eine Information über die Bedingungen – keine Niederlage."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-19",
+      "title": "Besonders passende Kontakte für Melanie",
+      "intro": "Diese drei Angebote beziehen sich tatsächlich auf Frauen oder weiblich geprägte Erfahrungen im Autismusspektrum. Eine Teilnahme wurde nicht zugesagt.",
+      "blocks": [
+        {
+          "type": "contact",
+          "args": [
+            "LINa – Lebenshilfe Seelze",
+            "Junge Frauen 18–25 Jahre · online · professionell moderierter Austausch",
+            "Speziell für Melanies Altersgruppe. Monatlicher, etwa einstündiger Gesprächskreis; die Teilnehmerinnen bestimmen mit, worüber gesprochen wird. <b>Wichtig:</b> Zusatzangebot für Klientinnen der Autismusförderung der Lebenshilfe Seelze; keine offene bundesweite Selbsthilfegruppe.",
+            "Autismusambulanz, Altes Dorf 28, 30926 Seelze-Dedensen<br/>Nina Ve Venz · 0151 16359459 · nina.venz@lebenshilfe-seelze.de",
+            "„Kann ich die Autismusförderung kennenlernen? Gibt es einen Zugangsweg aus dem Landkreis Diepholz oder ein ähnliches Angebot?“ [58]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Gesprächsrunde für Frauen* mit Autismus – Hannover",
+            "Ab 16 Jahren (damit auch Erwachsene) · Präsenz · selbstorganisiert",
+            "Auch bei Autismusverdacht offen. Austausch unter Gleichbetroffenen ohne fachliche Leitung, laut KIBIS am zweiten Mittwoch im Monat. Die Einrichtung wird als derzeit nicht barrierefrei beschrieben; konkrete sensorische Zugänglichkeit erfragen.",
+            "Stadtteilzentrum Lister Turm, Walderseestraße 100, 30177 Hannover<br/>0177 6836224 · ash-gespraechsgruppe@outlook.de",
+            "„Kann ich zunächst nur zuhören? Gibt es einen ruhigen Platz, eine kurze Kennenlernmöglichkeit oder Begleitung?“ [59]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Neurodivergente Frauen*/FLINTA* – Oldenburg",
+            "Autismus und/oder ADHS · auch Verdacht · Gruppenaufbau",
+            "BeKoS führt eine entsprechende Gruppe in Gründung. Alle Altersgruppen sind willkommen. Ob inzwischen regelmäßige Treffen stattfinden, muss bestätigt werden; im Aufbau kann Melanie Bedürfnisse bei Interesse einbringen.",
+            "BeKoS e.V., Lindenstraße 12 A, 26123 Oldenburg<br/>0441 884848 · info@bekos-oldenburg.de",
+            "„Besteht die Gruppe inzwischen? Sind Frauen um 20 dabei, und ist ein reizarmes Kennenlernen möglich?“ [60]"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "FLINTA* umfasst u. a. Frauen, lesbische, intergeschlechtliche, nichtbinäre, trans* und agender Personen. Die Selbstbezeichnung und Teilnahmeregeln der jeweiligen Gruppe sind maßgeblich.",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-20",
+      "title": "In Niedersachsen und darüber hinaus",
+      "intro": "Nicht jede gute Gruppe liegt in der Nähe. Eine Online-Alternative kann Wege und Reizbelastung sparen.",
+      "blocks": [
+        {
+          "type": "contact",
+          "args": [
+            "Gesprächskreis für Mädchen und Frauen – Wolfsburg",
+            "Ab 17 Jahren · mit Diagnose oder begründetem Verdacht",
+            "Autismus Therapie- und Beratungszentrum veröffentlicht ein Treffen am zweiten Montag des Monats (17:00–18:30 Uhr). Eine ältere Wegweiserangabe nennt eine andere Uhrzeit. Daher unbedingt direkt bestätigen lassen.",
+            "An der Grandkuhle 5, 38442 Wolfsburg<br/>maren.haas@autismus-wolfsburg.de",
+            "„Gibt es Plätze für eine 20-jährige Frau? Kann ich allein oder mit einer vertrauten Person zum Erstgespräch kommen?“ [61]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Frauen im Spektrum – Emden",
+            "Autismus und/oder ADHS · Frauen mit Verdacht willkommen",
+            "Eine Frauengruppe ist im Selbsthilfeverzeichnis eingetragen, laut Eintrag monatlich am ersten Freitag (18–20 Uhr); letztes Aktualitätssignal März 2026. Termin und Existenz vor Anreise nachfragen.",
+            "Paritätischer, Friedrich-Naumann-Straße 11, 26721 Emden<br/>0176 5451960 · stefanie.andres@mail.de",
+            "„Gibt es bei Ihnen auch Kontakt zu anderen jungen autistischen Erwachsenen oder eine digitale Möglichkeit?“ [62]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "KIBiS Landkreis Diepholz – direkt in der Region",
+            "Kontakt- und Beratungsstelle für Selbsthilfe · für alle Geschlechter",
+            "Wenn kein passendes Frauenangebot vor Ort besteht, kann KIBiS bei der Suche und ggf. beim Aufbau einer Gruppe unterstützen. Eine bestehende autistische Frauengruppe in Bassum wurde nicht verifiziert.",
+            "Rathaus Syke, Nienburger Str. 5, 28857 Syke · 05442 80404133<br/>IGEL e.V., Dr. Rudolf-Dunger-Str. 1, 49406 Barnstorf<br/>05442 80404131 · selbsthilfe@igel-barnstorf.de",
+            "„Kennen Sie eine Gruppe für junge autistische Frauen im Landkreis, oder könnten Sie Interessierte vernetzen?“ [63]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-21",
+      "title": "Austausch von zu Hause",
+      "intro": "Erst schriftlich Informationen erfragen. So kann Melanie selbst entscheiden, ob sie eine digitale Gruppe ausprobieren möchte.",
+      "blocks": [
+        {
+          "type": "contact",
+          "args": [
+            "AS Rockt Online – Frauenautismus Verstehen",
+            "Bundesweit · Frauen/FLINTA* · mit oder ohne gesicherte Diagnose",
+            "Standortunabhängiges Format für Austausch über Autismus. Laut Anbieter erster Mittwoch des Monats 19:00–20:30 Uhr; Aufnahme nach strukturiertem Erstkontakt. Teilnahmebedingungen einschließlich Kamera/Mikrofon erfragen; AuDHS ist nicht Schwerpunkt.",
+            "Kontaktformular auf frauenautismusverstehen.de/shg-online/<br/>Vereinsverzeichniseintrag: shg.as.rockt.mitte@gmail.com (für die Mitte-Gruppe)",
+            "„Ist eine stille Teilnahme zunächst möglich? Wie wird Vertraulichkeit sichergestellt?“ [65]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Das ANDERS – feste Frauengruppe",
+            "Online · Autismus, ADHS und AuDHS · auch weibliche Angehörige",
+            "Austausch zu Alltag, Masking und frauenbezogenen Themen; keine gesicherte Diagnose notwendig. Aufnahme erst nach Kennenlernen in der offenen Onlinegruppe. Monatliches festes Treffen laut Website dritter Mittwoch um 19:30 Uhr (alfaview).",
+            "Kontaktformular: das-anders.org/kontakt/<br/>Information: das-anders.org/fg-frauen/",
+            "„Ich bin 20 und wünsche mir Austausch mit Betroffenen. Wie viele junge Frauen nehmen teil? Gibt es eine Zuhörmöglichkeit?“ [67]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Bürgeraktive Bad Vilbel / Wohnzimmer Neurodivers",
+            "Frauen ab 18 · Präsenz und virtuelle Austauschtreffen",
+            "Gruppe für Frauen mit Autismus und/oder ADHS, auch begründete Selbstidentifikation. Online-Treffen laut Anbieter zweiter Freitag 17:00–18:30 Uhr. Anmeldung erforderlich; überregionale Teilnahme ausdrücklich erfragen.",
+            "Haus der Begegnung, Marktplatz 2, Bad Vilbel (Präsenz)<br/>bad.vilbel@wz-nd.de",
+            "„Darf ich aus Niedersachsen am virtuellen Treffen teilnehmen? Welche Regeln gelten für das erste Treffen?“ [68]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-22",
+      "title": "Weitere Kontakte und ein sicherer Einstieg",
+      "intro": "Selbsthilfe ist freiwillig und kann hilfreich sein, ersetzt aber keine medizinische, psychotherapeutische oder sozialrechtliche Beratung.",
+      "blocks": [
+        {
+          "type": "photo_side",
+          "args": [
+            "peer",
+            "<b>Begegnung ohne Anpassungsdruck</b><br/>Ein passendes Treffen muss nicht laut, spontan oder lang sein. Fragen, zuhören, schreiben, Pausen machen oder absagen dürfen möglich sein."
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "ASS-Kosmonautinnen",
+            "Überregionale virtuelle Treffen · Autismus/FINTA*",
+            "Münchner Selbsthilfegruppe mit Online-Treffen und einem Bildungsprogramm, teilweise auch für Nichtmitglieder. Austauschoffen für unterschiedliche Autismus-Erfahrungen. Aktuelle Termine und Aufnahme auf der Website klären.",
+            "kosmonautinnen.de (Anmeldehinweise und Kalender)",
+            "„Wie läuft ein erstes Online-Treffen ab? Sind Veranstaltungen für Nichtmitglieder zugänglich?“ [66]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Der Rote Knoten – autSocial e.V.",
+            "Online · Frauen mit längerer Auseinandersetzung mit dem eigenen Autismus",
+            "<b>Nicht geeignet</b> laut Gruppe bei erstem Verdacht oder Diagnosen innerhalb der letzten zwei Jahre. Daher für Melanie nur, wenn diese Voraussetzung passt. Das ursprüngliche Hamburger Präsenzangebot wurde 2024 vorläufig geschlossen.",
+            "shg-derroteknoten-online@autsocial.de<br/>autSocial e.V., Nernstweg 32–34, 22765 Hamburg",
+            "„Passt mein bisheriger Umgang mit der Diagnose zu Ihrer Gruppe? Haben Sie alternativ eine Einstiegsempfehlung?“ [69, 72]"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "<b>Vorab klären:</b> Regeln für sensible Informationen, keine Aufzeichnung ohne Zustimmung, Umgang mit Konflikten, Kosten/Mitgliedschaft und wie Melanie jederzeit wieder gehen kann. Keine persönliche Diagnoseakte an eine Selbsthilfegruppe senden.",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-23",
+      "title": "Netzwerke, die über Autismus hinaus helfen",
+      "intro": "Autistische Frauen können zugleich von Angeboten für Frauen mit Behinderungen profitieren. Diese Stellen sind nicht automatisch autismusspezifisch.",
+      "blocks": [
+        {
+          "type": "contact",
+          "args": [
+            "Niedersächsisches Netzwerk für Frauen mit Behinderungen",
+            "Landesweites, überparteiliches Netzwerk · Selbstvertretung",
+            "Austausch, Interessenvertretung und gemeinsame Aktivitäten für Frauen mit unterschiedlichen Beeinträchtigungen. Relevant bei Selbstbestimmung, Barrieren, Gleichstellung und Teilhabefragen. Keine Therapie und keine Leistungsbewilligung.",
+            "Büro der Landesbeauftragten für Menschen mit Behinderungen<br/>Postfach 141, 30001 Hannover<br/>0511 120-4007 · landesbeauftragte@ms.niedersachsen.de",
+            "„Gibt es Austausch oder Kontakte zu jungen autistischen Frauen, auch digital?“ [73]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Weibernetz e.V.",
+            "Bundesweite Selbstvertretung von Frauen und Mädchen mit Beeinträchtigungen",
+            "Informations- und Adressvermittlung, politische Interessenvertretung und Vernetzung zu Teilhabe und Schutz vor Diskriminierung. Kann als Wegweiser zu Landesnetzwerken und fachlichen Angeboten dienen.",
+            "Samuel-Beckett-Anlage 6, 34119 Kassel<br/>0561 72885310 · info@weibernetz.de · weibernetz.de",
+            "„Welche frauenbezogenen Beratungs- oder Peerangebote kennen Sie in Niedersachsen und Bremen?“ [74]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Bremer Netzwerk behinderter Frauen",
+            "Regionaler Kontakt · nicht autismusspezifisch",
+            "Im Adressverzeichnis von Weibernetz geführt. Aktuelle Aktivitäten, Zugangsform und mögliche Kontakte zu Autistinnen erfragen; keine verbindlichen Treffen veröffentlicht.",
+            "Kontakt über den Weibernetz-Netzwerkwegweiser für Bremen<br/>skoebsell@gmx.de (dort veröffentlichter Netzwerkkontakt)",
+            "„Welche Möglichkeiten zur Vernetzung gibt es für eine Frau Anfang 20?“ [75]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-24",
+      "title": "Wohin bei konkreten Fragen?",
+      "intro": "Diese Organisationen vertreten bzw. unterstützen Menschen im Autismusspektrum unabhängig vom Geschlecht; deshalb ausdrücklich nach Angeboten für erwachsene Frauen fragen.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Anlaufstelle und Kontakt",
+              "Wozu für Melanie?"
+            ],
+            [
+              [
+                "<b>Autismus Bremen e.V.</b><br/>Stader Straße 35, 28205 Bremen<br/>0421 4688680<br/>info@autismus-bremen.de",
+                "Allgemeine Kontaktstelle zu Therapie-/Wohn-/Selbsthilfeangeboten. Spezielle Frauenangebote erfragen; ältere Internetseite meldet unbesetzte Beratungsstelle, daher aktuellen konkreten Beratungsweg per E-Mail klären. [64]"
+              ],
+              [
+                "<b>Autismus Niedersachsen e.V.</b><br/>Postfach 1126, 29651 Walsrode<br/>LAG@autismus-niedersachsen.de",
+                "Landesweite Vernetzung; Arbeitsgruppe „Integration ins Arbeitsleben“ und Selbsthilfeverzeichnis. Aktualität konkreter Gruppen prüfen. [85]"
+              ],
+              [
+                "<b>Aspies e.V.</b><br/>Greifswalder Str. 4, 10405 Berlin<br/>verein@aspies.de<br/>aspies.de",
+                "Bundesweite Selbstvertretung von und für autistische Menschen. Selbsthilfegruppenverzeichnis und Erfahrungsaustausch; nach jungen Frauengruppen und Peer-Kontakten fragen. [70]"
+              ],
+              [
+                "<b>autSocial e.V.</b><br/>Nernstweg 32–34, 22765 Hamburg<br/>info@autsocial.de",
+                "Selbstvertretung, Online-Selbsthilfe und Open-Peer-Time; bei länger bestehender Auseinandersetzung mit Autismus ggf. „Roter Knoten“. [69, 72]"
+              ],
+              [
+                "<b>Autismus Deutschland e.V.</b><br/>Rothenbaumchaussee 15, 20148 Hamburg<br/>040 5115604 · info@autismus.de",
+                "Bundesverband: Informationen und Weitervermittlung zu Regionalverbänden, Fachangeboten und Teilhabe. Nach Frauengruppen ab 18 und Fachkräften für Erwachsene fragen. [71]"
+              ]
+            ],
+            [
+              0.47,
+              0.53
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Eine sinnvolle Reihenfolge"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Erst die KIBiS in Syke/Barnstorf als wohnortnahe Kontaktstelle und eine überregionale Frauen-Selbsthilfegruppe anschreiben. Zusätzliche Fachfragen über EUTB oder die Autismus-Vereine bündeln. Melanie muss nicht alle Kontakte nutzen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-25",
+      "title": "Gesundheitliche Hilfe ohne Masking-Druck",
+      "intro": "Belastung und Begleiterkrankungen ernst nehmen, ohne alle Beschwerden automatisch mit Autismus zu erklären.",
+      "blocks": [
+        {
+          "type": "h",
+          "args": [
+            "Was bei Frauen zusätzlich bedacht werden kann"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Eine Übersichtsarbeit zur Menstruation und psychischen Gesundheit bei autistischen Menschen berichtet über unterschiedliche sensorische, körperliche und psychosoziale Belastungen sowie Barrieren im Gesundheitswesen. Für Melanie heißt das nicht, dass solche Beschwerden vorliegen. Falls sie selbst entsprechende Veränderungen bemerkt, kann sie mit einer geeigneten behandelnden Praxis klären, was ihr hilft. [57]"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "Bei Bedarf Hausärztin, Psychotherapie, Psychiatrie oder Gynäkologie um autismussensible Kommunikation bitten. Vorab Fragen schriftlich senden; Wartezeiten, Licht, Geräusche und Untersuchungsablauf ansprechen.",
+            "Wahl einer Behandlung, Begleitperson oder Ärztin nach den persönlichen Wünschen. Unklare, starke oder neue Beschwerden medizinisch abklären, nicht nur als Burnout einordnen.",
+            "Bei bestehender gesicherter Diagnose ist eine neue Autismusdiagnostik nicht grundsätzlich erforderlich. Unterstützung für konkrete Beeinträchtigungen und Begleiterkrankungen ist wichtiger."
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Fachliche Anlaufstellen für erwachsene Menschen"
+          ]
+        },
+        {
+          "type": "table",
+          "args": [
+            [
+              "Stelle",
+              "Eignung / Einschränkung"
+            ],
+            [
+              [
+                "<b>ATZ Diepholz / Bassum</b><br/>Kontakt siehe S. 16 [18–19]",
+                "Autismusspezifische Hilfe und Begleitung; Einzelangebot für Erwachsene sowie Erfahrung mit weiblichen Autistinnen und Erschöpfung erfragen. Keine automatische psychotherapeutische oder ärztliche Behandlung."
+              ],
+              [
+                "<b>Karl-Jaspers-Klinik, Bad Zwischenahn</b><br/>Hermann-Ehlers-Str. 7, 26160<br/>0441 9615-685<br/>autismus-ambulanz@kjk.de",
+                "Fachambulanz ab 18. Laut Webseite Aufnahmestopp bis März 2027, Testtermine auf Jahre vergeben. Beratungsgespräch ohne Testung erst ab März 2027 wieder vereinbar; bei Begleiterkrankung zuerst niedergelassene Fachärzte. Keine zeitnahe Akuthilfe. [79]"
+              ],
+              [
+                "<b>Sozialpsychiatrischer Dienst</b><br/>Syke / Diepholz; siehe S. 16 [20]",
+                "Freiwillige niedrigschwellige Hilfe; bei schwieriger Versorgung oder zu belastenden Terminen Unterstützung anfragen."
+              ]
+            ],
+            [
+              0.43,
+              0.57
+            ]
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Vor dem Arzttermin:</b> „Ich bin autistisch. Bitte sagen Sie mir vorher, was passiert. Ich beantworte Fragen gern schriftlich. Bei Überlastung brauche ich eine Pause. Ich möchte selbst entscheiden, ob meine Begleitperson dabeibleibt.“"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-26",
+      "title": "Grenzen kennen, Grenzen setzen",
+      "intro": "Mobbing und Übergriffe werden nicht durch die Person verursacht, die betroffen ist. Dieser Abschnitt dient der Vorsorge und ist keine Behauptung über weitere Erlebnisse Melanies.",
+      "blocks": [
+        {
+          "type": "h",
+          "args": [
+            "Wenn Melanie sich in einer Situation nicht sicher fühlt"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "Sie darf ein Treffen verlassen, eine Berührung ablehnen, Fragen nicht beantworten und persönliche Daten zurückhalten. Sie muss ihre Diagnose nicht allen mitteilen.",
+            "Bei Mobbing in Ausbildung, Maßnahme oder Arbeit Vorfälle mit Datum und Auswirkung sachlich dokumentieren, soweit für sie zumutbar. Vertrauensperson und geeignete Beschwerdestelle einschalten. Bei akuter Gefahr 110, bei medizinischem Notfall 112.",
+            "Bei Diskriminierung oder Abwertung eigene Beratung in Anspruch nehmen; bei möglichen Rechtsansprüchen Fristen und Zuständigkeit individuell prüfen lassen."
+          ]
+        },
+        {
+          "type": "table",
+          "args": [
+            [
+              "Beratungsangebot",
+              "Wann hilfreich?"
+            ],
+            [
+              [
+                "<b>Netzwerk gegen Häusliche Gewalt im Landkreis Diepholz e.V.</b><br/>Syke: Bremer Weg 2, 28857 Syke<br/>04242 66600 · bst-syke@frauenhaus-diepholz.de<br/>Diepholz: Lange Straße 12, 49356 Diepholz<br/>05441 9923799 · bst-diepholz@frauenhaus-diepholz.de",
+                "Vertrauliche Frauen- und Mädchenberatung. Laut Anbieter neben häuslicher Gewalt und Trennung auch bei Mobbing, Stalking, Traumatisierung oder anderen belastenden Situationen. Fragen nach autismussensibler Beratung und schriftlichem Kontakt. [77]"
+              ],
+              [
+                "<b>Hilfetelefon „Gewalt gegen Frauen“</b><br/>116 016 (rund um die Uhr)<br/>onlineberatung.hilfetelefon.de",
+                "Wenn Gewalt, Übergriffe oder Unsicherheit im Raum stehen: anonyme, kostenfreie Beratung und Vermittlung, telefonisch oder digital. Kein allgemeiner Therapieersatz. [78]"
+              ],
+              [
+                "<b>Suse hilft</b><br/>suse-hilft.de",
+                "Verzeichnis für Beratungsstellen bei Gewalt an Frauen und Mädchen mit Behinderung; Angaben zu Barrierefreiheit prüfen lassen. [89]"
+              ]
+            ],
+            [
+              0.53,
+              0.47
+            ]
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Bei einer Einrichtung vorab erfragen:</b> Wer ist unabhängig ansprechbar, falls Melanie sich durch Personal, andere Teilnehmende oder Vorgesetzte verletzt oder überfordert fühlt? Gibt es eine externe Beratungsstelle und ein schriftliches, vertrauliches Beschwerdeverfahren?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-27",
+      "title": "Wer auch einzelne Menschen unterstützt",
+      "intro": "Stiftungen sind ein ergänzender Weg, kein Ersatz für gesetzliche Ansprüche. Keine der folgenden Stiftungen ist ausschließlich für autistische Frauen eingerichtet.",
+      "blocks": [
+        {
+          "type": "contact",
+          "args": [
+            "Bernhard-Hermann-Bosch-Stiftung",
+            "Höchste thematische Passung · Erwachsene ab 18 in Norddeutschland",
+            "Stiftungszweck ist die ideelle und finanzielle Förderung von Erwachsenen mit Asperger-Syndrom, besonders im Raum Hannover. Individuelle Vorhaben können beantragt werden. Ob eine heutige ASS-Diagnose und Melanies Wohnort in den Förderungskreis fallen, konkret klären.",
+            "Nordstraße 24, 31319 Sehnde (amtliches Stiftungsverzeichnis vom 04.02.2026)<br/>bhbosch-stiftung.de – Website bei Recherche nicht direkt erreichbar; amtliches Verzeichnis bestätigt Zweck und Anschrift.",
+            "„Fördern Sie ein konkretes Vorhaben einer 20-jährigen Frau im Autismusspektrum, z. B. Teilhabe oder berufliche Orientierung? Welche Voraussetzungen gelten?“ [52, 80]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Stiftung für integrative Behindertenarbeit (GiB)",
+            "Hannover · u. a. Menschen mit Autismus · Notsituationen",
+            "Die GiB beschreibt unter dem Stiftungszweck auch Hilfe für Einzelpersonen mit Behinderung in Notsituationen; die Stiftung unterstützt darüber hinaus GiB-Projekte. Keine veröffentlichten individuellen Bewilligungsbedingungen für Melanie festgestellt.",
+            "c/o GiB, Prinz-Albrecht-Ring 63, 30657 Hannover<br/>0511 6767590 · verwaltung@gib-hannover.de · sib-hannover.de",
+            "„Gibt es für eine junge Frau mit ASS in einer konkreten Notsituation Einzelfallhilfe? Ist GiB-Klientenschaft Voraussetzung?“ [81]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Karin und Walter Blüchert Gedächtnisstiftung",
+            "DACH-Region · Einzelfallhilfe für dringend notwendige einmalige Maßnahmen",
+            "Kann je nach Notlage z. B. notwendige Sach- oder Hilfsmittel fördern, wenn öffentliche Mittel nicht ausreichen. <b>Ausgeschlossen:</b> Aus-/Weiterbildungskosten, laufende Miete/Lebenshaltung, alte Rechnungen und Darlehen; keine pauschale Ausbildungsförderung.",
+            "Ballindamm 39, 20095 Hamburg<br/>info@kwb-stiftung.de · Förderformular auf kwb-stiftung.de",
+            "„Fällt dieses konkrete, noch nicht bezahlte Vorhaben in Ihre Einzelfallförderung?“ [82]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-28",
+      "title": "Geld, Beratung oder ein Angebot?",
+      "intro": "Auch eine Stiftung mit Autismusangebot ist nicht notwendigerweise eine Stiftung, die persönliche Geldleistungen bewilligt.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Organisation",
+              "Was davon ist tatsächlich bekannt?"
+            ],
+            [
+              [
+                "<b>Stiftung Linerhaus, Celle</b> [83]",
+                "Autismus- und Förderambulanz für Kinder, Jugendliche und Erwachsene. Leistungen, Beratung und Kostenträger abklären; keine individuelle Geldförderung aus dem Angebot ableiten."
+              ],
+              [
+                "<b>Eckhard Busch Stiftung</b> [53]",
+                "Hilfsorganisationen, Projekte und Wegweiser MUT ATLAS für seelische Gesundheit. Als Orientierung nutzen, keine individuelle Förderzusage behaupten."
+              ],
+              [
+                "<b>Robert-Enke-Stiftung</b> [54]",
+                "Fördert Projekte/Institutionen in ihren Stiftungszwecken; direkte Geldförderung für Privatpersonen laut Förderrichtlinie ausgeschlossen."
+              ],
+              [
+                "<b>Gesetzliche Träger</b> [6–12, 24]",
+                "Reha, Eingliederungshilfe, Pflege, Existenzsicherung und evtl. Schul-/Ausbildungsförderung zuerst prüfen. Bewilligte Leistungen und Kostenträger schriftlich klären."
+              ]
+            ],
+            [
+              0.34,
+              0.66
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Muster: unverbindliche Förderanfrage (nur mit Melanies Zustimmung)"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "„Guten Tag, ich bin 20 Jahre alt und lebe im Autismusspektrum. Ich möchte nach einer schweren Erschöpfungsphase meine selbstständige Teilhabe und eine berufliche Perspektive aufbauen. Ich interessiere mich für die Förderung eines konkreten Vorhabens: [Vorhaben und Nutzen]. Es wird derzeit geprüft, welche öffentlichen Leistungen dafür in Betracht kommen. Können Sie mir sagen, ob ein Einzelantrag in Ihrem Stiftungszweck möglich ist und welche Unterlagen bzw. Voraussetzungen gelten? Ich freue mich über eine schriftliche Rückmeldung.“",
+            "quote"
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Erst nach positiver Vorprüfung beifügen"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "Konkreter Zweck, realistischer Kostenvoranschlag; übrige Finanzierung oder noch offene Lücke. Keine erfundenen Kosten oder Diagnosen.",
+            "Falls erforderlich: Nachweis der Beeinträchtigung, finanzielle Nachweise und Bescheide anderer Träger. Sensible Unterlagen nur über den dafür vorgesehenen sicheren Weg.",
+            "Bis zur schriftlichen Zusage keine Anschaffung in Erwartung der Förderung. Ein Antrag begründet keinen Rechtsanspruch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-29",
+      "title": "Netzwerke für den ersten Arbeitsmarkt",
+      "intro": "Die Berufswahl richtet sich nach Melanies Interessen. Frauenbezogene Unterstützung kann zusätzliche Barrieren abbauen, ersetzt aber nicht die Reha-Ersteingliederung und bewilligte Ausbildungsbegleitung.",
+      "blocks": [
+        {
+          "type": "photo_side",
+          "args": [
+            "work",
+            "<b>Fachliches Können und gutes Umfeld</b><br/>Eine gute Einarbeitung bietet klare Aufgaben, Zeit zum Lernen, eine verlässliche Mentorin oder einen Mentor und verständliche Rückmeldungen. Berufswunsch und Zugang individuell prüfen."
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Autismus und Arbeit",
+            "Informationsportal für autistische Menschen, Fachkräfte und Betriebe",
+            "Praxisinformationen, Materialien, Beispiele und Hinweise für die Gestaltung von Arbeitsplätzen. Sinnvoll für Gespräche mit Ausbildungsbetrieben sowie bei späterer Beschäftigung.",
+            "autismusundarbeit.de (Onlineportal)",
+            "Materialien gemeinsam mit Reha-Beratung/BBW auswählen. Kein automatischer Vermittlungsdienst. [84]"
+          ]
+        },
+        {
+          "type": "contact",
+          "args": [
+            "Hildegardis-Verein – InklusionsGuides",
+            "Frauen mit Behinderung/chronischer oder psychischer Erkrankung und neurodivergente Personen",
+            "Auf ein späteres Stadium ausgerichtetes Programm: Studentinnen, Absolventinnen bzw. berufliche Fachkräfte beraten Arbeitgeber zur Inklusion. Neue Runde ab April 2027, Bewerbungsschluss laut Website 06.01.2027. Melanie ohne Berufsabschluss ist nicht automatisch zugangsberechtigt. Kein Ausbildungsplatz und keine Reha.",
+            "hildegardis-verein.de/projekte/inklusionsguides/<br/>Projektinformationen zum Jahrgang 2027 auf der Website.",
+            "Nach späteren Zugangsvoraussetzungen und möglichen frauenspezifischen Netzwerkhinweisen fragen. [86]"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "<b>Jobcenter Landkreis Diepholz:</b> Beauftragte für Chancengleichheit am Arbeitsmarkt (BCA) berät zu geschlechtergerechter Förderung; Angebote vor Ort und zuständigen Rehaträger koordinieren. [88]",
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-30",
+      "title": "Was könnte nach der Ausbildung folgen?",
+      "intro": "Melanie ist nicht auf einen „typischen Autismusberuf“ festgelegt. Die praktische Erprobung konkreter Arbeitsbedingungen ist entscheidend.",
+      "blocks": [
+        {
+          "type": "h",
+          "args": [
+            "Beispiele zur späteren Überprüfung"
+          ]
+        },
+        {
+          "type": "table",
+          "args": [
+            [
+              "Arbeitspfad",
+              "Wie könnte der Übergang gelingen?"
+            ],
+            [
+              [
+                "<b>IT, digitale Prozesse, Daten</b>",
+                "Wenn sie Interesse und passende Qualifikation hat: Studium/Weiterbildung oder reguläre Ausbildung und unterstütztes Praktikum. auticon beschreibt Einsatz autistischer IT-Fachkräfte mit Jobcoaching. Anforderungen, Standorte und freie Stellen prüfen; keine unmittelbare Ausbildungsgarantie. [87]"
+              ],
+              [
+                "<b>Verwaltung, Büromanagement</b>",
+                "Anerkannte reguläre Ausbildung ggf. virtuell über das Annastift (S. 10), betriebliche Einsatzphasen und passende Arbeitgeber mit planbaren Abläufen. Telefonanforderungen separat prüfen."
+              ],
+              [
+                "<b>Gestaltung, Kreativität, Technik</b>",
+                "Anhand eines selbstgewählten Projekts und betrieblicher Erprobung Interessen klären. Branchen und Arbeitsorte nicht nur nach Diagnose, sondern nach Aufgaben, Entwicklungschancen und Reizbedingungen auswählen."
+              ],
+              [
+                "<b>Andere Fach- und Dienstleistungsberufe</b>",
+                "Wenn sie Kontakt zu Kundschaft, Menschen, Tieren, Natur oder handwerkliche Tätigkeiten möchte: passende Ausbildung und realistische Sicherheits-/Kommunikationsanforderungen klären. Nicht allein aufgrund Geschlecht oder Autismus ausschließen."
+              ]
+            ],
+            [
+              0.37,
+              0.63
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Frauenbezogene Fragen beim Arbeitgeber"
+          ]
+        },
+        {
+          "type": "bullets",
+          "args": [
+            "Werden Frauen und andere Auszubildende respektvoll behandelt? Gibt es eine unabhängige Ansprechperson für Belästigung, Mobbing, Diskriminierung und Konflikte?",
+            "Darf Melanie den Arbeitsplatz vor Vertragsbeginn anschauen, schriftliche Aufgaben erhalten, Fragen stellen und notwendige Anpassungen erproben?",
+            "Gibt es eine weibliche Bezugsperson, wenn Melanie das möchte? Sind Arbeitskleidung, Toiletten, Pausen- und Rückzugsmöglichkeiten angemessen?",
+            "Sind Arbeitszeit, Vergütung, Lernmöglichkeiten und Abschluss klar? Wird bei Bedarf Jobcoaching/IFD mit dem zuständigen Träger geklärt?"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "Eine Organisation, die sich „autismusfreundlich“ nennt, ist nicht automatisch passend. Prüfen, ob die konkreten Bedingungen im realen Betrieb nachhaltig funktionieren. Die Forschung beschreibt stress- und kommunikationsbezogene Arbeitsplatzbarrieren; die spezifische Evidenz zu Frauen ist begrenzt. [56]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kapitel-31",
+      "title": "Melanies persönliche Kontaktliste",
+      "intro": "Die hier ausgewählten Schritte sollen Überforderung vermeiden. Melanie selbst entscheidet, wer etwas für sie vorbereiten darf.",
+      "blocks": [
+        {
+          "type": "table",
+          "args": [
+            [
+              "Priorität je nach Wunsch",
+              "Kontakt / Zweck"
+            ],
+            [
+              [
+                "1. Hilfe im Alltag ist dringend",
+                "EUTB Bassum, Alte Poststraße 13, 0173 4384704, info@eutb-diepholz.de. Eingliederungshilfe und ggf. Jugendhilfe gemeinsam anbahnen. [5, 10, 13]"
+              ],
+              [
+                "2. Erstes Peerangebot",
+                "AS Rockt Online (Kontaktformular) oder Hannover Frauenrunde (E-Mail) – zunächst Informationen einholen, Teilnahme freiwillig. [59, 65]"
+              ],
+              [
+                "3. Speziell für junge Frauen",
+                "LINa Lebenshilfe Seelze – Kontakt zur Ambulanz, Zugang und Möglichkeit ähnlicher Angebote klären. [58]"
+              ],
+              [
+                "4. Wohnortnahe Vernetzung",
+                "KIBiS Landkreis Diepholz, in Syke oder Barnstorf: nach passenden Gruppen/Gründungsinitiativen fragen. [63]"
+              ],
+              [
+                "5. Bildung und Arbeit",
+                "Team Reha der Agentur für Arbeit einschalten; nach BBW-Eignungsabklärung, regulärem Abschluss, digitaler Option und Kosten fragen. [6–8, 29–34]"
+              ],
+              [
+                "6. Ergänzende finanzielle Hilfe",
+                "Bernhard-Hermann-Bosch-Stiftung, bei nachvollziehbar konkretem Vorhaben nach Einzelfallförderung fragen; weitere Stiftungen nur bei passendem Zweck. [80–82]"
+              ]
+            ],
+            [
+              0.39,
+              0.61
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Melanie darf auswählen"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Ein schriftlicher Erstkontakt kann ausreichen: „Ich bin Anfang 20, autistisch und aktuell schnell erschöpft. Ich würde gerne erfahren, wie Ihr Angebot für erwachsene Frauen funktioniert. Bitte antworten Sie mir schriftlich. Ich bin noch nicht sicher, ob ich teilnehmen möchte.“"
+          ]
+        },
+        {
+          "type": "h",
+          "args": [
+            "Vor der Teilnahme: fünf Fragen"
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Passt die Altersgruppe? Brauche ich eine Diagnose oder Bewilligung? Sind Kosten, Ort bzw. Onlinezugang geklärt? Was passiert bei Überlastung? Sind Datenschutz und Umgang mit Konflikten transparent?"
+          ]
+        },
+        {
+          "type": "box",
+          "args": [
+            "<b>Kein Termindruck:</b> Die Angebote des Zukunftsplans sind Wahlmöglichkeiten, keine Liste, die Melanie vollständig abarbeiten muss. Der erste kleine Schritt darf auch nur das Lesen einer einzigen Antwort sein."
+          ]
+        },
+        {
+          "type": "para",
+          "args": [
+            "Fotos sind KI-generierte redaktionelle Symbolbilder; sie bilden weder Melanie noch benannte Einrichtungen ab. Alle Quellen sind öffentlich zugängliche Angebotsinformationen, Fachliteratur oder offizielle Gesetzes- und Behördeninformationen. Anbieter können Angebote, Termine und Voraussetzungen ändern; bitte aktuell vor einer Entscheidung bestätigen lassen. Die Vorlage von dir diente zur Ausgangsplanung; die vertiefte Recherche ergänzt und korrigiert pauschale Aussagen der Vorlage.",
+            "tiny"
+          ]
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "name": "LINa – Lebenshilfe Seelze",
+      "kind": "Junge Frauen 18–25 Jahre · online · professionell moderierter Austausch",
+      "description": "Speziell für Melanies Altersgruppe. Monatlicher, etwa einstündiger Gesprächskreis; die Teilnehmerinnen bestimmen mit, worüber gesprochen wird. <b>Wichtig:</b> Zusatzangebot für Klientinnen der Autismusförderung der Lebenshilfe Seelze; keine offene bundesweite Selbsthilfegruppe.",
+      "address": "Autismusambulanz, Altes Dorf 28, 30926 Seelze-Dedensen<br/>Nina Ve Venz · 0151 16359459 · nina.venz@lebenshilfe-seelze.de",
+      "question": "„Kann ich die Autismusförderung kennenlernen? Gibt es einen Zugangsweg aus dem Landkreis Diepholz oder ein ähnliches Angebot?“ [58]",
+      "region": "Seelze / Region Hannover",
+      "category": "Selbsthilfe",
+      "target": "frauen",
+      "mode": "online",
+      "age": "18–25",
+      "refs": [
+        58
+      ],
+      "id": "kontakt-01"
+    },
+    {
+      "name": "Gesprächsrunde für Frauen* mit Autismus – Hannover",
+      "kind": "Ab 16 Jahren (damit auch Erwachsene) · Präsenz · selbstorganisiert",
+      "description": "Auch bei Autismusverdacht offen. Austausch unter Gleichbetroffenen ohne fachliche Leitung, laut KIBIS am zweiten Mittwoch im Monat. Die Einrichtung wird als derzeit nicht barrierefrei beschrieben; konkrete sensorische Zugänglichkeit erfragen.",
+      "address": "Stadtteilzentrum Lister Turm, Walderseestraße 100, 30177 Hannover<br/>0177 6836224 · ash-gespraechsgruppe@outlook.de",
+      "question": "„Kann ich zunächst nur zuhören? Gibt es einen ruhigen Platz, eine kurze Kennenlernmöglichkeit oder Begleitung?“ [59]",
+      "region": "Hannover",
+      "category": "Selbsthilfe",
+      "target": "frauen",
+      "mode": "praesenz",
+      "age": "ab 16",
+      "refs": [
+        59
+      ],
+      "id": "kontakt-02"
+    },
+    {
+      "name": "Neurodivergente Frauen*/FLINTA* – Oldenburg",
+      "kind": "Autismus und/oder ADHS · auch Verdacht · Gruppenaufbau",
+      "description": "BeKoS führt eine entsprechende Gruppe in Gründung. Alle Altersgruppen sind willkommen. Ob inzwischen regelmäßige Treffen stattfinden, muss bestätigt werden; im Aufbau kann Melanie Bedürfnisse bei Interesse einbringen.",
+      "address": "BeKoS e.V., Lindenstraße 12 A, 26123 Oldenburg<br/>0441 884848 · info@bekos-oldenburg.de",
+      "question": "„Besteht die Gruppe inzwischen? Sind Frauen um 20 dabei, und ist ein reizarmes Kennenlernen möglich?“ [60]",
+      "region": "Oldenburg",
+      "category": "Selbsthilfe",
+      "target": "frauen",
+      "mode": "praesenz",
+      "age": "alle Altersgruppen",
+      "refs": [
+        60
+      ],
+      "id": "kontakt-03"
+    },
+    {
+      "name": "Gesprächskreis für Mädchen und Frauen – Wolfsburg",
+      "kind": "Ab 17 Jahren · mit Diagnose oder begründetem Verdacht",
+      "description": "Autismus Therapie- und Beratungszentrum veröffentlicht ein Treffen am zweiten Montag des Monats (17:00–18:30 Uhr). Eine ältere Wegweiserangabe nennt eine andere Uhrzeit. Daher unbedingt direkt bestätigen lassen.",
+      "address": "An der Grandkuhle 5, 38442 Wolfsburg<br/>maren.haas@autismus-wolfsburg.de",
+      "question": "„Gibt es Plätze für eine 20-jährige Frau? Kann ich allein oder mit einer vertrauten Person zum Erstgespräch kommen?“ [61]",
+      "region": "Wolfsburg",
+      "category": "Selbsthilfe",
+      "target": "frauen",
+      "mode": "praesenz",
+      "age": "ab 17",
+      "refs": [
+        61
+      ],
+      "id": "kontakt-04"
+    },
+    {
+      "name": "Frauen im Spektrum – Emden",
+      "kind": "Autismus und/oder ADHS · Frauen mit Verdacht willkommen",
+      "description": "Eine Frauengruppe ist im Selbsthilfeverzeichnis eingetragen, laut Eintrag monatlich am ersten Freitag (18–20 Uhr); letztes Aktualitätssignal März 2026. Termin und Existenz vor Anreise nachfragen.",
+      "address": "Paritätischer, Friedrich-Naumann-Straße 11, 26721 Emden<br/>0176 5451960 · stefanie.andres@mail.de",
+      "question": "„Gibt es bei Ihnen auch Kontakt zu anderen jungen autistischen Erwachsenen oder eine digitale Möglichkeit?“ [62]",
+      "region": "Emden",
+      "category": "Selbsthilfe",
+      "target": "frauen",
+      "mode": "praesenz",
+      "age": "Erwachsene (Alter erfragen)",
+      "refs": [
+        62
+      ],
+      "id": "kontakt-05"
+    },
+    {
+      "name": "KIBiS Landkreis Diepholz – direkt in der Region",
+      "kind": "Kontakt- und Beratungsstelle für Selbsthilfe · für alle Geschlechter",
+      "description": "Wenn kein passendes Frauenangebot vor Ort besteht, kann KIBiS bei der Suche und ggf. beim Aufbau einer Gruppe unterstützen. Eine bestehende autistische Frauengruppe in Bassum wurde nicht verifiziert.",
+      "address": "Rathaus Syke, Nienburger Str. 5, 28857 Syke · 05442 80404133<br/>IGEL e.V., Dr. Rudolf-Dunger-Str. 1, 49406 Barnstorf<br/>05442 80404131 · selbsthilfe@igel-barnstorf.de",
+      "question": "„Kennen Sie eine Gruppe für junge autistische Frauen im Landkreis, oder könnten Sie Interessierte vernetzen?“ [63]",
+      "region": "Syke / Barnstorf",
+      "category": "Selbsthilfe",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        63
+      ],
+      "id": "kontakt-06"
+    },
+    {
+      "name": "AS Rockt Online – Frauenautismus Verstehen",
+      "kind": "Bundesweit · Frauen/FLINTA* · mit oder ohne gesicherte Diagnose",
+      "description": "Standortunabhängiges Format für Austausch über Autismus. Laut Anbieter erster Mittwoch des Monats 19:00–20:30 Uhr; Aufnahme nach strukturiertem Erstkontakt. Teilnahmebedingungen einschließlich Kamera/Mikrofon erfragen; AuDHS ist nicht Schwerpunkt.",
+      "address": "Kontaktformular auf frauenautismusverstehen.de/shg-online/<br/>Vereinsverzeichniseintrag: shg.as.rockt.mitte@gmail.com (für die Mitte-Gruppe)",
+      "question": "„Ist eine stille Teilnahme zunächst möglich? Wie wird Vertraulichkeit sichergestellt?“ [65]",
+      "region": "Bundesweit",
+      "category": "Selbsthilfe",
+      "target": "frauen",
+      "mode": "online",
+      "age": "Erwachsene (Alter erfragen)",
+      "refs": [
+        65
+      ],
+      "id": "kontakt-07"
+    },
+    {
+      "name": "Das ANDERS – feste Frauengruppe",
+      "kind": "Online · Autismus, ADHS und AuDHS · auch weibliche Angehörige",
+      "description": "Austausch zu Alltag, Masking und frauenbezogenen Themen; keine gesicherte Diagnose notwendig. Aufnahme erst nach Kennenlernen in der offenen Onlinegruppe. Monatliches festes Treffen laut Website dritter Mittwoch um 19:30 Uhr (alfaview).",
+      "address": "Kontaktformular: das-anders.org/kontakt/<br/>Information: das-anders.org/fg-frauen/",
+      "question": "„Ich bin 20 und wünsche mir Austausch mit Betroffenen. Wie viele junge Frauen nehmen teil? Gibt es eine Zuhörmöglichkeit?“ [67]",
+      "region": "Bundesweit",
+      "category": "Selbsthilfe",
+      "target": "frauen",
+      "mode": "online",
+      "age": "Erwachsene (Alter erfragen)",
+      "refs": [
+        67
+      ],
+      "id": "kontakt-08"
+    },
+    {
+      "name": "Bürgeraktive Bad Vilbel / Wohnzimmer Neurodivers",
+      "kind": "Frauen ab 18 · Präsenz und virtuelle Austauschtreffen",
+      "description": "Gruppe für Frauen mit Autismus und/oder ADHS, auch begründete Selbstidentifikation. Online-Treffen laut Anbieter zweiter Freitag 17:00–18:30 Uhr. Anmeldung erforderlich; überregionale Teilnahme ausdrücklich erfragen.",
+      "address": "Haus der Begegnung, Marktplatz 2, Bad Vilbel (Präsenz)<br/>bad.vilbel@wz-nd.de",
+      "question": "„Darf ich aus Niedersachsen am virtuellen Treffen teilnehmen? Welche Regeln gelten für das erste Treffen?“ [68]",
+      "region": "Bad Vilbel / Online",
+      "category": "Selbsthilfe",
+      "target": "frauen",
+      "mode": "beides",
+      "age": "ab 18",
+      "refs": [
+        68
+      ],
+      "id": "kontakt-09"
+    },
+    {
+      "name": "ASS-Kosmonautinnen",
+      "kind": "Überregionale virtuelle Treffen · Autismus/FINTA*",
+      "description": "Münchner Selbsthilfegruppe mit Online-Treffen und einem Bildungsprogramm, teilweise auch für Nichtmitglieder. Austauschoffen für unterschiedliche Autismus-Erfahrungen. Aktuelle Termine und Aufnahme auf der Website klären.",
+      "address": "kosmonautinnen.de (Anmeldehinweise und Kalender)",
+      "question": "„Wie läuft ein erstes Online-Treffen ab? Sind Veranstaltungen für Nichtmitglieder zugänglich?“ [66]",
+      "region": "München / Online",
+      "category": "Selbsthilfe",
+      "target": "frauen",
+      "mode": "online",
+      "age": "Erwachsene (Alter erfragen)",
+      "refs": [
+        66
+      ],
+      "id": "kontakt-10"
+    },
+    {
+      "name": "Der Rote Knoten – autSocial e.V.",
+      "kind": "Online · Frauen mit längerer Auseinandersetzung mit dem eigenen Autismus",
+      "description": "<b>Nicht geeignet</b> laut Gruppe bei erstem Verdacht oder Diagnosen innerhalb der letzten zwei Jahre. Daher für Melanie nur, wenn diese Voraussetzung passt. Das ursprüngliche Hamburger Präsenzangebot wurde 2024 vorläufig geschlossen.",
+      "address": "shg-derroteknoten-online@autsocial.de<br/>autSocial e.V., Nernstweg 32–34, 22765 Hamburg",
+      "question": "„Passt mein bisheriger Umgang mit der Diagnose zu Ihrer Gruppe? Haben Sie alternativ eine Einstiegsempfehlung?“ [69, 72]",
+      "region": "Hamburg / Online",
+      "category": "Selbsthilfe",
+      "target": "frauen",
+      "mode": "online",
+      "age": "Erwachsene (Voraussetzungen beachten)",
+      "refs": [
+        69,
+        72
+      ],
+      "id": "kontakt-11"
+    },
+    {
+      "name": "Niedersächsisches Netzwerk für Frauen mit Behinderungen",
+      "kind": "Landesweites, überparteiliches Netzwerk · Selbstvertretung",
+      "description": "Austausch, Interessenvertretung und gemeinsame Aktivitäten für Frauen mit unterschiedlichen Beeinträchtigungen. Relevant bei Selbstbestimmung, Barrieren, Gleichstellung und Teilhabefragen. Keine Therapie und keine Leistungsbewilligung.",
+      "address": "Büro der Landesbeauftragten für Menschen mit Behinderungen<br/>Postfach 141, 30001 Hannover<br/>0511 120-4007 · landesbeauftragte@ms.niedersachsen.de",
+      "question": "„Gibt es Austausch oder Kontakte zu jungen autistischen Frauen, auch digital?“ [73]",
+      "region": "Niedersachsen",
+      "category": "Netzwerke",
+      "target": "frauen",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        73
+      ],
+      "id": "kontakt-12"
+    },
+    {
+      "name": "Weibernetz e.V.",
+      "kind": "Bundesweite Selbstvertretung von Frauen und Mädchen mit Beeinträchtigungen",
+      "description": "Informations- und Adressvermittlung, politische Interessenvertretung und Vernetzung zu Teilhabe und Schutz vor Diskriminierung. Kann als Wegweiser zu Landesnetzwerken und fachlichen Angeboten dienen.",
+      "address": "Samuel-Beckett-Anlage 6, 34119 Kassel<br/>0561 72885310 · info@weibernetz.de · weibernetz.de",
+      "question": "„Welche frauenbezogenen Beratungs- oder Peerangebote kennen Sie in Niedersachsen und Bremen?“ [74]",
+      "region": "Bundesweit",
+      "category": "Netzwerke",
+      "target": "frauen",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        74
+      ],
+      "id": "kontakt-13"
+    },
+    {
+      "name": "Bremer Netzwerk behinderter Frauen",
+      "kind": "Regionaler Kontakt · nicht autismusspezifisch",
+      "description": "Im Adressverzeichnis von Weibernetz geführt. Aktuelle Aktivitäten, Zugangsform und mögliche Kontakte zu Autistinnen erfragen; keine verbindlichen Treffen veröffentlicht.",
+      "address": "Kontakt über den Weibernetz-Netzwerkwegweiser für Bremen<br/>skoebsell@gmx.de (dort veröffentlichter Netzwerkkontakt)",
+      "question": "„Welche Möglichkeiten zur Vernetzung gibt es für eine Frau Anfang 20?“ [75]",
+      "region": "Bremen",
+      "category": "Netzwerke",
+      "target": "frauen",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        75
+      ],
+      "id": "kontakt-14"
+    },
+    {
+      "name": "Bernhard-Hermann-Bosch-Stiftung",
+      "kind": "Höchste thematische Passung · Erwachsene ab 18 in Norddeutschland",
+      "description": "Stiftungszweck ist die ideelle und finanzielle Förderung von Erwachsenen mit Asperger-Syndrom, besonders im Raum Hannover. Individuelle Vorhaben können beantragt werden. Ob eine heutige ASS-Diagnose und Melanies Wohnort in den Förderungskreis fallen, konkret klären.",
+      "address": "Nordstraße 24, 31319 Sehnde (amtliches Stiftungsverzeichnis vom 04.02.2026)<br/>bhbosch-stiftung.de – Website bei Recherche nicht direkt erreichbar; amtliches Verzeichnis bestätigt Zweck und Anschrift.",
+      "question": "„Fördern Sie ein konkretes Vorhaben einer 20-jährigen Frau im Autismusspektrum, z. B. Teilhabe oder berufliche Orientierung? Welche Voraussetzungen gelten?“ [52, 80]",
+      "region": "Sehnde / Norddeutschland",
+      "category": "Stiftungen",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "ab 18",
+      "refs": [
+        52,
+        80
+      ],
+      "id": "kontakt-15"
+    },
+    {
+      "name": "Stiftung für integrative Behindertenarbeit (GiB)",
+      "kind": "Hannover · u. a. Menschen mit Autismus · Notsituationen",
+      "description": "Die GiB beschreibt unter dem Stiftungszweck auch Hilfe für Einzelpersonen mit Behinderung in Notsituationen; die Stiftung unterstützt darüber hinaus GiB-Projekte. Keine veröffentlichten individuellen Bewilligungsbedingungen für Melanie festgestellt.",
+      "address": "c/o GiB, Prinz-Albrecht-Ring 63, 30657 Hannover<br/>0511 6767590 · verwaltung@gib-hannover.de · sib-hannover.de",
+      "question": "„Gibt es für eine junge Frau mit ASS in einer konkreten Notsituation Einzelfallhilfe? Ist GiB-Klientenschaft Voraussetzung?“ [81]",
+      "region": "Hannover",
+      "category": "Stiftungen",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene (Alter erfragen)",
+      "refs": [
+        81
+      ],
+      "id": "kontakt-16"
+    },
+    {
+      "name": "Karin und Walter Blüchert Gedächtnisstiftung",
+      "kind": "DACH-Region · Einzelfallhilfe für dringend notwendige einmalige Maßnahmen",
+      "description": "Kann je nach Notlage z. B. notwendige Sach- oder Hilfsmittel fördern, wenn öffentliche Mittel nicht ausreichen. <b>Ausgeschlossen:</b> Aus-/Weiterbildungskosten, laufende Miete/Lebenshaltung, alte Rechnungen und Darlehen; keine pauschale Ausbildungsförderung.",
+      "address": "Ballindamm 39, 20095 Hamburg<br/>info@kwb-stiftung.de · Förderformular auf kwb-stiftung.de",
+      "question": "„Fällt dieses konkrete, noch nicht bezahlte Vorhaben in Ihre Einzelfallförderung?“ [82]",
+      "region": "Hamburg / DACH",
+      "category": "Stiftungen",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene (Alter erfragen)",
+      "refs": [
+        82
+      ],
+      "id": "kontakt-17"
+    },
+    {
+      "name": "Autismus und Arbeit",
+      "kind": "Informationsportal für autistische Menschen, Fachkräfte und Betriebe",
+      "description": "Praxisinformationen, Materialien, Beispiele und Hinweise für die Gestaltung von Arbeitsplätzen. Sinnvoll für Gespräche mit Ausbildungsbetrieben sowie bei späterer Beschäftigung.",
+      "address": "autismusundarbeit.de (Onlineportal)",
+      "question": "Materialien gemeinsam mit Reha-Beratung/BBW auswählen. Kein automatischer Vermittlungsdienst. [84]",
+      "region": "Bundesweit",
+      "category": "Beruf",
+      "target": "alle",
+      "mode": "online",
+      "age": "Erwachsene",
+      "refs": [
+        84
+      ],
+      "id": "kontakt-18"
+    },
+    {
+      "name": "Hildegardis-Verein – InklusionsGuides",
+      "kind": "Frauen mit Behinderung/chronischer oder psychischer Erkrankung und neurodivergente Personen",
+      "description": "Auf ein späteres Stadium ausgerichtetes Programm: Studentinnen, Absolventinnen bzw. berufliche Fachkräfte beraten Arbeitgeber zur Inklusion. Neue Runde ab April 2027, Bewerbungsschluss laut Website 06.01.2027. Melanie ohne Berufsabschluss ist nicht automatisch zugangsberechtigt. Kein Ausbildungsplatz und keine Reha.",
+      "address": "hildegardis-verein.de/projekte/inklusionsguides/<br/>Projektinformationen zum Jahrgang 2027 auf der Website.",
+      "question": "Nach späteren Zugangsvoraussetzungen und möglichen frauenspezifischen Netzwerkhinweisen fragen. [86]",
+      "region": "Bundesweit",
+      "category": "Beruf",
+      "target": "frauen",
+      "mode": "unklar",
+      "age": "Studentinnen, Absolventinnen, Berufserfahrene",
+      "refs": [
+        86
+      ],
+      "id": "kontakt-19"
+    },
+    {
+      "name": "EUTB Landkreis Diepholz",
+      "kind": "Unabhängige Teilhabeberatung",
+      "description": "Erstgespräch, Planung von LTA, Assistenz, Jugendhilfe und ggf. Pflegegrad. Telefon-/Onlineberatung bzw. Hausbesuch nach Absprache. Keine Bewilligungsstelle.",
+      "address": "Alte Poststraße 13, Bassum<br/>0173 4384704 · info@eutb-diepholz.de",
+      "question": "Kann ich das Erstgespräch schriftlich vorbereiten?",
+      "region": "Bassum / Diepholz",
+      "category": "Beratung",
+      "target": "alle",
+      "mode": "beides",
+      "age": "Erwachsene",
+      "refs": [
+        5
+      ],
+      "id": "kontakt-20"
+    },
+    {
+      "name": "Agentur für Arbeit Nienburg-Verden – Team Reha",
+      "kind": "Ersteingliederung und LTA",
+      "description": "Eignungsabklärung, Vorbereitung, Ausbildung und Kostenübernahme prüfen; zuständige Stelle nach Wohnort verifizieren.",
+      "address": "0800 4 5555 00 · Nienburg-Verden.261-Reha@arbeitsagentur.de",
+      "question": "Welche Reha-Beratung ist für mich zuständig?",
+      "region": "Nienburg / Verden / Diepholz",
+      "category": "Beruf",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        6,
+        7,
+        8
+      ],
+      "id": "kontakt-21"
+    },
+    {
+      "name": "Landkreis Diepholz – Eingliederungshilfe",
+      "kind": "Alltagsassistenz, Wohnen, Gesamtplan",
+      "description": "Bedarfsgerechte Assistenz, Wohnen und Teilhabe prüfen; zum Jugendamt wegen Hilfen für junge Volljährige nach § 41 SGB VIII verweisen lassen.",
+      "address": "Niedersachsenstraße 2, Diepholz<br/>05441 976-4217 · soziales@diepholz.de",
+      "question": "Wie kann ich ein barrierearmes Beratungsgespräch und eine Bedarfsfeststellung beantragen?",
+      "region": "Diepholz",
+      "category": "Beratung",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        10,
+        13
+      ],
+      "id": "kontakt-22"
+    },
+    {
+      "name": "ATZ Diepholz (HPH BSB)",
+      "kind": "Autismusspezifische Förderung",
+      "description": "Einzelangebot für Erwachsene, Erschöpfungserfahrung und Übergangshilfe erfragen. Keine automatische psychotherapeutische Behandlung.",
+      "address": "Rathausmarkt 13, Diepholz<br/>05441 92996-28",
+      "question": "Gibt es ein Angebot für junge erwachsene Frauen?",
+      "region": "Diepholz",
+      "category": "Gesundheit",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        18,
+        19
+      ],
+      "id": "kontakt-23"
+    },
+    {
+      "name": "Sozialpsychiatrischer Dienst Landkreis Diepholz",
+      "kind": "Freiwillige niedrigschwellige Hilfe",
+      "description": "Orientierung bei psychischer Belastung und Versorgung, ggf. Hausbesuch vereinbaren. Keine Akutklinik.",
+      "address": "Diepholz 05441 976-1801 · Syke 04242 976-4636",
+      "question": "Ist ein Hausbesuch oder ein schriftlich vorbereitetes Gespräch möglich?",
+      "region": "Diepholz / Syke",
+      "category": "Gesundheit",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        20
+      ],
+      "id": "kontakt-24"
+    },
+    {
+      "name": "Autismus Bremen e.V.",
+      "kind": "Autismusverein und Anbieter",
+      "description": "Selbsthilfe, Therapie-/Wohn- und Assistenzangebote erfragen; ältere Beratungsseite meldet unbesetzte Stelle.",
+      "address": "Stader Straße 35, 28205 Bremen<br/>0421 4688680 · info@autismus-bremen.de",
+      "question": "Gibt es frauenspezifische Angebote und Beratung?",
+      "region": "Bremen",
+      "category": "Vereine",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        64,
+        51
+      ],
+      "id": "kontakt-25"
+    },
+    {
+      "name": "Autismus Niedersachsen e.V.",
+      "kind": "Landesweite Vernetzung",
+      "description": "Arbeitsgruppe Integration ins Arbeitsleben und Selbsthilfeverzeichnis.",
+      "address": "Postfach 1126, 29651 Walsrode<br/>LAG@autismus-niedersachsen.de",
+      "question": "Kennen Sie Frauenangebote und berufliche Netzwerke?",
+      "region": "Niedersachsen / Walsrode",
+      "category": "Vereine",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        85
+      ],
+      "id": "kontakt-26"
+    },
+    {
+      "name": "Aspies e.V.",
+      "kind": "Bundesweite Selbstvertretung",
+      "description": "Selbsthilfegruppenverzeichnis und Erfahrungsaustausch durch autistische Menschen.",
+      "address": "Greifswalder Str. 4, 10405 Berlin<br/>verein@aspies.de",
+      "question": "Kennen Sie Gruppen für junge Frauen, ggf. online?",
+      "region": "Bundesweit / Berlin",
+      "category": "Vereine",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        70
+      ],
+      "id": "kontakt-27"
+    },
+    {
+      "name": "autSocial e.V.",
+      "kind": "Selbstvertretung und Peer-Angebote",
+      "description": "Online-Selbsthilfe und Open-Peer-Time; Roter Knoten hat besondere Zugangsbedingungen.",
+      "address": "Nernstweg 32–34, 22765 Hamburg<br/>info@autsocial.de",
+      "question": "Welche Einstiegsangebote passen bei meiner aktuellen Belastbarkeit?",
+      "region": "Hamburg / Online",
+      "category": "Vereine",
+      "target": "alle",
+      "mode": "online",
+      "age": "Erwachsene",
+      "refs": [
+        72,
+        69
+      ],
+      "id": "kontakt-28"
+    },
+    {
+      "name": "Autismus Deutschland e.V.",
+      "kind": "Bundesverband",
+      "description": "Informationen und Vermittlung zu Regionalverbänden, Fachangeboten und Teilhabe.",
+      "address": "Rothenbaumchaussee 15, 20148 Hamburg<br/>040 5115604 · info@autismus.de",
+      "question": "Welche Fachstellen kennen Sie für Erwachsene und junge Frauen?",
+      "region": "Bundesweit / Hamburg",
+      "category": "Vereine",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        71
+      ],
+      "id": "kontakt-29"
+    },
+    {
+      "name": "Karl-Jaspers-Klinik, Bad Zwischenahn",
+      "kind": "Fachambulanz ab 18",
+      "description": "Aufnahmestopp für Diagnostik; Testtermine auf Jahre vergeben. Beratung ohne Testung erst ab März 2027 wieder vereinbar; keine zeitnahe Akuthilfe.",
+      "address": "Hermann-Ehlers-Str. 7, 26160 Bad Zwischenahn<br/>0441 9615-685 · autismus-ambulanz@kjk.de",
+      "question": "Ist eine Beratung ohne erneute Diagnostik möglich?",
+      "region": "Bad Zwischenahn / Oldenburg",
+      "category": "Gesundheit",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "ab 18",
+      "refs": [
+        79
+      ],
+      "id": "kontakt-30"
+    },
+    {
+      "name": "Netzwerk gegen Häusliche Gewalt im Landkreis Diepholz e.V.",
+      "kind": "Vertrauliche Frauen- und Mädchenberatung",
+      "description": "Bei Gewalt, Mobbing, Stalking und anderen belastenden Situationen; keine Aussage, dass Melanie davon betroffen ist.",
+      "address": "Bremer Weg 2, 28857 Syke · 04242 66600 · bst-syke@frauenhaus-diepholz.de<br/>Lange Straße 12, 49356 Diepholz · 05441 9923799 · bst-diepholz@frauenhaus-diepholz.de",
+      "question": "Ist eine autismussensible, schriftlich vorbereitete Beratung möglich?",
+      "region": "Syke / Diepholz",
+      "category": "Schutz",
+      "target": "frauen",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        77
+      ],
+      "id": "kontakt-31"
+    },
+    {
+      "name": "Hilfetelefon Gewalt gegen Frauen",
+      "kind": "Anonyme Beratung bei Gewalt",
+      "description": "Kostenfrei, rund um die Uhr telefonisch, digital nach dortigen Regeln; keine allgemeine Therapie.",
+      "address": "116 016",
+      "question": "Welche vertrauliche und barrierearme Hilfe gibt es?",
+      "region": "Bundesweit",
+      "category": "Schutz",
+      "target": "frauen",
+      "mode": "online",
+      "age": "Erwachsene",
+      "refs": [
+        78
+      ],
+      "id": "kontakt-32"
+    },
+    {
+      "name": "Suse hilft",
+      "kind": "Wegweiser für Frauen mit Behinderung",
+      "description": "Verzeichnis für Gewaltberatung; Barrierefreiheit konkret erfragen.",
+      "address": "Online-Verzeichnis",
+      "question": "Welche geeignete Beratungsstelle ist bei mir erreichbar?",
+      "region": "Bundesweit",
+      "category": "Schutz",
+      "target": "frauen",
+      "mode": "online",
+      "age": "Erwachsene",
+      "refs": [
+        89
+      ],
+      "id": "kontakt-33"
+    },
+    {
+      "name": "Nordic CAMPUS Bremen",
+      "kind": "Berufsbildungswerk",
+      "description": "Autismusspezifische Unterstützung, BvB, Ausbildung und Wohnoptionen; regulären Abschluss und Reizbedingungen prüfen.",
+      "address": "Aufnahme: 0421 2383-451",
+      "question": "Kann ich zunächst eine Eignungsabklärung und einen ruhigen Kennenlerntag machen?",
+      "region": "Bremen",
+      "category": "Beruf",
+      "target": "alle",
+      "mode": "praesenz",
+      "age": "Junge Erwachsene",
+      "refs": [
+        29,
+        30,
+        31
+      ],
+      "id": "kontakt-34"
+    },
+    {
+      "name": "DIAKOVERE Annastift Berufsbildungswerk",
+      "kind": "Berufsbildungswerk",
+      "description": "Breites Berufsangebot, Autismuskonzept, Eignung, Wohnen, verzahnte Ausbildung und virtuelles Büromanagement (über BBS Cora Berliner).",
+      "address": "0511 8603-0",
+      "question": "Welche Ausbildung oder Vorbereitung ist mit meinen Voraussetzungen möglich?",
+      "region": "Hannover",
+      "category": "Beruf",
+      "target": "alle",
+      "mode": "beides",
+      "age": "Junge Erwachsene",
+      "refs": [
+        32,
+        33,
+        34
+      ],
+      "id": "kontakt-35"
+    },
+    {
+      "name": "Bildungswerk Wittekindshof",
+      "kind": "Berufliche Bildung",
+      "description": "Strukturierte Vorbereitung und Ausbildung; Abschluss, Rückzug, Wohnform und Kosten klären.",
+      "address": "Bad Oeynhausen",
+      "question": "Welche regulären Ausbildungsabschlüsse und autismussensiblen Angebote gibt es?",
+      "region": "Bad Oeynhausen",
+      "category": "Beruf",
+      "target": "alle",
+      "mode": "praesenz",
+      "age": "Junge Erwachsene",
+      "refs": [
+        35
+      ],
+      "id": "kontakt-36"
+    },
+    {
+      "name": "CJD BBW Hamburg",
+      "kind": "Berufsbildungswerk",
+      "description": "Autismusspezifische Eignungsabklärung und BAS!C Berufsvorbereitung; konkrete Eignung und Finanzierung prüfen.",
+      "address": "Hamburg",
+      "question": "Ist ein Einstieg mit schrittweiser Ausbildungsvorbereitung möglich?",
+      "region": "Hamburg",
+      "category": "Beruf",
+      "target": "alle",
+      "mode": "praesenz",
+      "age": "Junge Erwachsene",
+      "refs": [
+        36,
+        37
+      ],
+      "id": "kontakt-37"
+    },
+    {
+      "name": "RPK Verden (Neue Burg)",
+      "kind": "Medizinisch-berufliche Rehabilitation",
+      "description": "Der Anbieter nennt mindestens vier Stunden tägliche Teilnahme und selbstständige Anreise. Keine Akutversorgung; später prüfen.",
+      "address": "04231 970800 · rpk@neue-burg.de",
+      "question": "Welche Voraussetzungen und Rückzugsmöglichkeiten bestehen?",
+      "region": "Verden",
+      "category": "Gesundheit",
+      "target": "alle",
+      "mode": "praesenz",
+      "age": "Erwachsene",
+      "refs": [
+        25
+      ],
+      "id": "kontakt-38"
+    },
+    {
+      "name": "Integrationsfachdienst (IFD) Diepholz/Verden",
+      "kind": "Berufliche Teilhabe und Arbeitsplatzsicherung",
+      "description": "Auftrag, Zugang und Kostenträger vorab klären.",
+      "address": "05441 99556-41",
+      "question": "Ist Begleitung beim betrieblichen Übergang möglich?",
+      "region": "Diepholz / Verden",
+      "category": "Beruf",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        48
+      ],
+      "id": "kontakt-39"
+    },
+    {
+      "name": "Stiftung Linerhaus",
+      "kind": "Autismus- und Förderambulanz",
+      "description": "Angebot für Kinder, Jugendliche und Erwachsene; keine individuelle Geldförderung aus dem Angebot ableiten.",
+      "address": "Celle",
+      "question": "Welche Beratung und Leistungen gibt es für Erwachsene?",
+      "region": "Celle",
+      "category": "Stiftungen",
+      "target": "alle",
+      "mode": "unklar",
+      "age": "Erwachsene",
+      "refs": [
+        83
+      ],
+      "id": "kontakt-40"
+    },
+    {
+      "name": "Eckhard Busch Stiftung",
+      "kind": "MUT ATLAS und Hilfewegweiser",
+      "description": "Informationen und Projektförderung; keine individuelle Förderzusage behaupten.",
+      "address": "Online-Wegweiser",
+      "question": "Welche regionalen Hilfeangebote sind verzeichnet?",
+      "region": "Bundesweit",
+      "category": "Stiftungen",
+      "target": "alle",
+      "mode": "online",
+      "age": "Erwachsene",
+      "refs": [
+        53
+      ],
+      "id": "kontakt-41"
+    },
+    {
+      "name": "Robert-Enke-Stiftung",
+      "kind": "Projektförderung",
+      "description": "Direkte Geldförderung für Privatpersonen laut Förderrichtlinie ausgeschlossen.",
+      "address": "Online-Information",
+      "question": "Welche Projekte und Hilfen können als Orientierung dienen?",
+      "region": "Bundesweit",
+      "category": "Stiftungen",
+      "target": "alle",
+      "mode": "online",
+      "age": "Erwachsene",
+      "refs": [
+        54
+      ],
+      "id": "kontakt-42"
+    }
+  ],
+  "sources": {
+    "1": [
+      "Ali et al. (2025): Autistic burnout, systematische Übersichtsarbeit",
+      [
+        [
+          "PubMed – PMID 41207162",
+          "https://pubmed.ncbi.nlm.nih.gov/41207162/"
+        ]
+      ]
+    ],
+    "2": [
+      "Raymaker et al. (2020): Explorative Untersuchung zu autistic burnout",
+      [
+        [
+          "PubMed – PMID 32851204",
+          "https://pubmed.ncbi.nlm.nih.gov/32851204/"
+        ]
+      ]
+    ],
+    "3": [
+      "Gemeinsamer Bundesausschuss – Soziotherapie, Voraussetzungen",
+      [
+        [
+          "G-BA: Soziotherapie",
+          "https://www.g-ba.de/themen/veranlasste-leistungen/soziotherapie/"
+        ]
+      ]
+    ],
+    "4": [
+      "Kassenärztliche Bundesvereinigung – ärztlicher Bereitschaftsdienst",
+      [
+        [
+          "116117: Abgrenzung zum Notruf 112",
+          "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
+        ]
+      ]
+    ],
+    "5": [
+      "EUTB Landkreis Diepholz – Beratungsorte und Erreichbarkeit",
+      [
+        [
+          "Standort Bassum",
+          "https://eutb-diepholz.de/standorte/bassum/"
+        ],
+        [
+          "Beratungsformen",
+          "https://eutb-diepholz.de/wie-beraten-wir/"
+        ]
+      ]
+    ],
+    "6": [
+      "Bundesagentur für Arbeit – berufliche Rehabilitation, regionale Reha-Beratung",
+      [
+        [
+          "BA: berufliche Rehabilitation",
+          "https://www.arbeitsagentur.de/menschen-mit-behinderungen/berufliche-rehabilitation"
+        ],
+        [
+          "Nienburg-Verden: Menschen mit Beeinträchtigungen",
+          "https://www.arbeitsagentur.de/vor-ort/nienburg-verden/gesundheitliche-einschraenkungen/menschen-mit-beeintraechtigungen"
+        ],
+        [
+          "Regionale Ansprechstelle Rehabilitation",
+          "https://www.arbeitsagentur.de/vor-ort/nienburg-verden/ansprechstelle-rehabilitation"
+        ]
+      ]
+    ],
+    "7": [
+      "BA – Merkblatt 12: Förderung der Teilhabe am Arbeitsleben",
+      [
+        [
+          "Merkblatt 12 (PDF)",
+          "https://www.arbeitsagentur.de/datei/merkblatt-12-teilhabe_ba015371.pdf"
+        ]
+      ]
+    ],
+    "8": [
+      "Reha-Rechtsgrundlagen – Zuständigkeit und Leistungen",
+      [
+        [
+          "§ 14 SGB IX: Zuständigkeit",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__14.html"
+        ],
+        [
+          "§ 49 SGB IX: Leistungen",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__49.html"
+        ],
+        [
+          "§ 112 SGB III: Teilhabe am Arbeitsleben",
+          "https://www.gesetze-im-internet.de/sgb_3/__112.html"
+        ]
+      ]
+    ],
+    "9": [
+      "§ 78 SGB IX – Assistenzleistungen",
+      [
+        [
+          "Gesetze im Internet",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__78.html"
+        ]
+      ]
+    ],
+    "10": [
+      "Landkreis Diepholz – Basisantrag Eingliederungshilfe Erwachsene",
+      [
+        [
+          "Antrag und Kontakt (PDF)",
+          "https://www.diepholz.de/medien/dokumente/eingliederungshilferecht_basisantrag_fuer_erwachsene.pdf"
+        ],
+        [
+          "§ 108 SGB IX: Antrag",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__108.html"
+        ]
+      ]
+    ],
+    "11": [
+      "SGB IX – Bedarf, Wünsche, Gesamtplan",
+      [
+        [
+          "§ 104: Besonderheit des Einzelfalls",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__104.html"
+        ],
+        [
+          "§ 117: Gesamtplanverfahren",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__117.html"
+        ],
+        [
+          "§ 8: Wunsch- und Wahlrecht",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__8.html"
+        ]
+      ]
+    ],
+    "12": [
+      "SGB IX – Unterstützung in Bildung und Leistungsform",
+      [
+        [
+          "§ 112: Teilhabe an Bildung",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__112.html"
+        ],
+        [
+          "§ 29: Persönliches Budget",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__29.html"
+        ]
+      ]
+    ],
+    "13": [
+      "§ 41 SGB VIII – Hilfen für junge Volljährige",
+      [
+        [
+          "Gesetze im Internet",
+          "https://www.gesetze-im-internet.de/sgb_8/__41.html"
+        ]
+      ]
+    ],
+    "14": [
+      "SGB XI – Pflegebedürftigkeit und Leistungsantrag",
+      [
+        [
+          "§ 14: Begriff der Pflegebedürftigkeit",
+          "https://www.gesetze-im-internet.de/sgb_11/__14.html"
+        ],
+        [
+          "§ 33: Leistungsvoraussetzungen",
+          "https://www.gesetze-im-internet.de/sgb_11/__33.html"
+        ]
+      ]
+    ],
+    "15": [
+      "Niedersächsisches Landesamt – Behinderung und Ausweis",
+      [
+        [
+          "Feststellungsverfahren",
+          "https://soziales.niedersachsen.de/startseite/menschen_mit_behinderung/behinderung_und_ausweis/feststellungsverfahren/antragstellung-feststellung-116.html"
+        ],
+        [
+          "Online-Antrag",
+          "https://soziales.niedersachsen.de/startseite/menschen_mit_behinderung/behinderung_und_ausweis/ls_online/ls-online-141.html"
+        ]
+      ]
+    ],
+    "16": [
+      "§ 19 SGB IX – Teilhabeplanung",
+      [
+        [
+          "Gesetze im Internet",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__19.html"
+        ]
+      ]
+    ],
+    "17": [
+      "§ 13 SGB X – Bevollmächtigte und Beistände",
+      [
+        [
+          "Gesetze im Internet",
+          "https://www.gesetze-im-internet.de/sgb_10/__13.html"
+        ]
+      ]
+    ],
+    "18": [
+      "Heilpädagogische Hilfe Bersenbrück (HPH BSB) – Autismus-Therapie",
+      [
+        [
+          "Angebote und Standort Diepholz",
+          "https://www.hph-bsb.de/hph-angebote/therapie/autismus-therapie.html"
+        ]
+      ]
+    ],
+    "19": [
+      "Autismus-Therapie Weser-Ems – Therapie und Förderung",
+      [
+        [
+          "Anbieterinformationen",
+          "https://autismus-weser-ems.de/therapie-foerderung/"
+        ]
+      ]
+    ],
+    "20": [
+      "Familienhandbuch Landkreis Diepholz – Sozialpsychiatrischer Dienst",
+      [
+        [
+          "Angebot / Kontakt",
+          "https://familienhandbuch.diepholz.de/sozialpsychiatrischer-dienst-landkreis-diepholzstandort-diepholzfachdienst-gesundheitsamt/"
+        ]
+      ]
+    ],
+    "21": [
+      "Bundesagentur für Arbeit – Gleichstellung",
+      [
+        [
+          "Voraussetzungen und Antrag",
+          "https://www.arbeitsagentur.de/menschen-mit-behinderungen/spezielle-hilfe-und-unterstuetzung/gleichstellung"
+        ]
+      ]
+    ],
+    "22": [
+      "Existenzsicherung – Begriff der Erwerbsfähigkeit und SGB XII",
+      [
+        [
+          "§ 8 SGB II",
+          "https://www.gesetze-im-internet.de/sgb_2/__8.html"
+        ],
+        [
+          "§ 19 SGB XII",
+          "https://www.gesetze-im-internet.de/sgb_12/__19.html"
+        ],
+        [
+          "§ 41 SGB XII",
+          "https://www.gesetze-im-internet.de/sgb_12/__41.html"
+        ]
+      ]
+    ],
+    "23": [
+      "Familienkasse – Kindergeld für volljähriges Kind mit Behinderung",
+      [
+        [
+          "Erklärung KG 4e (PDF)",
+          "https://www.arbeitsagentur.de/api/download/datei/erklaerung-kg4e_ba033870.pdf"
+        ],
+        [
+          "Merkblatt Kindergeld",
+          "https://www.arbeitsagentur.de/api/download/datei/kg2-merkblattkindergeld_ba034475.pdf"
+        ]
+      ]
+    ],
+    "24": [
+      "§ 3 BAföG – Fernunterricht",
+      [
+        [
+          "Gesetze im Internet",
+          "https://www.gesetze-im-internet.de/baf_g/__3.html"
+        ]
+      ]
+    ],
+    "25": [
+      "Neue Burg – RPK Verden",
+      [
+        [
+          "Angebot und Aufnahmevoraussetzungen",
+          "https://www.neue-burg.de/Rehabilitation-psychisch-kranker-Menschen"
+        ]
+      ]
+    ],
+    "26": [
+      "Zentrum für Rehabilitation und Eingliederung – RPK Osnabrück",
+      [
+        [
+          "Reha-Zentrum am Hesselkamp",
+          "https://zre-osnabrueck.de/einrichtungen/reha-zentrum-am-hesselkamp-rpk/"
+        ]
+      ]
+    ],
+    "27": [
+      "zentegra Oldenburg – psychiatrische Rehabilitation",
+      [
+        [
+          "Anbieterinformationen",
+          "https://zentegra.de/psychiatrische-rehabilitation/"
+        ]
+      ]
+    ],
+    "28": [
+      "BFW Friedehorst Bremen – berufliches Training",
+      [
+        [
+          "Training und Vorbereitung",
+          "https://www.bfw-friedehorst.de/training-und-vorbereitung/berufliches-training"
+        ]
+      ]
+    ],
+    "29": [
+      "Nordic CAMPUS Bremen – Unterstützung für Autistinnen und Autisten",
+      [
+        [
+          "Autismusbezogenes Angebot",
+          "https://www.nordic-campus.de/unterstuetzung/psychologische-unterstuetzung/menschen-mit-autismus.html"
+        ],
+        [
+          "Aufnahme: 0421 2383-451",
+          "https://www.nordic-campus.de/kontakt/fragen-zur-aufnahme.html"
+        ]
+      ]
+    ],
+    "30": [
+      "Nordic CAMPUS Bremen – Berufsvorbereitung",
+      [
+        [
+          "BvB",
+          "https://www.nordic-campus.de/berufsvorbereitung/bremen/berufsvorbereitende-bildungsmassnahme.html"
+        ]
+      ]
+    ],
+    "31": [
+      "Nordic CAMPUS Bremen – Kaufmann/-frau für Büromanagement",
+      [
+        [
+          "Ausbildungsprofil",
+          "https://www.nordic-campus.de/ausbildung/ausbildungsberufe/kaufmann-fuer-bueromanagement.html"
+        ]
+      ]
+    ],
+    "32": [
+      "DIAKOVERE Annastift BBW Hannover – Ausbildung und Termine",
+      [
+        [
+          "Berufsbildungswerk: 0511 8603-0",
+          "https://www.diakovere.de/lernen-wachsen/berufsbildungswerk/"
+        ],
+        [
+          "Aufnahmetermine 2027 (25.11.2026)",
+          "https://www.diakovere.de/fileadmin/0-3_Lernen_und_Wachsen/Berufsbildungswek/Documents/Aufnahmetermine_2027.pdf"
+        ],
+        [
+          "Autismuskonzept (PDF)",
+          "https://www.diakovere.de/fileadmin/0-3_Lernen_und_Wachsen/Berufsbildungswek/Documents/Autismuskonzept_BBW_Hannover.pdf"
+        ]
+      ]
+    ],
+    "33": [
+      "DIAKOVERE Annastift – Ausbildung, inkl. virtueller Form",
+      [
+        [
+          "Ausbildungsangebote",
+          "https://www.diakovere.de/lernen-wachsen/berufsbildungswerk/ausbildung/"
+        ]
+      ]
+    ],
+    "34": [
+      "BBS Cora Berliner – Kaufmann/-frau für Büromanagement virtuell",
+      [
+        [
+          "Bildungsangebot und Voraussetzungen",
+          "https://www.bbs-cb.de/bildungsangebot/kaufmann-frau-fuer-bueromanagement-virtuell/"
+        ]
+      ]
+    ],
+    "35": [
+      "Bildungswerk Wittekindshof – Bad Oeynhausen",
+      [
+        [
+          "Berufliche Bildung",
+          "https://www.wittekindshof.de/bww"
+        ]
+      ]
+    ],
+    "36": [
+      "CJD BBW Hamburg – autismusspezifische Eignungsabklärung",
+      [
+        [
+          "Eignungsabklärung für autistische Menschen",
+          "https://www.bbw-hamburg.de/autismus/eignungsabklaerung-fuer-autisten/"
+        ]
+      ]
+    ],
+    "37": [
+      "CJD BBW Hamburg – BAS!C",
+      [
+        [
+          "Berufsvorbereitung BAS!C für Autistinnen und Autisten",
+          "https://www.bbw-hamburg.de/autismus/basc-fuer-autisten/"
+        ]
+      ]
+    ],
+    "38": [
+      "Bundesagentur für Arbeit – Ausbildungswege",
+      [
+        [
+          "Voraussetzungen und Wege",
+          "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildungswege"
+        ]
+      ]
+    ],
+    "39": [
+      "Bundesagentur für Arbeit – Berufsvorbereitende Bildungsmaßnahme",
+      [
+        [
+          "BvB, Voraussetzungen und möglicher Schulabschluss",
+          "https://www.arbeitsagentur.de/bildung/ausbildung/berufsvorbereitende-bildungsmassnahme"
+        ]
+      ]
+    ],
+    "40": [
+      "VHS Landkreis Diepholz – Zweiter Bildungsweg",
+      [
+        [
+          "Kursprogramm und Grundbildung",
+          "https://www.vhs-diepholz.de/programm/grundbildung-1/zweiter-bildungsweg"
+        ]
+      ]
+    ],
+    "41": [
+      "Bildungsportal Niedersachsen – Nichtschülerprüfung",
+      [
+        [
+          "Staatliche externe Schulabschlussprüfung",
+          "https://bildungsportal-niedersachsen.de/schulorganisation/schulbesuch-schulpflicht/nichtschuelerpruefung"
+        ]
+      ]
+    ],
+    "42": [
+      "Bundesagentur für Arbeit – Assistierte Ausbildung",
+      [
+        [
+          "AsA: Informationen und Unterstützung",
+          "https://www.arbeitsagentur.de/bildung/einfach-erklaert/assistierte-ausbildung-einfach"
+        ]
+      ]
+    ],
+    "43": [
+      "Bundesagentur für Arbeit – Einstiegsqualifizierung",
+      [
+        [
+          "EQ für Ausbildungsbetriebe",
+          "https://www.arbeitsagentur.de/unternehmen/ausbildungsbetriebe/einstiegsqualifizierung-arbeitgeber"
+        ]
+      ]
+    ],
+    "44": [
+      "Teilzeitausbildung",
+      [
+        [
+          "§ 7a BBiG",
+          "https://www.gesetze-im-internet.de/bbig_2005/__7a.html"
+        ],
+        [
+          "BA: Ausbildung in Teilzeit",
+          "https://www.arbeitsagentur.de/bildung/ausbildung/ausbildung-in-teilzeit"
+        ]
+      ]
+    ],
+    "45": [
+      "§ 55 SGB IX – Unterstützte Beschäftigung",
+      [
+        [
+          "Gesetze im Internet",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__55.html"
+        ]
+      ]
+    ],
+    "46": [
+      "SGB IX – Budget für Arbeit und Ausbildung",
+      [
+        [
+          "§ 61: Budget für Arbeit",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__61.html"
+        ],
+        [
+          "§ 61a: Budget für Ausbildung",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__61a.html"
+        ]
+      ]
+    ],
+    "47": [
+      "Berufliche Bildung – Nachteilsausgleiche und Prüfungen",
+      [
+        [
+          "§ 65 BBiG",
+          "https://www.gesetze-im-internet.de/bbig_2005/__65.html"
+        ],
+        [
+          "IHK Hannover",
+          "https://www.ihk.de/hannover/hauptnavigation/ausbildung-und-weiterbildung/ausbildung/ausbildung-a-z/nachteilsausgleich-5292680"
+        ],
+        [
+          "IHK Bremen-Bremerhaven",
+          "https://www.ihk.de/bremen-bremerhaven/bilden-qualifizieren/berufliche-ausbildung/terminuebersichten-abschlusspruefungen/nachteilausgleich-5845656"
+        ]
+      ]
+    ],
+    "48": [
+      "Familienhandbuch LK Diepholz – Integrationsfachdienst (IFD)",
+      [
+        [
+          "IFD Persönliche Hilfen, Kontakt 05441 99556-41",
+          "https://familienhandbuch.diepholz.de/ifd-integrationsfachdienst-persoenliche-hilfen-e-v-fuer-schwerbehinderte-menschen-im-arbeitsleben/"
+        ]
+      ]
+    ],
+    "49": [
+      "§ 164 SGB IX – Pflichten des Arbeitgebers und Rechte",
+      [
+        [
+          "Gesetze im Internet",
+          "https://www.gesetze-im-internet.de/sgb_9_2018/__164.html"
+        ]
+      ]
+    ],
+    "50": [
+      "PH – Persönliche Hilfen gGmbH Diepholz",
+      [
+        [
+          "Ambulante Unterstützung / Kontakt",
+          "https://ph-dh.de/"
+        ]
+      ]
+    ],
+    "51": [
+      "Autismus Bremen – Wohnangebote",
+      [
+        [
+          "Wohnen",
+          "https://www.autismus-bremen.de/wohnen/"
+        ],
+        [
+          "Hof Meyerwiede, Langwedel",
+          "https://www.autismus-bremen.de/standorte/hof-meyerwiede/"
+        ]
+      ]
+    ],
+    "52": [
+      "Bernhard-Hermann-Bosch-Stiftung für Erwachsene mit Asperger-Syndrom",
+      [
+        [
+          "Stiftungszweck und Möglichkeit individueller Anträge",
+          "https://www.bhbosch-stiftung.de/"
+        ]
+      ]
+    ],
+    "53": [
+      "Eckhard Busch Stiftung – Hinweise und Hilfen",
+      [
+        [
+          "MUT ATLAS und Wegweiser",
+          "https://www.eckhard-busch-stiftung.de/hinweise-hilfen/"
+        ],
+        [
+          "Fördergrundsätze",
+          "https://www.eckhard-busch-stiftung.de/foerderung/"
+        ]
+      ]
+    ],
+    "54": [
+      "Robert-Enke-Stiftung – Förderrichtlinien",
+      [
+        [
+          "Antragstellung und Ausschluss individueller Geldförderung",
+          "https://www.robert-enke-stiftung.de/antragstellung"
+        ]
+      ]
+    ],
+    "55": [
+      "Systematische Übersicht: soziales Camouflaging und Autismus bei Frauen",
+      [
+        [
+          "PubMed – PMID 32926304",
+          "https://pubmed.ncbi.nlm.nih.gov/32926304/"
+        ]
+      ]
+    ],
+    "56": [
+      "Systematische Übersicht: Herausforderungen für autistische Frauen im Arbeitsleben",
+      [
+        [
+          "PubMed – PMID 27927031",
+          "https://pubmed.ncbi.nlm.nih.gov/27927031/"
+        ]
+      ]
+    ],
+    "57": [
+      "Scoping Review: Autismus, Menstruation und psychische Gesundheit (2025)",
+      [
+        [
+          "PubMed – PMID 40635787",
+          "https://pubmed.ncbi.nlm.nih.gov/40635787/"
+        ]
+      ]
+    ],
+    "58": [
+      "Lebenshilfe Seelze – LINa, Online-Gesprächskreis 18–25",
+      [
+        [
+          "Angebot / Zugang / Kontakt",
+          "https://www.lebenshilfe-seelze.de/fuer-menschen-mit-unterstuetzungsbedarf/autismusambulanz/lina/"
+        ]
+      ]
+    ],
+    "59": [
+      "KIBIS Hannover – Gesprächsrunde für Frauen* mit Autismus ab 16",
+      [
+        [
+          "Gruppenbeschreibung",
+          "https://kibis-hannover.de/selbsthilfegruppen/gespraechsrunde-fuer-frauen-mit-autismus/"
+        ],
+        [
+          "Lister Turm – Standort im Aspies-Verzeichnis",
+          "https://aspies.de/profile/?smid=56150"
+        ]
+      ]
+    ],
+    "60": [
+      "BeKoS Oldenburg – neurodivergente Frauen*/FLINTA*",
+      [
+        [
+          "Neue Gruppen / Gründung",
+          "https://www.bekos-oldenburg.de/selbsthilfe/selbsthilfegruppen-finden/neue-selbsthilfegruppegruppen"
+        ],
+        [
+          "Kontakt",
+          "https://bekos-oldenburg.de/kontakt"
+        ]
+      ]
+    ],
+    "61": [
+      "Autismus Wolfsburg – Gesprächskreis Mädchen (ab 17) und Frauen",
+      [
+        [
+          "Aktuelles und Termine",
+          "https://autismus-wolfsburg.de/aktuelles/"
+        ],
+        [
+          "Paritätischer: Wegweiser (PDF S. 48)",
+          "https://www.paritaetischer.de/fileadmin/Kreisverbaende/Wolfsburg/Selbsthilfe/Selbsthilfe_Wegweiser_WOB.pdf#page=48"
+        ]
+      ]
+    ],
+    "62": [
+      "Frauen im Spektrum (Autismus/ADHS) in Emden",
+      [
+        [
+          "Selbsthilfeverzeichnis",
+          "https://www.selbsthilfe-autismus.de/details/shg-frauen-im-spektrum-autismus-und-adhs-emden.html"
+        ]
+      ]
+    ],
+    "63": [
+      "KIBiS Landkreis Diepholz – Selbsthilfekontaktstelle",
+      [
+        [
+          "Syke, Barnstorf und Sulingen",
+          "https://selbsthilfe-landkreis-diepholz.de/kontakt/"
+        ]
+      ]
+    ],
+    "64": [
+      "Autismus Bremen e.V. – Selbsthilfe und Kontakt",
+      [
+        [
+          "Selbsthilfeangebote",
+          "https://www.autismus-bremen.de/angebot/selbsthilfe/"
+        ],
+        [
+          "Vereinskontakt",
+          "https://www.autismus-bremen.de/kontakt/"
+        ],
+        [
+          "ältere Beratungsseite: nicht besetzt",
+          "https://www.autismus-bremen.de/beratung-2/"
+        ]
+      ]
+    ],
+    "65": [
+      "Frauenautismus Verstehen – AS Rockt Online",
+      [
+        [
+          "Onlinegruppe / Aufnahme",
+          "https://frauenautismusverstehen.de/shg-online/"
+        ],
+        [
+          "Aspies-Verzeichnis",
+          "https://aspies.de/profile/?smid=54121"
+        ]
+      ]
+    ],
+    "66": [
+      "Kosmonautinnen – Selbsthilfe und Bildungsprogramm",
+      [
+        [
+          "Über uns",
+          "https://kosmonautinnen.de/Ueber-uns"
+        ],
+        [
+          "Aktuelle Termine und Anmeldung",
+          "https://kosmonautinnen.de/"
+        ]
+      ]
+    ],
+    "67": [
+      "Das ANDERS – Frauengruppe Autismus, ADHS und AuDHS",
+      [
+        [
+          "Feste Online-Gruppe",
+          "https://das-anders.org/fg-frauen/"
+        ],
+        [
+          "Kontaktformular",
+          "https://das-anders.org/kontakt/"
+        ]
+      ]
+    ],
+    "68": [
+      "Bürgeraktive Bad Vilbel e.V. – Selbsthilfegruppe für erwachsene Frauen",
+      [
+        [
+          "Gruppenbeschreibung / Termine und Kontakt",
+          "https://www.buergeraktive-bad-vilbel.de/seite/681782/autismus.html"
+        ]
+      ]
+    ],
+    "69": [
+      "autSocial – Der Rote Knoten Online und Übersicht",
+      [
+        [
+          "Online-Frauengruppe, Voraussetzungen",
+          "https://www.autsocial.de/selbsthilfegruppen/selbsthilfegruppe-der-rote-knoten-online/"
+        ],
+        [
+          "Gruppenübersicht, Präsenz geschlossen",
+          "https://www.autsocial.de/selbsthilfegruppen/"
+        ]
+      ]
+    ],
+    "70": [
+      "Aspies e.V. – Bundesverband der Selbstvertretung",
+      [
+        [
+          "Über uns",
+          "https://aspies.de/ueber-uns/"
+        ],
+        [
+          "Kontakt / Impressum",
+          "https://aspies.de/impressum/"
+        ]
+      ]
+    ],
+    "71": [
+      "Autismus Deutschland e.V. – Kontakt Bundesverband",
+      [
+        [
+          "Kontakt",
+          "https://www.autismus.de/kontakt/"
+        ]
+      ]
+    ],
+    "72": [
+      "autSocial e.V. – Selbstvertretung und Peer-Angebote",
+      [
+        [
+          "Impressum",
+          "https://www.autsocial.de/impressum/"
+        ],
+        [
+          "Mitmachen und Open-Peer-Time",
+          "https://www.autsocial.de/mitmachen/"
+        ]
+      ]
+    ],
+    "73": [
+      "Niedersächsisches Ministerium – Netzwerk für Frauen mit Behinderungen",
+      [
+        [
+          "Information / Kontakt",
+          "https://www.ms.niedersachsen.de/startseite/soziales_inklusion/soziales/inklusion_von_menschen_mit_behinderungen/netzwerk_behinderter_frauen/niedersachsisches-netzwerk-fur-frauen-mit-behinderungen-mit-uns-ist-zu-rechnen-13550.html"
+        ]
+      ]
+    ],
+    "74": [
+      "Weibernetz e.V. – Bundesnetzwerk",
+      [
+        [
+          "Angebote",
+          "https://www.weibernetz.de/unsere-angebote.html"
+        ],
+        [
+          "Impressum und Kontakt",
+          "https://www.weibernetz.de/impressum.html"
+        ]
+      ]
+    ],
+    "75": [
+      "Weibernetz e.V. – Länder-Netzwerke für Frauen mit Behinderungen",
+      [
+        [
+          "Adressen einschließlich Bremen und Niedersachsen",
+          "https://www.weibernetz.de/netzwerke-und-koordinierungsstellen-fuer-behinderte-frauen.html"
+        ]
+      ]
+    ],
+    "76": [
+      "Ministerium Niedersachsen – Material zu Gewalt und Mobbing",
+      [
+        [
+          "Materialsammlung des Frauennetzwerks",
+          "https://www.ms.niedersachsen.de/startseite/soziales_inklusion/soziales/inklusion_von_menschen_mit_behinderungen/netzwerk_behinderter_frauen/niedersachsisches-netzwerk-fur-frauen-mit-behinderungen-mit-uns-ist-zu-rechnen-13550.html"
+        ]
+      ]
+    ],
+    "77": [
+      "Netzwerk gegen Häusliche Gewalt im Landkreis Diepholz e.V.",
+      [
+        [
+          "Beratungsstellen und Kontakte",
+          "https://www.frauenhaus-diepholz.de/wer-wir-sind/beratungsstellen/"
+        ],
+        [
+          "Beratungsfragen und Themen",
+          "https://www.frauenhaus-diepholz.de/faq/faq-beratungsstellen/"
+        ]
+      ]
+    ],
+    "78": [
+      "Hilfetelefon Gewalt gegen Frauen – anonyme Beratung",
+      [
+        [
+          "Telefon",
+          "https://www.hilfetelefon.de/das-hilfetelefon/beratung/telefon-beratung/"
+        ],
+        [
+          "Onlineberatung",
+          "https://onlineberatung.hilfetelefon.de/"
+        ]
+      ]
+    ],
+    "79": [
+      "Karl-Jaspers-Klinik – Spezialambulanz für Autismusspektrumstörungen",
+      [
+        [
+          "Aufnahmestopp, Differenzierung und Kontakt",
+          "https://www.karl-jaspers-klinik.de/kliniken-ambulanzen/ambulante-angebote/ambulanz-fuer-neuronale-entwicklungsstoerung-und-autismus-spektrum-stoerung"
+        ]
+      ]
+    ],
+    "80": [
+      "Amt für regionale Landesentwicklung Leine-Weser – Stiftungsverzeichnis",
+      [
+        [
+          "Bernhard-Hermann-Bosch-Stiftung, Stand 04.02.2026 (PDF)",
+          "https://www.arl-lw.niedersachsen.de/download/104286/Stiftungsverzeichnis_Stand_04.02.2026.pdf#page=4"
+        ],
+        [
+          "Stiftung: Zweck laut Suchindex",
+          "https://www.bhbosch-stiftung.de/"
+        ]
+      ]
+    ],
+    "81": [
+      "GiB – Stiftung für integrative Behindertenarbeit",
+      [
+        [
+          "Stiftungszweck und Einzelpersonen in Notsituationen",
+          "https://www.gib-hannover.de/ueber-uns/stiftung/"
+        ],
+        [
+          "Stiftung",
+          "https://sib-hannover.de/home"
+        ]
+      ]
+    ],
+    "82": [
+      "Karin und Walter Blüchert Gedächtnisstiftung",
+      [
+        [
+          "Einzelfallförderung und Ausschlusskriterien",
+          "https://www.kwb-stiftung.de/foerderung/einzelfallfoerderung/"
+        ],
+        [
+          "Kontakt",
+          "https://www.kwb-stiftung.de/kontakt/"
+        ]
+      ]
+    ],
+    "83": [
+      "Stiftung Linerhaus – Autismus- und Förderambulanz",
+      [
+        [
+          "Angebot für Kinder, Jugendliche und Erwachsene",
+          "https://www.stiftung-linerhaus.de/arbeitsfelder/ambulante-angebote/autismus-und-foerderambulanz/"
+        ]
+      ]
+    ],
+    "84": [
+      "Autismus und Arbeit – Informationsportal zum Arbeitsleben",
+      [
+        [
+          "Materialien und Praxisinformationen",
+          "https://www.autismusundarbeit.de/"
+        ]
+      ]
+    ],
+    "85": [
+      "Autismus Niedersachsen e.V. – Integration ins Arbeitsleben",
+      [
+        [
+          "Arbeitsgruppe",
+          "https://www.autismus-niedersachsen.de/?page_id=359"
+        ],
+        [
+          "Impressum und Kontakt",
+          "https://www.autismus-niedersachsen.de/?page_id=590"
+        ],
+        [
+          "Selbsthilfegruppen",
+          "https://www.autismus-niedersachsen.de/?page_id=140"
+        ]
+      ]
+    ],
+    "86": [
+      "Hildegardis-Verein – InklusionsGuides",
+      [
+        [
+          "Projekt und Zielgruppen",
+          "https://hildegardis-verein.de/projekte/inklusionsguides/"
+        ],
+        [
+          "Neue Runde April 2027",
+          "https://hildegardis-verein.de/neuer-jahrgang-der-inklusionsguides-startet-im-april-2027/"
+        ]
+      ]
+    ],
+    "87": [
+      "auticon – IT-Arbeitsplätze und Jobcoaching",
+      [
+        [
+          "Karriere / Unterstützung",
+          "https://auticon.com/de/karriere/"
+        ],
+        [
+          "Stellenportal",
+          "https://karriere.auticon.com/"
+        ]
+      ]
+    ],
+    "88": [
+      "Jobcenter Diepholz – Chancengleichheit am Arbeitsmarkt",
+      [
+        [
+          "Angebot für Frauen",
+          "https://www.jobcenter-diepholz.de/arbeit-ausbildung/frauen/"
+        ]
+      ]
+    ],
+    "89": [
+      "Suse hilft – Verzeichnis für Gewaltberatung bei Frauen mit Behinderung",
+      [
+        [
+          "Beratungsstelle Diepholz / Informationen",
+          "https://www.suse-hilft.de/de/hilfe-in-der-naehe/organisation/beratungsstelle-fuer-frauen-und-maedchen-diepholz.html"
+        ]
+      ]
+    ]
+  }
+}

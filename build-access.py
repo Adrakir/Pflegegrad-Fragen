@@ -91,7 +91,23 @@ for n in melanie.all('details'):
  id=n.attrs['id']
  add(id,'Melanie · '+clean(next(n.all('summary')).text()),'Fiktive Antwort. '+next(n.all('p')).text(),'./melanie.html#'+id,'Melanie')
 add('system-jahre','Systemintegrator · Jahresvergleich','Übung zur Selbstversorgung mit den Regeln für 2026 und 2027.','./fallbeispiel.html#system-jahre','Jahresvergleich')
-release={'version':'2026.12.29.7','date':'29.12.2026','changes':[
+# Public future plan: no entries or state from the personal checklist.
+future=Parse((ROOT/'melanie-zukunft.html').read_text()).root
+for n in future.all('section'):
+ id=n.attrs.get('id')
+ if id not in {'erste-schritte','frauen','arbeit'}:continue
+ title=clean(next(n.all('h2')).text())
+ add('future-'+id,'Melanie · '+title,n.text(),'./melanie-zukunft.html#'+id,'Melanie · Zukunft','Autismus Frauen Teilhabe Beruf')
+for n in future.all('article'):
+ id=n.attrs.get('id','')
+ if not id.startswith('kontakt-'):continue
+ add('future-'+id,clean(next(n.all('h3')).text()),n.text(),'./melanie-zukunft.html#'+id,'Melanie · Zukunft','Autismus '+n.attrs.get('data-category','')+' '+n.attrs.get('data-target',''))
+for n in future.all('details'):
+ id=n.attrs.get('id','')
+ if not id.startswith('kapitel-'):continue
+ add('future-'+id,'Melanie · '+clean(next(n.all('summary')).text()),n.text(),'./melanie-zukunft.html#'+id,'Melanie · Zukunft','Autismus Frauen Teilhabe Beruf')
+release={'version':'2026.12.29.8','date':'29.12.2026','changes':[
+{'title': 'Melanie: Zukunft, Frauenangebote und erster Arbeitsmarkt', 'items': ['Eigenständiger bebilderter Zukunftsbereich ab 18: 42 recherchierte Kontakte mit Such- und Kombifiltern, 31 Kapitel und 89 Quellen.', 'Freiwilliger persönlicher Hilfeplan: lokale Speicherung nur auf Wunsch, Text-Export, Druck und gezieltes Löschen. Keine persönlichen Angaben in Suche oder Vorlesen.', '40-seitige PDF und vier Symbolbilder auch im optionalen öffentlichen Offline-Paket. Bisheriges Pflegegrad-Fallbeispiel bleibt erhalten.']},
 {'title': 'Pflegegradrechner: Rückfragen, offene Antworten und Bestandsschutz', 'items': ['Offene Einzelkriterien direkt aus der Auswertung öffnen. Einzelantworten ohne Verlust anderer Angaben zurücksetzen und unsichere Angaben weiterhin markieren.', 'Bei einem Wechsel der Bewertungsregeln zur Dauer erneut bestätigen; bisherige Angabe bleibt erhalten, auch in Sicherungen.', 'Niedrigere rechnerische Zuordnung bei zuvor anerkanntem Grad wird im Erwachsenenrechner und Fall Leon unmittelbar erklärt. Keine Empfehlung zur Herabstufung.', 'Bewertungsjahr und Leistungsjahr klar trennen; Links für 2026 und 2027.']},
 {'title': 'Abrechnungsassistent und Nachbarschaftshilfe', 'items': ['Leistungsjahr 2026 oder 2027 ausdrücklich auswählen; Belegliste berücksichtigt Pflegegrad, Übergangsanspruch, Leistungsart und Zahlungsweg.', 'Ambulante pflegerische Akuthilfe als eigener Weg für 2027; bisherige PDF-Bögen sind als Muster gekennzeichnet. Bei ungeklärtem Anspruch zuerst beraten lassen.', 'Checklisten und Häkchen bleiben je Auswahl auf der geöffneten Seite erhalten, veraltete Ergebnisse werden ausgeblendet. Fortschrittsanzeige und geschütztes Zurücksetzen.', 'Nachbarschaftshilfe: Mindestlohn 2027, Übergang der Anerkennung, Umwandlungsanspruch und Anzeige einer Abtretung präzisiert.']},
 {'title': 'Leistungsbudgets und Abrechnung 2027', 'items': ['Quartalswechsel behält die vier getrennten Entlastungsbeträge auf der Seite. Kein Übertrag in ein neues Quartal.', 'Neue Rechnungsvorschau trennt Teilgrenze, Jahresbetrag und Quartalsbetrag, ohne die bereits genutzten Beträge zu verändern.', 'Pflegegrad 1: ungeklärter Übergangsanspruch sichtbar; Abrechnungsrechner weisen ungedeckte Kosten aus und lehnen leere oder ungenaue Eingaben ab.', 'Altguthaben und bisherige Übertragsregel klar von den neuen Quartalsansprüchen getrennt. PDF-Abrechnungsbögen als Muster mit Stand 2026 gekennzeichnet.']},
@@ -136,11 +152,11 @@ for asset in ['app-theme.css','app-theme.js']:
  shutil.copy2(ROOT/asset,ROOT/'dist'/asset)
 theme_css=hashlib.sha256((ROOT/'app-theme.css').read_bytes()).hexdigest()[:12]
 theme_js=hashlib.sha256((ROOT/'app-theme.js').read_bytes()).hexdigest()[:12]
-for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html','melanie.html']:
+for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html','melanie.html','melanie-zukunft.html']:
  html=(ROOT/page).read_text().replace('</head>',f'<link rel="stylesheet" href="./app-access.css?v={css}"><link rel="stylesheet" href="./app-theme.css?v={theme_css}"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./assets/app-icon-192.png"></head>').replace('</body>',f'<script src="./care-reader.js?v={reader_js}"></script><script src="./app-access.js?v={js}"></script><script src="./app-theme.js?v={theme_js}"></script></body>')
  (ROOT/page).write_text(html);(ROOT/'dist'/page).write_text(html)
 # Cache only an explicit public allowlist; never cache arbitrary requests or runtime form state.
-pages=['./','./index.html','./pflegewissen.html','./fallbeispiel.html','./pflegegradrechner.html','./abrechnung.html','./gdb.html','./meine-vorbereitung.html','./kinderfall.html','./pflegezentrum.html','./pflegewerkstatt.html','./pflegecampus.html','./pflegeakademie.html','./melanie.html']
+pages=['./','./index.html','./pflegewissen.html','./fallbeispiel.html','./pflegegradrechner.html','./abrechnung.html','./gdb.html','./meine-vorbereitung.html','./kinderfall.html','./pflegezentrum.html','./pflegewerkstatt.html','./pflegecampus.html','./pflegeakademie.html','./melanie.html','./melanie-zukunft.html']
 assets=set(['./app-public.json','./manifest.webmanifest','./assets/app-icon-192.png','./assets/app-icon-512.png'])
 for page in pages[1:]:
  for url in re.findall(r'(?:src|href)="(\./[^"#]+)"',(ROOT/page[2:]).read_text()):

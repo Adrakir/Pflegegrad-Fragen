@@ -34,6 +34,7 @@ jobs:
           for test in verify.cjs verify-calculator.cjs verify-care.cjs verify-amounts.cjs verify-billing.cjs verify-improvements.cjs verify-preparation.cjs verify-usability.cjs verify-visuals.cjs verify-learning.cjs verify-explain.cjs verify-access.cjs verify-reader.cjs verify-gdb.cjs verify-workspace.cjs verify-kinderfall.cjs verify-zentrum.cjs verify-werkstatt.cjs verify-campus.cjs verify-akademie.cjs verify-therapie.cjs verify-vertiefung.cjs verify-wegweiser.cjs verify-simulation.cjs verify-verlauf.cjs verify-doku.cjs verify-plan.cjs; do
             node "$test"
           done
+          node verify-melanie-zukunft.cjs
           python check-sources.py
           python verify-melanie-pdf.py
       - name: Öffentliche Quellen technisch prüfen
@@ -66,4 +67,6 @@ jobs:
           npm install --no-package-lock --no-save playwright@1.62.1
           npx playwright install --with-deps chromium
       - name: Desktop- und mobile Browser-Regression
-        run: node verify-browser.cjs
+        run: |
+          node verify-browser.cjs
+          node verify-melanie-zukunft-browser.cjs

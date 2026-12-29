@@ -1,0 +1,23 @@
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const data=require('./melanie-zukunft-data.json'),pub=require('./app-public.json');
+const html=fs.readFileSync('melanie-zukunft.html','utf8'),sw=fs.readFileSync('sw.js','utf8');
+assert.equal(data.sections.length,31);assert.equal(data.contacts.length,42);assert.equal(Object.keys(data.sources).length,89);
+assert.equal(new Set(data.contacts.map(c=>c.id)).size,42);
+assert.equal(new Set(data.sections.map(c=>c.id)).size,31);
+assert(data.contacts.every(c=>c.refs.length&&c.refs.every(n=>data.sources[n])));
+assert(data.contacts.every(c=>html.includes('id="'+c.id+'"')));
+assert(data.sections.every(s=>html.includes('id="'+s.id+'"')));
+assert.equal((html.match(/class="mz-contact" id=/g)||[]).length,42);
+assert.equal((html.match(/data-task="/g)||[]).length,8);
+assert.equal((html.match(/id="quelle-\d+"/g)||[]).length,89);
+assert.equal(pub.records.filter(r=>r.group==='Melanie · Zukunft').length,76);
+assert.equal(pub.records.filter(r=>r.group==='Melanie').length,122);
+assert.equal(pub.records.filter(r=>r.group==='Melanie · Zukunft').filter(r=>r.url.includes('#hilfeplan')).length,0);
+for(const r of pub.records.filter(r=>r.group==='Melanie · Zukunft'))assert(html.includes('id="'+r.url.split('#')[1]+'"'));
+for(const n of ['index.html','pflegewissen.html','fallbeispiel.html','melanie.html'])assert(fs.readFileSync(n,'utf8').includes('./melanie-zukunft.html'));
+assert.equal((fs.readFileSync('melanie.html','utf8').match(/class="mq"/g)||[]).length,100);
+const files=['melanie-zukunft.html','melanie-zukunft.css','melanie-zukunft.js','assets/melanie-zukunft-cover.webp','assets/melanie-zukunft-life.webp','assets/melanie-zukunft-peer.webp','assets/melanie-zukunft-work.webp','formulare/Melanies_Zukunftsplan_Wege_in_Alltag_und_Beruf.pdf'];
+for(const name of files){assert(fs.existsSync(name),name);assert(sw.includes('./'+name),name);if(fs.existsSync('dist'))assert.deepEqual(fs.readFileSync(name),fs.readFileSync('dist/'+name),name);}
+assert(fs.readFileSync(files.at(-1)).subarray(0,5).toString()==='%PDF-');
+assert(!/__(?:CATEGORIES|CONTACTS|TASKS|SECTIONS|SOURCES)__/.test(html));assert.equal(new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1])).size,[...html.matchAll(/\bid="([^"]+)"/g)].length);
+console.log('PASS: 42 Kontakte, 31 Kapitel, 89 Quellen, 76 öffentliche Such-/Vorleseeinträge, ursprünglicher Melanie-Fall, alle 8 öffentlichen Offline-Dateien, kein privater Hilfeplan im Index.');
