@@ -25,6 +25,9 @@ const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript','.
   await p.locator('#mz-age').selectOption('');
   await p.locator('#mz-query').fill('Buergeraktive');assert.equal(await p.locator('.mz-contact:visible').count(),1);await p.locator('#mz-query').fill('');
   await p.locator('#kontakt-01 [data-mark]').click();await p.locator('#kontakt-02 [data-mark]').click();assert.equal(await p.locator('#mz-saved-count').textContent(),'2');
+  await p.locator('#mz-stage-kontakt-01').selectOption('angefragt');await p.locator('#mz-stage-kontakt-02').selectOption('pause');
+  await p.locator('#mz-saved-list [data-saved-draft="kontakt-01"]').click();assert.match(await p.locator('#mz-draft-text').inputValue(),/Autismusförderung kennenlernen/);assert.equal(await p.locator('#mz-stage-kontakt-01').inputValue(),'angefragt');await p.locator('#mz-close-draft').click();
+
   await p.locator('#mz-only-saved').check();assert.equal(await p.locator('.mz-contact:visible').count(),2);
   await p.locator('#kontakt-01 [data-draft]').click();assert(await p.locator('#mz-draft-text').isVisible());assert.match(await p.locator('#mz-draft-text').inputValue(),/unverbindlich/);const expectedQuestion=(await p.locator('#kontakt-01 details p').textContent()).replace(/\s*\[\d+(?:[–,\s]+\d+)*\]/g,'').trim().replace(/^[„“]|[“”]$/g,'');assert(expectedQuestion.length>15);assert((await p.locator('#mz-draft-text').inputValue()).includes(expectedQuestion));assert(!/\[58\]/.test(await p.locator('#mz-draft-text').inputValue()));
   await p.locator('#mz-close-draft').click();await p.locator('#mz-only-saved').uncheck();
@@ -33,14 +36,20 @@ const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript','.
   await p.locator('[data-task="0"]').check();await p.locator('#mz-notes').fill('Test: Termin schriftlich vorbereiten');assert.match(await p.locator('#mz-progress-text').textContent(),/^1 von 8/);
   assert.equal(await p.evaluate(k=>localStorage.getItem(k),key),null);
   await p.locator('#mz-remember').check();assert.notEqual(await p.evaluate(k=>localStorage.getItem(k),key),null);
-  await p.reload();assert.equal(await p.locator('#mz-saved-count').textContent(),'2');assert(await p.locator('[data-task="0"]').isChecked());assert.equal(await p.locator('#mz-notes').inputValue(),'Test: Termin schriftlich vorbereiten');
-  const dp=p.waitForEvent('download');await p.locator('#mz-export').click();const d=await dp;assert.equal(d.suggestedFilename(),'Mein_Hilfeplan.txt');assert.match(fs.readFileSync(await d.path(),'utf8'),/Test: Termin schriftlich vorbereiten/);assert.match(fs.readFileSync(await d.path(),'utf8'),/LINa/);
+  await p.reload();assert.equal(await p.locator('#mz-saved-count').textContent(),'2');assert.equal(await p.locator('#mz-stage-kontakt-01').inputValue(),'angefragt');assert.equal(await p.locator('#mz-stage-kontakt-02').inputValue(),'pause');assert(await p.locator('[data-task="0"]').isChecked());assert.equal(await p.locator('#mz-notes').inputValue(),'Test: Termin schriftlich vorbereiten');
+  const dp=p.waitForEvent('download');await p.locator('#mz-export').click();const d=await dp;assert.equal(d.suggestedFilename(),'Mein_Hilfeplan.txt');assert.match(fs.readFileSync(await d.path(),'utf8'),/Test: Termin schriftlich vorbereiten/);assert.match(fs.readFileSync(await d.path(),'utf8'),/LINa/);assert.match(fs.readFileSync(await d.path(),'utf8'),/Mein Kontaktstand: Selbst angefragt/);assert.match(fs.readFileSync(await d.path(),'utf8'),/Derzeit nicht passend/);
   await p.evaluate(()=>window.print=()=>window.dispatchEvent(new Event('afterprint')));await p.locator('#mz-print').click();assert(!(await p.locator('body').evaluate(el=>el.classList.contains('mz-plan-print'))));
   await p.locator('#mz-remember').uncheck();assert.equal(await p.evaluate(k=>localStorage.getItem(k),key),null);
-  p.once('dialog',d=>d.accept());await p.locator('#mz-clear').click();assert.equal(await p.locator('#mz-notes').inputValue(),'');assert.equal(await p.locator('#mz-saved-count').textContent(),'0');assert.equal(await p.locator('[data-task="0"]').isChecked(),false);
+  p.once('dialog',d=>d.accept());await p.locator('#mz-clear').click();assert.equal(await p.locator('#mz-notes').inputValue(),'');assert.equal(await p.locator('#mz-saved-count').textContent(),'0');
+  // Existing v1 plans without contactStages migrate without losing their entries.
+  await p.evaluate(k=>localStorage.setItem(k,JSON.stringify({checks:[true,false,false,false,false,false,false,false],notes:'Bisheriger Plan',contacts:['kontakt-01']})),key);
+  await p.reload();assert(await p.locator('[data-task="0"]').isChecked());assert.equal(await p.locator('#mz-notes').inputValue(),'Bisheriger Plan');assert.equal(await p.locator('#mz-stage-kontakt-01').inputValue(),'');assert(await p.locator('#mz-remember').isChecked());
+  p.once('dialog',d=>d.accept());await p.locator('#mz-clear').click();assert.equal(await p.evaluate(k=>localStorage.getItem(k),key),null);
+  await p.locator('.mz-start-guide summary').click();assert(await p.locator('.mz-start-guide a[href="#kontakt-20"]').isVisible());
+assert.equal(await p.locator('[data-task="0"]').isChecked(),false);
   await p.locator('#openAppSearch').click();await p.locator('#appQuery').fill('LINa Lebenshilfe Seelze');await p.locator('#appSearchResults a[href="./melanie-zukunft.html#kontakt-01"]').waitFor();await p.locator('#appSearchResults a[href="./melanie-zukunft.html#kontakt-01"]').click();assert(await p.locator('#kontakt-01').isVisible());
   await p.locator('#openAppSearch').click();await p.locator('#appQuery').fill('');await p.locator('#appSearchGroup').selectOption('Melanie · Zukunft');await p.waitForFunction(()=>document.querySelector('#appSearchCount').textContent.includes('76 Treffer'));
-  assert.equal(await p.locator('#appSearchResults article').count(),35);await p.locator('#appSearchNext').click();assert.match(await p.locator('#appSearchCount').textContent(),/36–70/);
+  assert.equal(await p.locator('#appSearchResults article').count(),35);await p.locator('#appSearchNextTop').click();assert.match(await p.locator('#appSearchCount').textContent(),/36–70/);assert.equal(await p.locator('#appSearchPageTop').textContent(),'Seite 2 von 3');
   await p.locator('#appSearchNext').click();assert.equal(await p.locator('#appSearchResults article').count(),6);
   await p.locator('#appSearchPrev').click();assert.equal(await p.locator('#appSearchResults article').count(),35);await p.locator('#appSearch [data-close-dialog]').click();
   await p.locator('#openAppReader').click();await p.locator('#readGroup').waitFor({state:'attached'});await p.waitForFunction(()=>document.querySelector('#readGroup').value==='Melanie · Zukunft');await p.locator('#appReader [data-close-dialog]').click();
@@ -51,6 +60,6 @@ const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript','.
   await p.locator('#app-theme-toggle').click();assert(await p.locator('html').evaluate(x=>x.classList.contains('wh-dark')));await p.locator('#app-theme-toggle').click();
   const pdf=await p.request.get(base+'/formulare/Melanies_Zukunftsplan_Wege_in_Alltag_und_Beruf.pdf');assert.equal(pdf.status(),200);assert.equal((await pdf.body()).subarray(0,5).toString(),'%PDF-');
   assert.deepEqual(errors,[]);await p.evaluate(()=>window.scrollTo(0,0));if(process.env.MZ_SCREENSHOT)await p.screenshot({path:process.env.MZ_SCREENSHOT});
-  console.log('PASS: Kontakte merken, Altersfilter, Anfragetext, Kapitelsuche, vollständige Suchtreffer, Filter, leere Treffer, Deep Links, Berufshilfe, Häkchen, freiwilliges Speichern/Löschen, Text-Download, Druck, App-Suche/Vorlesekontext, 4 mobile/desktop Breiten, Hell/Dunkel, 4 Bilder, PDF, keine JS-Fehler.');
+  console.log('PASS: Freiwilliger Kontaktstand, Migration alter Pläne, zwei Such-Navigationen, Kontakte merken, Altersfilter, Anfragetext, Kapitelsuche, vollständige Suchtreffer, Filter, leere Treffer, Deep Links, Berufshilfe, Häkchen, freiwilliges Speichern/Löschen, Text-Download, Druck, App-Suche/Vorlesekontext, 4 mobile/desktop Breiten, Hell/Dunkel, 4 Bilder, PDF, keine JS-Fehler.');
  }finally{await browser?.close();await new Promise(r=>server.close(r))}
 })().catch(e=>{console.error(e);process.exitCode=1});
