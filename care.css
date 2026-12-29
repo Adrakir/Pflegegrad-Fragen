@@ -37,3 +37,13 @@ body[data-print-scope]:not([data-print-scope="all"]) .topic-details{display:bloc
 .contrast .simple-language{background:#fff;border-color:#333;color:#111}
 .contrast .tour-panel{border-color:#302044}
 .large .simple-language p,.large .simple-language ul,.large .tour-panel p{font-size:1.05rem}
+/* Screen-only readability; keep the print layout light. */
+@media(max-width:680px){.large .category{font-size:.85rem}.large .tag{font-size:.7rem}.large .question-toggle{font-size:1.04rem}}
+@media(max-width:360px){.scale-marks{font-size:.65rem}}
+@media screen{
+html.wh-dark:not(.contrast) .care-main :is(.grade-picker button,.point-pill,.benefit-card,.info-card,.comparison,.comparison th:first-child,.comparison td:first-child,.calc,.module,.step,.care-faq,.quick-orient,.benefit-mobile-card,.point-scale,.deadline-figure,.practice-card,.tour-panel){background:var(--paper);color:var(--ink);border-color:var(--line)}
+html.wh-dark:not(.contrast) .care-main .grade-picker button[aria-pressed="true"]{background:#68588d;color:#fff}
+html.wh-dark:not(.contrast) .care-main .comparison tr.selected td{background:var(--light);color:var(--ink)}
+html.wh-dark:not(.contrast) .care-main .hint.warning{background:#493c2d;border-color:#96784f;color:#fff}
+.scale-seg.none,.scale-seg.g1,.scale-seg.g2{color:#29212f}
+}
