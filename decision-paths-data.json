@@ -1,0 +1,153 @@
+{
+  "future": {
+    "id": "zukunftskompass",
+    "title": "Melanies Möglichkeiten ausprobieren",
+    "intro": "Fünf erfundene Alltagssituationen. Melanie entscheidet selbst, ob und wie sie etwas ausprobiert. Öffnen Sie mehrere Wege und vergleichen Sie, welche Unterstützung und Ausstiegsmöglichkeiten dazugehören. Es gibt keinen Punktwert, keinen Zeitplan und keinen vorgeschriebenen Weg in den Beruf.",
+    "labels": ["Einordnung", "Entlastung / Unterstützung", "Möglicher nächster Schritt"],
+    "cases": [
+      {
+        "id": "kraft",
+        "title": "Ein Tag mit wenig Kraft",
+        "image": "melanie-zukunft-cover.webp",
+        "caption": "Symbolbild · Ruhe und Rückzug",
+        "scene": "Melanie hatte für heute einen kleinen Spaziergang geplant. Nach dem Aufstehen merkt sie, dass sie sich erschöpft fühlt. Sie möchte trotzdem selbst über ihren Tag entscheiden.",
+        "voice": "Ich möchte weder gedrängt werden noch alles für mich entschieden bekommen.",
+        "prompt": "Welche Möglichkeit möchte Melanie heute erwägen?",
+        "choices": [
+          {"title":"Heute ausruhen","feedback":"Erholung ist auch dann ein gültiger Weg, wenn ein anderer Termin geplant war. Das ist kein Rückschritt.","support":"Eine vertraute Person kann auf Wunsch eine Nachricht absagen oder einen ruhigen Rückzugsort ermöglichen.","next":"Den Plan ohne Rechtfertigung ändern. Morgen neu entscheiden, nicht automatisch nachholen."},
+          {"title":"Eine sehr kleine Aktivität wählen","feedback":"Melanie kann selbst eine kurze, angenehme Aktivität auswählen, sofern sie sich dazu in der Lage fühlt.","support":"Ort, Dauer und Begleitung vorher selbst festlegen; jederzeit abbrechen dürfen.","next":"Danach fragen: War es angenehm, oder brauche ich mehr Ruhe? Keine feste Steigerung."},
+          {"title":"Um Hilfe beim Alltag bitten","feedback":"Eine Aktivität ist nicht wichtiger als Essen, Körperpflege, Ruhe oder andere persönliche Bedürfnisse.","support":"Melanie entscheidet, welche konkrete Hilfe sie gerade möchte und was sie selbst übernehmen kann.","next":"Einen Wunsch in einem kurzen Satz oder schriftlich ausdrücken. Hilfeplan nur auf Wunsch nutzen."}
+        ],
+        "links":[["Mein freiwilliger Hilfeplan","#hilfeplan"],["Weg in den Alltag","#erste-schritte"]]
+      },
+      {
+        "id":"gruppe",
+        "title":"Eine Frauengruppe kennenlernen",
+        "image":"melanie-zukunft-peer.webp",
+        "caption":"Symbolbild · Begegnung ohne Teilnahmedruck",
+        "scene":"Melanie interessiert sich für den Austausch mit autistischen Frauen. Ein erstes Gruppentreffen erscheint gleichzeitig spannend und anstrengend.",
+        "voice":"Ich möchte erst wissen, wie so ein Treffen abläuft.",
+        "prompt":"Welche Form des Kennenlernens könnte sie sich vorstellen?",
+        "choices":[
+          {"title":"Zunächst schriftlich nachfragen","feedback":"Informationen im Voraus können die Entscheidung erleichtern. Eine Anfrage verpflichtet zu keiner Teilnahme.","support":"Fragen nach Dauer, Gruppengröße, Pausen, Kamera und Möglichkeit zum Zuhören vorbereiten.","next":"Einen Entwurf in der Kontaktliste ansehen und erst selbst entscheiden, ob sie ihn verschickt."},
+          {"title":"Einmal unverbindlich teilnehmen","feedback":"Eine Begegnung kann wertvoll sein, wenn Melanie sie selbst möchte und die Bedingungen vorher passen.","support":"Vorher klären, ob eine Begleitung oder das Verlassen der Gruppe ohne Erklärung möglich ist.","next":"Danach in Ruhe überlegen, ob sie wiederkommen möchte. Keine Verpflichtung für weitere Termine."},
+          {"title":"Erst später entscheiden","feedback":"Auch eine interessante Gruppe muss nicht sofort besucht werden.","support":"Eine vertraute Person kann die Informationen für später mit ihr zusammentragen, ohne Anmeldung.","next":"Kontaktprofil auf Wunsch merken oder einfach schließen. Kein fester Wiedervorlagetermin erforderlich."}
+        ],
+        "links":[["Frauenangebote und Austausch","#frauen"],["Kontakte suchen","#kontakte"]]
+      },
+      {
+        "id":"interessen",
+        "title":"Interessen und Stärken erkunden",
+        "image":"melanie-zukunft-work.webp",
+        "caption":"Symbolbild · Ein selbstgewähltes Projekt",
+        "scene":"Melanie interessiert sich für die Arbeit am Computer und kreative Projekte. Sie weiß noch nicht, ob daraus ein Beruf werden soll.",
+        "voice":"Ich möchte ausprobieren, ohne gleich etwas leisten oder beweisen zu müssen.",
+        "prompt":"Wie könnte sie das Interesse weiter erkunden?",
+        "choices":[
+          {"title":"Ein privates Hobbyprojekt beginnen","feedback":"Ein Hobby darf Freude machen, ohne in eine Ausbildung verwandelt werden zu müssen.","support":"Eine kleine, frei gewählte Aufgabe ohne Abgabetermin und ohne Bewertung.","next":"Wenn sie möchte, notieren, was ihr gefallen hat; das Ergebnis muss niemand sehen."},
+          {"title":"Informationen zu einem Beruf ansehen","feedback":"Orientierung ist noch keine Festlegung. Tätigkeiten, Arbeitsumfeld und die eigenen Wünsche gehören zusammen.","support":"Berufsbeschreibungen, Arbeitszeiten und mögliche Aufgaben in Ruhe mit einer vertrauten Person vergleichen.","next":"Eine Frage für eine unverbindliche Beratung notieren oder die Informationen später weiter ansehen."},
+          {"title":"Eine ruhige Beratung vorbereiten","feedback":"Melanie kann Fragen stellen, auch wenn sie noch kein Berufsziel benennen kann.","support":"Schriftliche Vorbereitung, Begleitperson oder ein kurzer Termin können nach ihren Wünschen angefragt werden.","next":"Zuerst klären, was ein Beratungsangebot umfasst; keine Zusage zu einer Maßnahme geben müssen."}
+        ],
+        "links":[["Ausbildung und Beruf","#arbeit"],["Beratung und Kontakte","#kontakte"]]
+      },
+      {
+        "id":"arbeitsplatz",
+        "title":"Ein mögliches Arbeitsumfeld",
+        "image":"melanie-zukunft-work.webp",
+        "caption":"Symbolbild · Gemeinsam Bedingungen besprechen",
+        "scene":"Melanie hat ein interessantes Tätigkeitsfeld gefunden. Sie möchte wissen, wie Aufgaben erklärt werden, ob es einen ruhigen Arbeitsplatz gibt und wie auf unerwartete Änderungen reagiert wird.",
+        "voice":"Nicht nur die Tätigkeit, auch die Bedingungen müssen für mich passen.",
+        "prompt":"Welchen nächsten Schritt könnte sie wählen?",
+        "choices":[
+          {"title":"Vorab Fragen stellen","feedback":"Ein realistischer Einblick in Aufgaben und Arbeitsbedingungen hilft ihr bei der eigenen Entscheidung.","support":"Konkrete Fragen nach Ansprechpartnern, Pausen, Einarbeitung, Arbeitsort und schriftlichen Aufgaben stellen.","next":"Die Antworten in Ruhe vergleichen; offenlassen, ob sie den Betrieb kennenlernen möchte."},
+          {"title":"Einen kurzen Kennenlerntermin erfragen","feedback":"Ein Kennenlernen kann Orientierung bieten, ist aber keine Aussage über dauerhafte Belastbarkeit.","support":"Dauer, Ablauf, Begleitung, Rückzugsmöglichkeit und Ende vorher absprechen.","next":"Nach dem Termin auch die Zeit danach berücksichtigen. Keine automatische Verlängerung."},
+          {"title":"Alternativen mit Beratung vergleichen","feedback":"Wenn Bedingungen nicht passen, bedeutet das nicht, dass alle beruflichen Möglichkeiten ausgeschlossen sind.","support":"Reha- oder Teilhabeberatung kann mit ihr unterschiedliche Wege und Rahmenbedingungen besprechen.","next":"Eine Alternative auswählen, wenn und wann sie sich das vorstellen kann."}
+        ],
+        "links":[["Berufliche Möglichkeiten","#arbeit"],["Kontakte und Beratungsangebote","#kontakte"]]
+      },
+      {
+        "id":"pause",
+        "title":"Ein Plan passt nicht mehr",
+        "image":"melanie-zukunft-life.webp",
+        "caption":"Symbolbild · Zeit und verlässliche Begleitung",
+        "scene":"Ein freiwillig gewählter Termin war anstrengender als erwartet. Melanie fühlt sich danach überfordert. Die vereinbarte Aktivität soll eigentlich nächste Woche wiederholt werden.",
+        "voice":"Ich brauche die Möglichkeit, Pläne zu verändern.",
+        "prompt":"Welche Veränderung möchte sie in Betracht ziehen?",
+        "choices":[
+          {"title":"Den Termin zunächst pausieren","feedback":"Ein geänderter Plan ist kein Scheitern. Die Teilnahme bleibt freiwillig.","support":"Auf Wunsch einen Termin absagen lassen und ausreichend Ruhe ohne neue Aufgaben ermöglichen.","next":"Erst nach eigener Entscheidung wieder Kontakt aufnehmen. Kein Nachholzwang."},
+          {"title":"Die Bedingungen neu aushandeln","feedback":"Nicht immer muss das ganze Ziel aufgegeben werden; manchmal passt eine andere Form besser.","support":"Mit der Ansprechperson beispielsweise kürzere Dauer, schriftliche Planung oder ruhigere Bedingungen besprechen.","next":"Nur mit Melanies Zustimmung eine neue Vereinbarung ausprobieren und danach erneut überprüfen."},
+          {"title":"Einen anderen Weg wählen","feedback":"Das ursprüngliche Ziel darf sich ändern. Teilhabe hat auch jenseits eines Berufsziels einen eigenen Wert.","support":"Mit einer vertrauten Person Alternativen anschauen, ohne einen neuen Termin festzulegen.","next":"Den Hilfeplan freiwillig anpassen oder das Thema vorerst ruhen lassen."}
+        ],
+        "links":[["Melanies Hilfeplan","#hilfeplan"],["Vollständiger Wegweiser","#wissen"]]
+      }
+    ]
+  },
+  "campus": {
+    "id":"praxisentscheidungen",
+    "title":"Praxisentscheidungen im Pflegealltag",
+    "intro":"Fünf erfundene Situationen für Auszubildende und Praxisanleitende. Lesen Sie den Fall, vergleichen Sie mehrere Vorgehensweisen und begründen Sie Ihre Wahl im Unterricht. Die Rückmeldungen beziehen sich auf Kommunikation, Beobachtung und Zusammenarbeit – keine Anleitung zu medizinischen Maßnahmen und keine Prüfungsnote.",
+    "labels":["Fachliche Einordnung","So könnte die Kommunikation aussehen","Beobachten und auswerten"],
+    "cases":[
+      {
+        "id":"beobachtung","title":"Beobachtung statt Bewertung","image":"alltag-betreuung.webp","caption":"Symbolbild · Zuhören und Beobachten",
+        "scene":"Frau Weber hatte vereinbart, sich morgens selbst anzuziehen. Heute bleibt sie zunächst sitzen. Sie sagt: „Ich weiß nicht, womit ich anfangen soll.“ Nach zwei Erinnerungen beginnt sie selbst, den Pullover anzuziehen.",
+        "voice":"Bitte beschreiben Sie genau, was passiert ist.",
+        "prompt":"Welche Dokumentation ist für die Übergabe hilfreich?",
+        "choices":[
+          {"title":"„Frau Weber war unmotiviert.“","feedback":"Das ist eine Interpretation. Sie sagt nicht, welche Hilfe tatsächlich nötig war oder welche Schritte selbstständig gelangen.","support":"Nachfragen, ohne Motivation zu unterstellen: „Was würde Ihnen beim Anfang helfen?“","next":"Konkrete Handlung, Äußerung und Unterstützung getrennt festhalten; eigene Deutungen kennzeichnen."},
+          {"title":"„Nach zwei Erinnerungen zog sie den Pullover selbst an.“","feedback":"Das beschreibt die beobachtete Unterstützung und eine erhaltene Fähigkeit. Die wörtliche Äußerung und der Zeitpunkt ergänzen den Verlauf.","support":"„Ich sehe, dass Sie den Pullover selbst anziehen. Möchten Sie beim nächsten Schritt einen Hinweis?“","next":"Bei der Übergabe Zeitpunkt, beobachtete Handlung, benötigten Hinweis und selbstständige Schritte nennen."},
+          {"title":"„Frau Weber braucht immer vollständige Hilfe.“","feedback":"Die Aussage verallgemeinert einen einzelnen Morgen und widerspricht der beobachteten selbstständigen Handlung.","support":"Gemeinsam klären, welches Maß an Hilfe in dieser Situation gewünscht ist.","next":"Den Verlauf individuell beobachten und nicht von einem Ereignis auf alle Tage schließen."}
+        ],
+        "links":[["Praxisstationen","#praxis"],["Dokumentationswerkstatt","./pflegeakademie.html"]]
+      },
+      {
+        "id":"uebergabe","title":"Eine Übergabe klar strukturieren","image":"zentrum-team.webp","caption":"Symbolbild · Austausch im Team",
+        "scene":"Herr Klein lebt in einer betreuten Wohnform. Beim Frühstück sagte er, dass er heute eine Pause brauche. Er bat um einen späteren Gesprächstermin. Die Kollegin im nächsten Dienst kennt die Vereinbarung noch nicht.",
+        "voice":"Ich möchte, dass meine Abmachung nicht verloren geht.",
+        "prompt":"Wie lässt sich die Vereinbarung zuverlässig übergeben?",
+        "choices":[
+          {"title":"Nur sagen: „Heute schwierig“","feedback":"Die Bewertung ist zu ungenau. Es fehlen beobachteter Anlass, Wunsch und die vereinbarte Handlung.","support":"Statt eines pauschalen Etiketts den eigenen Worten des Bewohners Raum geben.","next":"In der Übergabe Situation, relevante Vereinbarung und offenen nächsten Schritt benennen."},
+          {"title":"Die konkrete Vereinbarung übergeben","feedback":"Eine sachliche Übergabe benennt den Wunsch, was bereits vereinbart wurde und was noch abzusprechen ist.","support":"„Herr Klein bat beim Frühstück um eine Pause und ein späteres Gespräch. Eine Uhrzeit ist noch offen.“","next":"Die Kollegin kann bestätigen, dass sie den Wunsch verstanden hat, und die Uhrzeit mit Herrn Klein klären."},
+          {"title":"Die gesamte private Vorgeschichte erzählen","feedback":"Unnötige private Einzelheiten können von der relevanten Vereinbarung ablenken. Es geht um den für die Aufgabe benötigten Kontext.","support":"Nur erforderliche Informationen über den vereinbarten, geeigneten Übergabeweg austauschen.","next":"Im Team reflektieren, was für die nächste Aufgabe wirklich relevant ist."}
+        ],
+        "links":[["Strukturierte Übergabe","#praxis"],["Praxisanleitung","#ausbildung"]]
+      },
+      {
+        "id":"selbstbestimmung","title":"Unterstützen, ohne zu übernehmen","image":"alltag-kueche.webp","caption":"Symbolbild · Selbstgewählte Alltagstätigkeit",
+        "scene":"Frau Demir möchte sich ein Getränk selbst einschenken. Die Kanne steht außerhalb ihrer Reichweite. Sie bittet darum, dass die Kanne näher gestellt wird.",
+        "voice":"Den Rest möchte ich selbst machen.",
+        "prompt":"Wie kann die Auszubildende die selbstgewählte Tätigkeit unterstützen?",
+        "choices":[
+          {"title":"Das Getränk ungefragt vollständig einschenken","feedback":"Das übernimmt mehr als erbeten und lässt die gewünschte selbstständige Handlung entfallen.","support":"Zunächst die ausdrücklich gewünschte Unterstützung absprechen.","next":"In der Reflexion unterscheiden: Welche Handlung war möglich und welche Hilfe wurde gewünscht?"},
+          {"title":"Die gewünschte Hilfe abstimmen","feedback":"Die Auszubildende respektiert den Wunsch und klärt, wie sie im vereinbarten Rahmen helfen kann.","support":"„Soll ich die Kanne hierhin stellen? Sagen Sie bitte, falls Sie weitere Unterstützung wünschen.“","next":"Beobachten, welche Handlung selbst gelingt, und nur bei Bedarf weitere Hilfe anbieten."},
+          {"title":"Gar nicht helfen, um Selbstständigkeit zu fördern","feedback":"Selbstständigkeit bedeutet nicht, Unterstützung zu verweigern. Die konkrete Bitte gehört zur Situation.","support":"Den Wunsch ernst nehmen und gemeinsam nach einer passenden Lösung suchen.","next":"Mit Frau Demir besprechen, ob die Hilfe ihren Bedürfnissen entsprach."}
+        ],
+        "links":[["Pflegeplanung und Praxis","#praxis"],["Mein Alltag","#selbst"]]
+      },
+      {
+        "id":"reize","title":"Kommunikation in einer belastenden Umgebung","image":"alltag-spaziergang.webp","caption":"Symbolbild · Eine ruhige Gesprächsmöglichkeit",
+        "scene":"Eine junge Person sagt während eines Lernbesuchs, dass die vielen Geräusche sie überfordern. Sie möchte Fragen lieber schriftlich beantworten und das Gespräch später fortsetzen.",
+        "voice":"Ich kann gerade nicht gut zuhören. Bitte schreiben Sie mir die Fragen auf.",
+        "prompt":"Wie könnte die Auszubildende angemessen reagieren?",
+        "choices":[
+          {"title":"Die Fragen lauter und schneller wiederholen","feedback":"Das geht am geäußerten Wunsch vorbei. Lautere oder zusätzliche Fragen können die Situation weiter erschweren.","support":"Das Gespräch unterbrechen und nach der gewünschten Kommunikationsform fragen.","next":"Mit der Person abstimmen, wann und in welcher Form sie fortsetzen möchte."},
+          {"title":"Schriftliche Fragen und eine Pause anbieten","feedback":"Das orientiert sich am konkret geäußerten Wunsch. Die Person entscheidet, ob sie jetzt oder später antworten möchte.","support":"„Ich schreibe die Fragen auf. Möchten Sie sie später in Ruhe ansehen?“","next":"Bei der nächsten Begegnung nachfragen, ob die vereinbarte Form hilfreich war."},
+          {"title":"Nur mit der Begleitperson weitersprechen","feedback":"Eine Begleitung kann unterstützen, ersetzt aber nicht automatisch die eigene Stimme der Person.","support":"Erfragen, ob und wie die Begleitperson einbezogen werden soll.","next":"Die gewünschte Form der Beteiligung respektieren und erneut gemeinsam abstimmen."}
+        ],
+        "links":[["Therapie und Teilhabe","#therapie"],["Melanies Zukunftsplan","./melanie-zukunft.html#zukunftskompass"]]
+      },
+      {
+        "id":"reflexion","title":"Ein Pflegeziel gemeinsam überprüfen","image":"campus-lernen.webp","caption":"Symbolbild · Gemeinsame Reflexion im Lernen",
+        "scene":"Ein gemeinsam vereinbartes Ziel war, dass Herr Braun seine Alltagsschritte mit einer schriftlichen Liste plant. Er sagt, die Liste sei zu lang. Drei Schritte kann er gut nutzen, den Rest überspringt er.",
+        "voice":"Die ersten drei Punkte helfen mir. Alles andere ist mir zu viel.",
+        "prompt":"Wie lässt sich die Hilfe gemeinsam weiterentwickeln?",
+        "choices":[
+          {"title":"Die Liste unverändert lassen","feedback":"Das ignoriert die Rückmeldung. Ein vereinbartes Ziel sollte anhand der Erfahrungen gemeinsam überprüft werden.","support":"Nach den tatsächlich hilfreichen Teilen fragen.","next":"Das bisherige Ziel und die beobachteten Ergebnisse in der Anleitung besprechen."},
+          {"title":"Die hilfreichen drei Schritte gemeinsam auswählen","feedback":"Das nutzt die Rückmeldung und lässt Herrn Braun an der Anpassung mitwirken.","support":"„Welche drei Schritte möchten Sie behalten? Sollen andere Punkte erst einmal wegfallen?“","next":"Gemeinsam einen passenden Zeitpunkt zur erneuten Rückmeldung vereinbaren, ohne starre Vorgaben."},
+          {"title":"Die gesamte Liste sofort abschaffen","feedback":"Auch das würde seine Aussage über die hilfreichen drei Punkte übergehen.","support":"Zuerst nachfragen, was erhalten bleiben soll und was geändert werden möchte.","next":"In der Reflexion festhalten, was sich als hilfreich erwiesen hat."}
+        ],
+        "links":[["Therapie- und Alltagsschritte","#therapie"],["Unterricht und Praxisanleitung","#ausbildung"]]
+      }
+    ]
+  }
+}

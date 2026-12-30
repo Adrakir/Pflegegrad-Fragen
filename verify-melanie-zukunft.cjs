@@ -11,9 +11,26 @@ assert(data.sections.every(s=>html.includes('id="'+s.id+'"')));
 assert.equal((html.match(/class="mz-contact" id=/g)||[]).length,42);
 assert.equal((html.match(/data-task="/g)||[]).length,8);
 assert.equal((html.match(/id="quelle-\d+"/g)||[]).length,89);
-assert.equal(pub.records.filter(r=>r.group==='Melanie · Zukunft').length,76);
+assert.equal(pub.records.filter(r=>r.group==='Melanie · Zukunft').length,82);
 assert.equal(pub.records.filter(r=>r.group==='Melanie').length,122);
 assert.equal(pub.records.filter(r=>r.group==='Melanie · Zukunft').filter(r=>r.url.includes('#hilfeplan')).length,0);
+assert.equal(pub.records.filter(r=>r.id.startsWith('future-decision-')).length,5);
+assert(pub.records.some(r=>r.id==='future-zukunftskompass'));
+const decisions=require('./decision-paths-data.json');
+for(const [key,d] of Object.entries(decisions)){
+ const page=key==='future'?'melanie-zukunft.html':'pflegecampus.html',doc=fs.readFileSync(page,'utf8');
+ assert.equal(d.cases.length,5);assert.equal(new Set(d.cases.map(c=>c.id)).size,5);
+ assert.equal((doc.match(/class="dp-choice"/g)||[]).length,15);
+ assert.equal((doc.match(/class="dp-card"/g)||[]).length,45);
+ for(const c of d.cases){assert.equal(c.choices.length,3);assert.equal(new Set(c.choices.map(ch=>ch.feedback)).size,3);
+  assert(doc.includes('id="'+d.id+'-'+c.id+'"'));assert(pub.records.some(r=>r.id===key+'-decision-'+c.id&&r.url==='./'+page+'#'+d.id+'-'+c.id));
+  assert(fs.existsSync('assets/'+c.image));assert(c.links.every(l=>l.length===2));
+ }
+}
+for(const f of ['decision-paths.css','decision-paths.js']){assert(sw.includes('./'+f+'?v='));assert.deepEqual(fs.readFileSync(f),fs.readFileSync('dist/'+f));}
+assert.doesNotMatch(fs.readFileSync('decision-paths.js','utf8'),/localStorage|sessionStorage|fetch\(/);
+const A=require('./app-access.js');assert.equal(A.findPublic(pub.records,'Zukunftskompass')[0].id,'future-zukunftskompass');assert.equal(A.findPublic(pub.records,'Praxisentscheidungen')[0].id,'pflegecampus.html-praxisentscheidungen');
+
 for(const r of pub.records.filter(r=>r.group==='Melanie · Zukunft'))assert(html.includes('id="'+r.url.split('#')[1]+'"'));
 for(const n of ['index.html','pflegewissen.html','fallbeispiel.html','melanie.html'])assert(fs.readFileSync(n,'utf8').includes('./melanie-zukunft.html'));
 assert.equal((fs.readFileSync('melanie.html','utf8').match(/class="mq"/g)||[]).length,100);
@@ -21,7 +38,7 @@ const files=['melanie-zukunft.html','melanie-zukunft.css','melanie-zukunft.js','
 for(const name of files){assert(fs.existsSync(name),name);assert(sw.includes('./'+name),name);if(fs.existsSync('dist'))assert.deepEqual(fs.readFileSync(name),fs.readFileSync('dist/'+name),name);}
 assert(fs.readFileSync(files.at(-1)).subarray(0,5).toString()==='%PDF-');
 assert(!/__(?:CATEGORIES|CONTACTS|TASKS|SECTIONS|SOURCES)__/.test(html));assert.equal(new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1])).size,[...html.matchAll(/\bid="([^"]+)"/g)].length);
-console.log('PASS: 42 Kontakte, 31 Kapitel, 89 Quellen, 76 öffentliche Such-/Vorleseeinträge, ursprünglicher Melanie-Fall, alle 8 öffentlichen Offline-Dateien, kein privater Hilfeplan im Index.');
+console.log('PASS: 42 Kontakte, 31 Kapitel, 89 Quellen, 82 öffentliche Such-/Vorleseeinträge, ursprünglicher Melanie-Fall, alle 8 öffentlichen Offline-Dateien, kein privater Hilfeplan im Index.');
 
 // Run the actual import validator independently from the DOM.
 const vm=require('node:vm'),js=fs.readFileSync('melanie-zukunft.js','utf8');

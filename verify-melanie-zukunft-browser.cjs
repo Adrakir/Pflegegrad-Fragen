@@ -85,10 +85,13 @@ const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript','.
   await p.locator('.mz-start-guide summary').click();assert(await p.locator('.mz-start-guide a[href="#kontakt-20"]').isVisible());
 assert.equal(await p.locator('[data-task="0"]').isChecked(),false);
   await p.locator('#openAppSearch').click();await p.locator('#appQuery').fill('LINa Lebenshilfe Seelze');await p.locator('#appSearchResults a[href="./melanie-zukunft.html#kontakt-01"]').waitFor();await p.locator('#appSearchResults a[href="./melanie-zukunft.html#kontakt-01"]').click();assert(await p.locator('#kontakt-01').isVisible());
-  await p.locator('#openAppSearch').click();await p.locator('#appQuery').fill('');await p.locator('#appSearchGroup').selectOption('Melanie · Zukunft');await p.waitForFunction(()=>document.querySelector('#appSearchCount').textContent.includes('76 Treffer'));
+  await p.locator('#openAppSearch').click();await p.locator('#appQuery').fill('');await p.locator('#appSearchGroup').selectOption('Melanie · Zukunft');await p.waitForFunction(()=>document.querySelector('#appSearchCount').textContent.includes('82 Treffer'));
   assert.equal(await p.locator('#appSearchResults article').count(),35);await p.locator('#appSearchNextTop').click();assert.match(await p.locator('#appSearchCount').textContent(),/36–70/);assert.equal(await p.locator('#appSearchPageTop').textContent(),'Seite 2 von 3');
-  await p.locator('#appSearchNext').click();assert.equal(await p.locator('#appSearchResults article').count(),6);
+  await p.locator('#appSearchNext').click();assert.equal(await p.locator('#appSearchResults article').count(),12);
   await p.locator('#appSearchPrev').click();assert.equal(await p.locator('#appSearchResults article').count(),35);await p.locator('#appSearch [data-close-dialog]').click();
+  await p.locator('#openAppSearch').click();await p.locator('#appSearchGroup').selectOption('Melanie · Zukunft');await p.locator('#appQuery').fill('Ein mögliches Arbeitsumfeld');
+  await p.locator('#appSearchResults a[href="./melanie-zukunft.html#zukunftskompass-arbeitsplatz"]').waitFor();await p.locator('#appSearchResults a[href="./melanie-zukunft.html#zukunftskompass-arbeitsplatz"]').click();
+  assert(await p.locator('#zukunftskompass-arbeitsplatz').isVisible());assert.equal(await p.locator('#zukunftskompass-select').inputValue(),'zukunftskompass-arbeitsplatz');
   await p.locator('#openAppReader').click();await p.locator('#readGroup').waitFor({state:'attached'});await p.waitForFunction(()=>document.querySelector('#readGroup').value==='Melanie · Zukunft');await p.locator('#appReader [data-close-dialog]').click();
   for(const size of [360,390,768,1280]){
    await p.setViewportSize({width:size,height:820});await p.evaluate(()=>{for(const img of document.querySelectorAll('main img'))img.loading='eager'});await p.waitForFunction(()=>[...document.querySelectorAll('main img')].every(i=>i.complete&&i.naturalWidth>0));

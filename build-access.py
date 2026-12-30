@@ -106,7 +106,7 @@ add('system-jahre','Systemintegrator · Jahresvergleich','Übung zur Selbstverso
 future=Parse((ROOT/'melanie-zukunft.html').read_text()).root
 for n in future.all('section'):
  id=n.attrs.get('id')
- if id not in {'erste-schritte','frauen','arbeit'}:continue
+ if id not in {'erste-schritte','frauen','arbeit','zukunftskompass'}:continue
  title=clean(next(n.all('h2')).text())
  add('future-'+id,'Melanie · '+title,n.text(),'./melanie-zukunft.html#'+id,'Melanie · Zukunft','Autismus Frauen Teilhabe Beruf')
 for n in future.all('article'):
@@ -117,7 +117,15 @@ for n in future.all('details'):
  id=n.attrs.get('id','')
  if not id.startswith('kapitel-'):continue
  add('future-'+id,'Melanie · '+clean(next(n.all('summary')).text()),n.text(),'./melanie-zukunft.html#'+id,'Melanie · Zukunft','Autismus Frauen Teilhabe Beruf')
-release={'version':'2026.12.30.6','date':'30.12.2026','changes':[
+# Fictional public practice: individual search/reader records, not interactive state.
+for key,page,group in [('future','melanie-zukunft.html','Melanie · Zukunft'),('campus','pflegecampus.html','Pflegecampus')]:
+ d=json.loads((ROOT/'decision-paths-data.json').read_text())[key]
+ for c in d['cases']:
+  text=' '.join([c['scene'],c['voice'],c['prompt'],*(' '.join([x['title'],x['feedback'],x['support'],x['next']]) for x in c['choices'])])
+  add(key+'-decision-'+c['id'],('Melanie · ' if key=='future' else 'Pflegepraxis · ')+c['title'],text,'./'+page+'#'+d['id']+'-'+c['id'],group,'Fiktive Lernübung Entscheidungen Alltag Beruf Selbstbestimmung Kommunikation')
+release={'version':'2026.12.30.7','date':'30.12.2026','changes':[
+{'title':'Melanies Möglichkeiten und Praxisentscheidungen','items':['Fünf fiktive Alltagssituationen im Zukunftskompass mit 15 frei vergleichbaren Wegen, Möglichkeiten zur Entlastung und selbstgewählten nächsten Schritten. Kein Leistungsdruck, keine Einstufung, kein vorgegebener Zeitplan.','Fünf fiktive Lernfälle im Pflegecampus für Beobachtung, Übergabe, Selbstbestimmung, Kommunikation und Reflexion. 15 Rückmeldungen mit fachlicher Einordnung, Gesprächsbeispiel und Beobachtungsauftrag.','Bebilderte Lernfälle, responsive Wirkungsdiagramme, Bearbeitungsübersicht, Wechsel und Rücksetzen ohne Speicherung; individuelle Such-, Vorlese- und Offline-Ziele.']},
+
 {'title':'Freiwillige Lesehilfen und öffentlicher Textdruck','items':['Weniger Bewegung und großzügigerer Zeilenabstand lassen sich unabhängig voneinander für die aktuelle Seite aktivieren. Nur auf Wunsch werden die beiden Darstellungsoptionen gemerkt; vorhandene Schrift-, Kontrast- und Dunkelmoduseinstellungen bleiben unabhängig.','Aus der Vorleseansicht kann der gewählte öffentliche Lesetext mit Überschrift, Fundstelle und lesbarer Schwarz-Weiß-Druckgestaltung einzeln gedruckt oder als PDF gespeichert werden. Persönliche Einträge werden nicht übernommen.']},
 {'title':'Smartphone-Navigation und Gesprächstraining','items':['Auf kleinen Bildschirmen wird die vorhandene Bereichsliste auf Wunsch geöffnet; die feste Hauptnavigation und alle bisherigen Links bleiben erhalten. Ohne JavaScript bleibt die ursprüngliche Navigation sichtbar.','Drei fiktive Gesprächsfälle mit 12 Situationen und 36 unterschiedlichen Rückfragen samt Einordnung. Bearbeitungsstände pro Fall bleiben in der Sitzung erhalten, persönliche Antworten und Rechner werden nicht verändert.']},
 {'title':'Mein Pflegebegleiter und Vertretungsplan','items':['Tagesübersicht mit offenen Aufgaben nach eingetragenem Datum, fehlenden Unterlagen und den nächsten drei datierten Aufgaben. Direkte Filter ohne doppelte Einträge oder Änderung gespeicherter Aufgaben.','Eigenständiger Vertretungsplan mit Kontaktwegen, Aufgaben, Übergabe, Wünschen und vier Abstimmungen. Separater Ausdruck und Textdatei, freiwillige Gerätespeicherung und verschlüsselte Sicherung. Keine Anfragen oder Übertragung.','Die beiden neuen öffentlichen Bereiche sind in der appweiten Suche und optional offline verfügbar.']},

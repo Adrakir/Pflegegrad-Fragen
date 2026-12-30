@@ -169,3 +169,9 @@ Bei höchstens 680px Bildschirmbreite lässt sich die vorhandene App-Navigation 
 - „Lesehilfen“ in der gemeinsamen Werkzeugleiste: Bewegungsreduktion und großzügigere Fließtextzeilen separat ein-/ausschalten. Alle Funktionen bleiben erreichbar; zeitgesteuerte Übungen können weiterlaufen.
 - Vorschau und Rücksetzen, unabhängige Schrift-/Kontrast-/Dunkelmoduseinstellungen. Speicherung nur nach Auswahl; ausschließlich zwei Anzeigeoptionen und das Merken-Flag im Schlüssel `pflegegrad-reading-display-v1`.
 - „Abschnitte vorlesen“ bietet jetzt den Einzelausdruck des gewählten öffentlichen Lesetexts mit Titel und Fundstelle. Der Ausdruck ist absichtlich ein Textexzerpt statt eines vollständigen Kapitels; persönliche Eingaben, Tagebücher und andere Seiteninhalte werden nicht übernommen.
+
+### Melanies Zukunftskompass und Praxisentscheidungen (2026.12.30.7)
+
+- Fünf fiktive, bildgestützte Situationen für Melanies eigenen Weg in Alltag und Beruf: 15 freiwillige Alternativen mit Entlastung und möglichen nächsten Schritten. Kein Punktwert, keine vorgeschriebene Reihenfolge, keine persönlichen Eingaben.
+- Fünf weitere Fälle im Pflegecampus für Auszubildende und Praxisanleitung: Beobachtung statt Bewertung, Übergabe, selbstbestimmte Unterstützung, reizärmere Kommunikation und gemeinsame Reflexion. 15 Wege mit fachlicher Einordnung, Gesprächsbeispiel und Beobachtungsauftrag.
+- Drei verbundene Karten pro Alternative, Vergleich durch gleichzeitiges Öffnen mehrerer Wege, Wechsel zwischen Situationen bei erhaltener Ansicht, Übersicht und Rücksetzen. Ohne JavaScript bleiben sämtliche Beispiele und Rückmeldungen lesbar. Direkte Such-/Vorleseziele, optionale Offline-Dateien; sämtliche bisherigen Kontakte, Kapitel, Fragen, PDFs und persönlichen Speicherformate bleiben erhalten.

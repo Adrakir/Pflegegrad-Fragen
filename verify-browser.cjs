@@ -76,6 +76,28 @@ for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegeg
  assert(await page.locator('#gespraechstraining').evaluate(n=>n.scrollWidth<=n.clientWidth+2),name+' interview fits width');
  assert.equal(await page.evaluate(()=>localStorage.getItem('pflegegrad-fragen-v1')),personalBefore);
 
+ // Compare each fictional path in both new labs, preserve choices while switching, reset without storage.
+ for(const [file,labId,first,last] of [['melanie-zukunft.html','zukunftskompass','kraft','pause'],['pflegecampus.html','praxisentscheidungen','beobachtung','reflexion']]){
+  await page.goto(base+'/'+file+'#'+labId+'-'+last);
+  const lab=page.locator('#'+labId),select=lab.locator('[data-dp-select]'),personal=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+  assert.equal(await select.inputValue(),labId+'-'+last);assert.equal(await lab.locator('.dp-case:visible').count(),1);
+  assert(await lab.locator('[data-dp-next]').isDisabled());assert.equal(await lab.locator('[data-dp-progress]').evaluate(e=>e.value),0);
+  await select.selectOption(labId+'-'+first);assert(await lab.locator('[data-dp-prev]').isDisabled());
+  const firstCase=lab.locator('.dp-case:visible');await firstCase.locator('.dp-choice summary').first().evaluate(e=>e.click());await firstCase.locator('.dp-choice summary').nth(1).evaluate(e=>e.click());
+  assert.equal(await firstCase.locator('.dp-choice[open]').count(),2);assert.equal(await firstCase.locator('.dp-choice[open] .dp-card:visible').count(),6);
+  await page.waitForFunction(id=>document.querySelector('#'+id+' [data-dp-progress]').value===1,labId);
+  assert(await lab.evaluate(el=>el.scrollWidth<=el.clientWidth+2),name+' decision lab width');
+  for(const opt of await select.locator('option').evaluateAll(es=>es.map(e=>e.value))){
+   await select.selectOption(opt);const active=lab.locator('.dp-case:visible');assert.equal(await active.count(),1);
+   for(const choice of await active.locator('.dp-choice').all()){if(!await choice.evaluate(e=>e.open))await choice.locator('summary').evaluate(e=>e.click());}
+   assert.equal(await active.locator('.dp-choice[open] .dp-card:visible').count(),9);
+  }
+  await page.waitForFunction(id=>document.querySelector('#'+id+' [data-dp-progress]').value===5,labId);
+  await select.selectOption(labId+'-'+first);assert.equal(await lab.locator('.dp-case:visible .dp-choice[open]').count(),3);
+  await lab.locator('[data-dp-reset]').evaluate(e=>e.click());
+  assert.equal(await lab.locator('.dp-choice[open]').count(),0);assert.equal(await lab.locator('[data-dp-progress]').evaluate(e=>e.value),0);
+  assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),personal);
+ }
  // Personal overview and independent cover plan on every viewport: no medical or real person data.
  await page.goto(base+'/meine-vorbereitung.html#workspace-today');
  const workspaceKey='pflegegrad-workspace-v1',coverKey='pflegegrad-vertretungsplan-v1';

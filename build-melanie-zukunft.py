@@ -1,7 +1,7 @@
 """Generate the public future-plan page from verified research data."""
 from pathlib import Path
 from html import escape,unescape
-import re,json,hashlib,shutil
+import re,json,hashlib,shutil,runpy
 R=Path(__file__).parent
 D=json.loads((R/'melanie-zukunft-data.json').read_text())
 def e(s):return escape(str(s),quote=True)
@@ -42,7 +42,9 @@ def block(b):
 def chapter(s):
  return f'<details class="mz-chapter" id="{s["id"]}"><summary>{e(s["title"])}</summary><div class="mz-chapter-body"><p class="mz-intro">{e(s["intro"])}</p>{"".join(block(b) for b in s["blocks"])}</div></details>'
 tasks=["Ärztliche und alltägliche Hilfe nach meinem Bedarf klären","Eine vertraute Person um Unterstützung bitten","EUTB kontaktieren oder einen Termin vorbereiten","Eine Frauen- oder Selbsthilfegruppe unverbindlich kennenlernen","Assistenz, Wohnen oder Jugendhilfe mit Beratung prüfen","Reha-Beratung / Leistungen zur Teilhabe am Arbeitsleben klären","Ein Bildungsangebot unverbindlich ansehen","Erholungszeit und ein selbstgewähltes Interesse einplanen"]
-html=(R/'melanie-zukunft-template.html').read_text()
+paths=runpy.run_path(str(R/'build-decision-paths.py'))
+html=(R/'melanie-zukunft-template.html').read_text().replace('__DECISION_PATHS__',paths['decision_html']('future'))
+html=paths['add_decision_assets'](html)
 for k,v in {'CATEGORIES':''.join(f'<option value="{e(x)}">{e(x)}</option>' for x in sorted({c['category'] for c in D['contacts']})),'CONTACTS':''.join(contact(c) for c in D['contacts']),'TASKS':''.join(f'<label class="mz-check"><input type="checkbox" data-task="{i}"><span>{e(t)}</span></label>' for i,t in enumerate(tasks)),'SECTIONS':''.join(chapter(s) for s in D['sections']),'SOURCES':''.join(f'<li id="quelle-{n}"><strong>{e(title)}</strong> · {source_links([int(n)])}</li>' for n,(title,links) in D['sources'].items())}.items():html=html.replace('__'+k+'__',v)
 for name in ['melanie-zukunft.css','melanie-zukunft.js','app-usability.css','app-usability.js']:
  if (R/name).is_file():

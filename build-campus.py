@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,shutil,hashlib
+import json,shutil,hashlib,runpy
 from html import escape as e
 R=Path(__file__).parent
 d=json.loads((R/'campus-data.json').read_text())
@@ -10,6 +10,8 @@ therapy=''.join(f'<article class="cp-panel"><h3>{e(r[0])}</h3><p><strong>{e(r[1]
 hero='campus-lernen.webp' if (R/'assets/campus-lernen.webp').is_file() else 'zentrum-praxis.webp'
 if hero=='campus-lernen.webp':shutil.copy2(R/'assets'/hero,R/'dist/assets'/hero)
 html=(R/'campus-template.html').read_text().replace('__BASE__',base).replace('__ROLES__',roles).replace('__CASES__',cases).replace('__THERAPY__',therapy).replace('__HERO__',hero).replace('__DATA__',json.dumps(d,ensure_ascii=False).replace('</','<\\/'))
+paths=runpy.run_path(str(R/'build-decision-paths.py'))
+html=paths['add_decision_assets'](html.replace('__DECISION_PATHS__',paths['decision_html']('campus')))
 for a in ['campus-engine.js','campus.js','campus.css']:
  digest=hashlib.sha256((R/a).read_bytes()).hexdigest()[:12]
  html=html.replace('./'+a+'"','./'+a+'?v='+digest+'"')
