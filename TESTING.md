@@ -32,3 +32,5 @@ Die persönliche Vorbereitung verwendet ausschließlich `pflegegrad-workspace-v1
 - Beratungswegweiser: neun Themen, Kombinationen, leere Auswahl, vier fiktive Beispiele, Status- und Jahreswechsel, direkter Link, Text-Export und Kopierfallback; keine Veränderung anderer lokaler Daten.
 
 - Arbeitsplan im Beratungswegweiser: 27 eindeutige Schritte, Priorität und Aufgabenfortschritt, Ausblenden und Wiederwählen von Themen, Bestätigungen bei Reset und Fallwechsel, separater Export und Druck; persönliche Angaben niemals in öffentlicher Suche oder Gesprächsliste.
+
+- Lesehilfen: Vorschau, separat aktivierbare Optionen, freiwillige Speicherung über Seitenwechsel und Rücksetzen; vorhandene Benutzerdaten unverändert. Öffentlicher Textdruck: genau ein Lesetext, Titel und Fundstelle, private Testeingabe ausgeschlossen, Druck-CSS und Rückkehr zur normalen Seite. Vier Viewports, Desktop-PDF-Erzeugung; physische Geräte separat testen.

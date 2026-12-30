@@ -24,3 +24,34 @@
  .section-nav[id=mobile-area-navigation] a{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.4;min-height:44px}
 }
 @media print{.mobile-area-toggle{display:none!important}}
+
+/* Optional reading aids. Screen-only; existing layouts and print modes unchanged. */
+.reading-display-options{display:grid;gap:12px;margin:20px 0}
+.reading-display-options>label{display:flex;align-items:flex-start;gap:12px;border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;margin:0;font-weight:500;min-height:44px}
+.reading-display-options input{width:24px!important;height:24px!important;min-height:24px!important;flex:0 0 24px;margin:2px 0 0!important;padding:0!important}
+.reading-display-options span{min-width:0}
+.reading-display-options strong,.reading-display-options small{display:block}
+.reading-display-options small{color:var(--muted);line-height:1.55;margin-top:4px;font-size:.88rem}
+.reading-display-sample{background:var(--sage);border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}
+.reading-display-sample h3{margin:0 0 12px}
+.public-print-actions{margin-top:20px;border-top:1px solid var(--line);padding-top:12px}
+.public-print-actions button{white-space:normal;min-height:48px}
+@media screen{
+ html.reading-calm *,html.reading-calm *::before,html.reading-calm *::after{animation-duration:.01ms!important;animation-delay:0ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
+ html.reading-calm{scroll-behavior:auto!important}
+ html.reading-spacious :is(main,.app-dialog) p:not([role=status]):not(.app-small):not(:is(button,label,summary,figure,figcaption,table,form,nav) p){line-height:1.95!important;max-inline-size:68ch;overflow-wrap:anywhere}
+ html.reading-spacious .reading-display-sample p{margin-block:1.1em}
+ html.reading-spacious #readText p{max-inline-size:68ch;line-height:1.95!important}
+ #public-print-sheet{display:none!important}
+}
+@media print{
+ #public-print-sheet{display:none!important}
+ html body.printing-public-text>*:not(#public-print-sheet){display:none!important}
+ html body.printing-public-text{background:#fff!important;color:#111!important;margin:0!important;padding:0!important;min-height:0!important;overflow:visible!important}
+ html body.printing-public-text #public-print-sheet{display:block!important;box-sizing:border-box;width:auto!important;max-width:none!important;margin:0!important;padding:0!important;background:#fff!important;color:#111!important;font:12pt/1.6 Arial,sans-serif!important;overflow:visible!important;position:static!important}
+ #public-print-sheet h1{font-size:21pt!important;line-height:1.2!important;color:#111!important;margin:0 0 8pt!important;break-after:avoid}
+ #public-print-sheet p{color:#111!important;font:inherit!important;max-width:none!important;overflow-wrap:anywhere;margin:0 0 10pt!important;orphans:3;widows:3}
+ #public-print-sheet .public-print-kicker,#public-print-sheet .public-print-group,#public-print-sheet .public-print-source{font-size:10pt!important;color:#333!important}
+ #public-print-sheet .public-print-kicker{border-bottom:1pt solid #777;padding-bottom:8pt}
+ #public-print-sheet .public-print-source{overflow-wrap:anywhere}
+}

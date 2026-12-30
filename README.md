@@ -163,3 +163,9 @@ Die Tagesübersicht nutzt unverändert die vorhandenen Aufgaben und Unterlagen, 
 ### Smartphone-Navigation und Gesprächsübung (2026.12.30.5)
 
 Bei höchstens 680px Bildschirmbreite lässt sich die vorhandene App-Navigation über einen beschrifteten Schalter öffnen und schließen; Escape führt zum Schalter zurück. Desktop-Navigation und mobile Leiste bleiben unverändert, ohne JavaScript bleibt die vollständige Navigation sichtbar. Das neue fiktive Gesprächstraining umfasst drei Fälle, zwölf Situationen und 36 antwortabhängige Rückfragen mit Einordnung. Eigene Angaben bleiben unverändert, der Bearbeitungsstand gilt nur für die geöffnete Sitzung. Es gibt keine Pflegegrad- oder Leistungsbewertung.
+
+### Freiwillige Lesehilfen und öffentlicher Textdruck (2026.12.30.6)
+
+- „Lesehilfen“ in der gemeinsamen Werkzeugleiste: Bewegungsreduktion und großzügigere Fließtextzeilen separat ein-/ausschalten. Alle Funktionen bleiben erreichbar; zeitgesteuerte Übungen können weiterlaufen.
+- Vorschau und Rücksetzen, unabhängige Schrift-/Kontrast-/Dunkelmoduseinstellungen. Speicherung nur nach Auswahl; ausschließlich zwei Anzeigeoptionen und das Merken-Flag im Schlüssel `pflegegrad-reading-display-v1`.
+- „Abschnitte vorlesen“ bietet jetzt den Einzelausdruck des gewählten öffentlichen Lesetexts mit Titel und Fundstelle. Der Ausdruck ist absichtlich ein Textexzerpt statt eines vollständigen Kapitels; persönliche Eingaben, Tagebücher und andere Seiteninhalte werden nicht übernommen.

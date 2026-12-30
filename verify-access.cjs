@@ -1,5 +1,18 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const A=require('./app-access.js'),data=require('./app-public.json');
+// Display preferences are separate and strictly limited to two booleans.
+const displayMap=new Map([['pflegegrad-workspace-v1','untouched']]);
+const displayStorage={getItem:k=>displayMap.get(k)||null,setItem:(k,v)=>displayMap.set(k,v),removeItem:k=>displayMap.delete(k)};
+const pref=A.createDisplayPreferences(displayStorage);
+assert.deepEqual(pref.load(),{remember:false,calm:false,spacing:false});
+assert(pref.save({remember:true,calm:true,spacing:false,private:'forbidden'}));
+assert.deepEqual(pref.load(),{remember:true,calm:true,spacing:false});
+assert(!displayMap.get(A.displayKey).includes('private'));
+assert.equal(displayMap.get('pflegegrad-workspace-v1'),'untouched');
+assert(pref.save({remember:false,calm:true,spacing:true}));assert(!displayMap.has(A.displayKey));
+displayMap.set(A.displayKey,'broken');assert.deepEqual(pref.load(),{remember:false,calm:false,spacing:false});
+assert.equal(A.createDisplayPreferences(null).save({remember:true,calm:true}),false);
+assert.match(fs.readFileSync('app-access.css','utf8'),/body\.printing-public-text>\*:not\(#public-print-sheet\)/);
 assert.equal(data.records.filter(r=>r.group==='Fallbeispiel').length,100);assert.equal(data.records.filter(r=>r.id.startsWith('criterion-')).length,64);
 assert.ok(A.findPublic(data.records,'Nachbar hilft').some(r=>r.id==='example-neighbour'));
 assert.ok(A.findPublic(data.records,'Höherstufung').length>3);assert.equal(A.findPublic(data.records,'unknowablexyz').length,0);assert.equal(A.findPublic(data.records,'').length,0);

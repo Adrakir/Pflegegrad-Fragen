@@ -26,6 +26,41 @@ for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegeg
  assert.equal(await page.locator('.section-nav').isVisible(),!mobile,name+' initial navigation visibility');
  const originalLinkCount=await page.locator('.section-nav a').count();assert(originalLinkCount>=12);
  if(mobile){await hit('#mobileAreaToggle');assert(await page.locator('.section-nav').isVisible());assert.equal(await page.locator('#mobileAreaToggle').getAttribute('aria-expanded'),'true');assert.equal(await page.locator('.section-nav a').count(),originalLinkCount);assert(await page.locator('.section-nav').evaluate(n=>n.scrollWidth<=n.clientWidth+2),name+' expanded nav width');await page.locator('.section-nav a').first().focus();await page.keyboard.press('Escape');assert(await page.locator('.section-nav').isHidden());assert.equal(await page.locator('#mobileAreaToggle').getAttribute('aria-expanded'),'false');}
+ // Independent reading aids: live preview, optional storage and reset.
+ const displayKey='pflegegrad-reading-display-v1';
+ const displayBefore=await page.evaluate(()=>localStorage.getItem('pflegegrad-fragen-v1'));
+ await hit('#openReadingDisplay');assert(await page.locator('#readingDisplay').isVisible());
+ assert(!await page.locator('#displayRemember').isChecked());
+ await hit('#displayCalm');await hit('#displaySpacing');
+ assert(await page.locator('html').evaluate(el=>el.classList.contains('reading-calm')&&el.classList.contains('reading-spacious')));
+ const sample=await page.locator('.reading-display-sample p').first().evaluate(el=>({line:parseFloat(getComputedStyle(el).lineHeight),font:parseFloat(getComputedStyle(el).fontSize)}));assert(sample.line/sample.font>=1.9);
+ assert.equal(await page.evaluate(k=>localStorage.getItem(k),displayKey),null);
+ assert(await page.locator('#readingDisplay').evaluate(el=>el.scrollWidth<=el.clientWidth+2),name+' reading dialog width');
+ await hit('#displayRemember');assert.deepEqual(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),displayKey),{remember:true,calm:true,spacing:true});
+ await hit('#readingDisplay [data-display-done]');
+ await page.goto(base+'/meine-vorbereitung.html');
+ assert(await page.locator('html').evaluate(el=>el.classList.contains('reading-calm')&&el.classList.contains('reading-spacious')));
+ await page.locator('#workspaceTaskTitle').fill('NUR FIKTIVER PRIVATER DRUCKTEST');
+ await hit('#openAppReader');
+ await page.locator('#readPrint').waitFor({state:'visible'});
+ await page.waitForFunction(()=>!document.getElementById('readPrint').disabled);
+ const printTitle=await page.locator('#readSection option:checked').textContent();
+ // Stub only the native OS dialog; still exercise real print-media CSS.
+ await page.evaluate(()=>{window.print=()=>{};});
+ await hit('#readPrint');
+ assert(await page.locator('body').evaluate(el=>el.classList.contains('printing-public-text')));
+ assert.equal(await page.locator('#public-print-sheet h1').textContent(),printTitle);
+ assert.match(await page.locator('#public-print-sheet').textContent(),/Fundstelle:/);
+ assert.doesNotMatch(await page.locator('#public-print-sheet').textContent(),/NUR FIKTIVER PRIVATER DRUCKTEST/);
+ await page.emulateMedia({media:'print'});
+ assert(await page.locator('#public-print-sheet').isVisible());assert(await page.locator('main').isHidden());assert(await page.locator('#appReader').isHidden());
+ assert.equal(await page.locator('#public-print-sheet').evaluate(el=>getComputedStyle(el).color),'rgb(17, 17, 17)');
+ if(name==='Desktop'){const pdf=await page.pdf({format:'A4',margin:{top:'16mm',bottom:'16mm',left:'16mm',right:'16mm'}});assert(pdf.length>10000);}
+ await page.emulateMedia({media:'screen'});await page.evaluate(()=>window.dispatchEvent(new Event('afterprint')));assert(!await page.locator('body').evaluate(el=>el.classList.contains('printing-public-text')));assert.equal(await page.locator('#public-print-sheet').textContent(),'');
+ await hit('#appReader [data-close-dialog]');await hit('#openReadingDisplay');await hit('#displayReset');
+ assert.equal(await page.evaluate(k=>localStorage.getItem(k),displayKey),null);assert(!await page.locator('html').evaluate(el=>el.classList.contains('reading-calm')||el.classList.contains('reading-spacious')));
+ assert.equal(await page.evaluate(()=>localStorage.getItem('pflegegrad-fragen-v1')),displayBefore);
+ await hit('#readingDisplay [data-display-done]');
  await page.goto(base+'/fallbeispiel.html#gespraechstraining');
  const personalBefore=await page.evaluate(()=>localStorage.getItem('pflegegrad-fragen-v1'));
  assert.equal(await page.locator('#interview-case option').count(),3);
