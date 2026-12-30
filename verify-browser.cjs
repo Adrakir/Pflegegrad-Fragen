@@ -7,6 +7,18 @@ const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://local
 for(const [name,opts] of [['Desktop',{viewport:{width:1440,height:950}}],['iPhone',devices['iPhone 13']],['iPad',devices['iPad Mini']],['Android',devices['Pixel 7']]]){const context=await browser.newContext(opts),page=await context.newPage(),errors=[];page.on('pageerror',err=>errors.push(err.message));
 for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html']){const resp=await page.goto(base+'/'+file);assert.equal(resp.status(),200,name+' '+file);assert(await page.locator('main').count(),name+' '+file);}
 {
+ // Verify real layout and compact logo at all four viewport sizes.
+ await page.goto(base+'/index.html');
+ const startGeometry=await page.locator('main').evaluate(el=>{
+  const quick=el.querySelector('.quick-orient'),notice=el.querySelector('.shared-next'),first=quick.querySelector('a');
+  return {quickTop:quick.getBoundingClientRect().top,noticeTop:notice.getBoundingClientRect().top,firstTop:first.getBoundingClientRect().top,gridWidth:quick.clientWidth,gridScroll:quick.scrollWidth};
+ });
+ assert(startGeometry.quickTop<startGeometry.noticeTop,name+' direct entry before announcements');
+ assert(startGeometry.gridScroll<=startGeometry.gridWidth+2,name+' direct entry fits width');
+ assert.equal(await page.locator('.quick-orient-grid a').count(),7);
+ if(name==='Desktop')assert(startGeometry.firstTop<950,name+' first direct action in initial viewport');
+ await page.locator('img.brand-logo').first().evaluate(img=>img.decode());
+ assert.match(await page.locator('img.brand-logo').first().evaluate(img=>img.currentSrc),/weidenherz-logo-small\.png$/);
  const hit=async selector=>page.locator(selector).evaluate(el=>el.click());
  const checkDate=async()=>{
   await page.locator('#rw-date').fill('2027-01-10');

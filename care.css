@@ -47,3 +47,16 @@ html.wh-dark:not(.contrast) .care-main .comparison tr.selected td{background:var
 html.wh-dark:not(.contrast) .care-main .hint.warning{background:#493c2d;border-color:#96784f;color:#fff}
 .scale-seg.none,.scale-seg.g1,.scale-seg.g2{color:#29212f}
 }
+
+/* Direct entry: keep the original hero artwork and actions just below the seven task cards. */
+.care-entry{margin:0 0 16px}
+.care-entry h1{font-size:clamp(2rem,4vw,3rem);line-height:1.13;margin:8px 0 12px;max-width:950px}
+.care-entry h1 br{display:none}
+.care-entry h1 em{display:inline}
+.care-entry h1 em::before{content:" "}
+.care-entry .intro{max-width:850px;margin:0}
+.care-entry+.quick-orient{margin-top:0}
+.care-entry~.care-hero{margin:18px 0 24px}
+@media(min-width:900px){.care-main{padding-top:22px}.care-entry+.quick-orient .quick-orient-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:680px){.care-entry h1{font-size:2rem}.large .care-entry h1{font-size:2.25rem}.care-main{padding-top:18px}}
+@media print{.care-entry h1{font-size:24pt}}

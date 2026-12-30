@@ -212,5 +212,22 @@ for page in PAGES:
 # Theme assets must be in the offline allowlist; JS mounts after shared controls.
 # Shared public index, application comfort controls, and optional offline bundle.
 runpy.run_path(str(root/'build-wechsel.py'))
+# Put the primary orientation before the additive announcement cards.
+# Move existing nodes only: all links, artwork, notices and anchor IDs stay available.
+for page in ['index.html','pflegewissen.html']:
+ html=(root/page).read_text()
+ main=re.search(r'<main class="main care-main">',html)
+ hero=re.search(r'<section class="care-hero">.*?</section>',html,re.S)
+ quick=re.search(r'<section class="quick-orient"[^>]*>.*?</section>',html,re.S)
+ assert main and hero and quick and main.end()<hero.start()<quick.start()
+ intro=re.search(r'(<div class="eyebrow">.*?</div><h1>.*?</h1><p class="intro">.*?</p>)',hero[0],re.S)
+ assert intro
+ remaining_hero=hero[0].replace(intro[0],'',1)
+ notices=html[main.end():hero.start()]+html[hero.end():quick.start()]
+ html=(html[:main.start()]+'<main class="main care-main" id="main-content" tabindex="-1">'
+       +'<div class="care-entry">'+intro[0]+'</div>'+quick[0]+remaining_hero
+       +notices+html[quick.end():])
+ html=html.replace('class="skip" href="#pflegegrade"','class="skip" href="#main-content"',1)
+ (root/page).write_text(html);(root/'dist'/page).write_text(html)
 runpy.run_path(str(root/'build-sources.py'))
 runpy.run_path(str(root/'build-access.py'))

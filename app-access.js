@@ -5,7 +5,35 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const normalize=s=>String(s).toLocaleLowerCase('de-DE').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');
 const synonyms={pflegeantrag:['pflegegrad','antrag'],pflegegutachten:['gutachten','begutachtung'],mdk:['medizinischer dienst','begutachtung'],logopaedie:['logopadie','sprachtherapie'],ergotherapie:['alltagsaktivitat'],entlastung:['entlastungsbetrag','entlastungsangebote'],pflegekalender:['kalender','aufgaben'],pflegeausbildung:['pflegeakademie','ausbildung'],pflegegeld:['pflegegeld']};
 function near(a,b){if(Math.abs(a.length-b.length)>1)return false;let i=0,j=0,errors=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue;}if(++errors>1)return false;if(a.length===b.length){i++;j++;}else if(a.length>b.length)i++;else j++;}return errors+(a.length-i)+(b.length-j)<=1;}
-function findPublic(records,query){const terms=normalize(query).trim().split(/\s+/).filter(Boolean).slice(0,12);if(!terms.length)return[];const ranked=(relaxed)=>records.map(r=>{const title=normalize(r.title),hay=normalize(r.title+' '+r.text+' '+r.tags);const words=relaxed?title.split(/[^a-z0-9]+/).filter(Boolean):[];let score=0;for(const t of terms){if(hay.includes(t)){score+=title.includes(t)?5:1;continue;}if(!relaxed)return{record:r,score:0};if((synonyms[t]||[]).some(a=>hay.includes(a))){score+=1;continue;}if(t.length>=5&&words.some(w=>w.length>=5&&near(t,w))){score+=1;continue;}return{record:r,score:0};}return{record:r,score};}).filter(r=>r.score>0).sort((a,b)=>b.score-a.score||a.record.title.localeCompare(b.record.title,'de')).map(r=>r.record);const exact=ranked(false);return exact.length?exact:ranked(true);}
+function legacyFindPublic(records,query){const terms=normalize(query).trim().split(/\s+/).filter(Boolean).slice(0,12);if(!terms.length)return[];const ranked=(relaxed)=>records.map(r=>{const title=normalize(r.title),hay=normalize(r.title+' '+r.text+' '+r.tags);const words=relaxed?title.split(/[^a-z0-9]+/).filter(Boolean):[];let score=0;for(const t of terms){if(hay.includes(t)){score+=title.includes(t)?5:1;continue;}if(!relaxed)return{record:r,score:0};if((synonyms[t]||[]).some(a=>hay.includes(a))){score+=1;continue;}if(t.length>=5&&words.some(w=>w.length>=5&&near(t,w))){score+=1;continue;}return{record:r,score:0};}return{record:r,score};}).filter(r=>r.score>0).sort((a,b)=>b.score-a.score||a.record.title.localeCompare(b.record.title,'de')).map(r=>r.record);const exact=ranked(false);return exact.length?exact:ranked(true);}
+// Curated navigation intents supplement (never replace) the existing public search.
+// IDs refer to existing public records and never bypass the selected area filter.
+const intentRoutes=[
+ [/^(?:pflegegrad|pflegestufe) (?:neu )?(?:beantragen|antrag(?: stellen)?|erstmalig beantragen)$|^(?:antrag|erstantrag)(?: auf pflegegrad)?$/,['index.html-antrag','index.html-begutachtung']],
+ [/^(?:pflegeperson|pflegende angehorige|angehorige|angehoriger|pflegekraft) (?:ist |sind )?(?:ausgefallen|ausfall|krank|verhindert)$|^verhinderungspflege$/,['index.html-ersatzpflege','pflegecampus.html-familie']],
+ [/^(?:prufungsfragen anatomie|anatomie prufungsfragen|anatomie prufung|prufung anatomie|anatomie lernen)$/,['pflegeakademie.html-anatomie','pflegeakademie.html-anatomie-atlas','pflegeakademie.html-pruefung']],
+ [/^(?:hilfe (?:im |beim )?haushalt|haushaltshilfe|unterstutzung im alltag)$/,['index.html-entlastung','index.html-beratungsweg']],
+ [/^pflegegrad ?[1-5]$/,['index.html-pflegegrade','index.html-vergleich','index.html-leistungen2027']],
+ [/^(?:pflegegrad erhohen|pflegegrad zu niedrig|hoherstufung beantragen)$/,['index.html-hoeherstufung','index.html-wegweiser']],
+ [/^(?:begutachtung vorbereiten|pflegegutachten vorbereiten|md termin)$/,['index.html-begutachtung','index.html-uebungsboegen']],
+];
+function findPublic(records,query){
+ const q=normalize(query).replace(/[^a-z0-9]+/g,' ').trim();
+ if(!q)return legacyFindPublic(records,query);
+ const ids=intentRoutes.filter(([pattern])=>pattern.test(q)).flatMap(([,ids])=>ids);
+ const result=[],seen=new Set();
+ const add=r=>{if(r&&!seen.has(r.id)){seen.add(r.id);result.push(r)}};
+ ids.forEach(id=>add(records.find(r=>r.id===id)));
+ legacyFindPublic(records,query).forEach(add);
+ // Try punctuation-free and inflected forms when the original query is unsuccessful.
+ if(!result.length){
+  const words=q.split(' ').filter(w=>!['wie','was','kann','ich','die','der','das','und','fur','zum','zur','im','beim','auf','ein','eine','einen'].includes(w));
+  const alternatives=words.map(w=>({beantragen:'antrag',ausgefallen:'ausfall',prufungsfragen:'prufung',angehorige:'angehorig',prufungsaufgaben:'prufung'}[w]||w));
+  if(alternatives.length)legacyFindPublic(records,alternatives.join(' ')).forEach(add);
+ }
+ return result;
+}
+
 const R=typeof module==='object'&&module.exports?require('./care-reader.js'):globalThis.CareReader;
 const speechChunks=(text,max=650)=>R.speechChunks(text,max);
 const routeKeys={vp:'Verhinderungspflege',eb:'Entlastungsbetrag',kp:'Kurzzeitpflege',tp:'Tagespflege',np:'Nachtpflege',nh:'Nachbarschaftshilfe Niedersachsen',acute:'Ambulante Hilfe in einer pflegerischen Akutsituation'};

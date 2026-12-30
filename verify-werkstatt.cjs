@@ -19,6 +19,20 @@ assert.equal(content.units.length,11);assert.equal(content.cases.length,5);for(c
 const inputs={'pflegegrad-rechner-v1':JSON.stringify({version:2,enabled:true,answers:{'1.1':{choice:'2'}}}),'pflegegrad-workspace-v1':JSON.stringify({schema:1,kind:'pflegegrad-workspace',tasks:[],documents:[]})};
 const key='ein-langes-Testpasswort',file=await W.encrypt(inputs,key);assert(!JSON.stringify(file).includes('pflegegrad-rechner-v1'));assert.deepEqual(await W.decrypt(file,key),inputs);await assert.rejects(W.decrypt(file,'falschesPasswort'));const tampered={...file,cipher:(file.cipher[0]==='A'?'B':'A')+file.cipher.slice(1)};await assert.rejects(W.decrypt(tampered,key));await assert.rejects(W.encrypt({'unbekannt':'{}'},key));
 const saved=new Map([['unrelated','remain']]);const storage={getItem:k=>saved.get(k)??null,setItem:(k,v)=>saved.set(k,v),removeItem:k=>saved.delete(k)};W.restore(storage,inputs);assert.equal(saved.get('unrelated'),'remain');assert.equal(saved.get('pflegegrad-rechner-v1'),inputs['pflegegrad-rechner-v1']);
+// Melanie: existing local data and historical backups remain readable.
+const mk='pflegegrad-melanie-zukunft-plan-v1',plan={checks:[true,false,true,false,false,false,false,false],notes:'Fiktive Notiz',contacts:['kontakt-01','kontakt-42'],contactStages:{'kontakt-42':'termin'}};
+assert.equal(Object.keys(W.domains).length,6);
+assert.equal(plan.checks.length,(fs.readFileSync('melanie-zukunft.html','utf8').match(/data-task="/g)||[]).length);
+const contactIds=JSON.parse(fs.readFileSync('melanie-zukunft-data.json')).contacts.map(c=>c.id);
+assert.deepEqual(contactIds,Array.from({length:42},(_,i)=>'kontakt-'+String(i+1).padStart(2,'0')));
+const planEntries={...inputs,[mk]:JSON.stringify(plan)},archive=await W.encrypt(planEntries,key);
+assert.deepEqual(await W.decrypt(archive,key),planEntries);
+W.restore(storage,planEntries);assert.equal(saved.get(mk),JSON.stringify(plan));assert.equal(saved.get('unrelated'),'remain');
+const oldPlan={[mk]:JSON.stringify({checks:plan.checks,notes:''})};assert.deepEqual(await W.decrypt(await W.encrypt(oldPlan,key),key),oldPlan);
+for(const invalid of [{...plan,contacts:['kontakt-99']},{...plan,contacts:['kontakt-01','kontakt-01']},{...plan,notes:'x'.repeat(4001)},{...plan,contactStages:{'kontakt-02':'termin'}},{...plan,contactStages:{'kontakt-01':'unbekannt'}},{...plan,checks:[true]}]){
+ const malformed={[mk]:JSON.stringify(invalid)};await assert.rejects(W.encrypt(malformed,key));assert.throws(()=>W.restore(storage,malformed));assert.equal(saved.get(mk),JSON.stringify(plan));
+}
+assert.deepEqual(await W.decrypt(file,key),inputs);
 const html=fs.readFileSync('pflegewerkstatt.html','utf8');for(const id of ['kinderrechner','fallakten','akademie','praxispruefung','datensicherung'])assert(html.includes('id="'+id+'"'));assert(fs.readFileSync('sw.js','utf8').includes('./pflegewerkstatt.html'));assert(JSON.parse(fs.readFileSync('app-public.json')).records.some(r=>r.group==='Pflegewerkstatt'));
 console.log('PASS: Altersgrenzen, Säuglingsregel, Gewichtung, Frühförderung, Fallakten, Lernfelder, Verschlüsselung, Manipulations-/Passworttest, selektive Wiederherstellung und Integration.');
 })().catch(e=>{console.error(e);process.exit(1)});

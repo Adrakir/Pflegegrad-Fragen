@@ -4,6 +4,22 @@ assert.equal(data.records.filter(r=>r.group==='Fallbeispiel').length,100);assert
 assert.ok(A.findPublic(data.records,'Nachbar hilft').some(r=>r.id==='example-neighbour'));
 assert.ok(A.findPublic(data.records,'Höherstufung').length>3);assert.equal(A.findPublic(data.records,'unknowablexyz').length,0);assert.equal(A.findPublic(data.records,'').length,0);
 assert.ok(A.findPublic(data.records,'Oberkörper an auskleiden').some(r=>r.id==='criterion-4.5'));
+// Navigation intents are additive and respect area filters.
+for(const [query,id] of [['Pflegegrad beantragen','index.html-antrag'],['Angehörige ausgefallen','index.html-ersatzpflege'],['Prüfungsfragen Anatomie','pflegeakademie.html-anatomie'],['Pflegegrad 2','index.html-pflegegrade'],['Hilfe im Haushalt','index.html-entlastung']]){
+ assert.equal(A.findPublic(data.records,query)[0].id,id);
+}
+const onlyCases=data.records.filter(r=>r.group==='Fallbeispiel');
+assert.ok(A.findPublic(onlyCases,'Pflegegrad beantragen').every(r=>onlyCases.includes(r)));
+assert.ok(A.findPublic(data.records,'Pflegegrad beantragen').some(r=>r.id==='question-1'));
+for(const page of ['index.html','pflegewissen.html']){
+ const h=fs.readFileSync(page,'utf8');
+ assert.ok(h.indexOf('class="care-entry"')<h.indexOf('class="quick-orient"'));
+ assert.ok(h.indexOf('class="quick-orient"')<h.indexOf('class="shared-next"',h.indexOf('<main')));
+ assert.match(h,/class="skip" href="#main-content"/);
+ assert.equal((h.match(/class="quick-orient"/g)||[]).length,1);
+ assert.match(h,/srcset="\.\/assets\/weidenherz-logo-small\.png"/);
+}
+assert.ok(fs.statSync('assets/weidenherz-logo-small.png').size<fs.statSync('assets/weidenherz-logo.png').size/8);
 const long=Array.from({length:900},(_,i)=>'Wort'+i).join(' '),parts=A.speechChunks(long);assert.ok(parts.length>3);assert.equal(parts.join(' '),long);assert.ok(parts.every(p=>p.length<=650));
 for(const s of ['vp','eb','kp','tp','np','nh']){assert.ok(A.preparationPlan(s,'2','refund').form.endsWith('.pdf'));assert.ok(A.preparationPlan(s,'2','direct').docs.length>0);}
 assert.match(A.preparationPlan('vp','1','refund').note,/kein regulärer/);assert.match(A.preparationPlan('tp','1','refund').note,/kein eigener/);assert.match(A.preparationPlan('nh','unknown','direct').note,/ungeklärt/);assert.equal(A.preparationPlan('bogus','2'),null);

@@ -106,7 +106,8 @@ for n in future.all('details'):
  id=n.attrs.get('id','')
  if not id.startswith('kapitel-'):continue
  add('future-'+id,'Melanie · '+clean(next(n.all('summary')).text()),n.text(),'./melanie-zukunft.html#'+id,'Melanie · Zukunft','Autismus Frauen Teilhabe Beruf')
-release={'version':'2026.12.30.2','date':'30.12.2026','changes':[
+release={'version':'2026.12.30.3','date':'30.12.2026','changes':[
+{'title':'Direkteinstieg, Suchwege und Datensicherung','items':['Die sieben Startaufgaben stehen jetzt unmittelbar nach der Einführung. Alle bisherigen Hinweise, Bilder und Sprungziele bleiben erhalten.','Typische Suchanfragen führen zuerst zu passenden bestehenden Kapiteln; bisherige Treffer und Bereichsfilter bleiben verfügbar.','Ein verkleinertes transparentes Logo spart Übertragungsdaten. Der freiwillig gespeicherte Melanie-Hilfeplan kann zusätzlich in die verschlüsselte bereichsübergreifende Sicherung aufgenommen werden.']},
 {'title':'Vom Beratungsgespräch zum Arbeitsplan','items':['27 konkrete Organisationsaufgaben in neun Themen, frei wählbare Priorität, Fortschrittsanzeige und freiwilliger eigener nächster Schritt. Nur ausgewählte Themen erscheinen im Arbeitsplan; vor dem Wechsel eines Lernbeispiels oder Zurücksetzen wird bei eigenen Eingaben nachgefragt.','Arbeitsplan separat kopieren, als Textdatei speichern oder drucken; kein automatisches Speichern und keine Übertragung. Die bestehende Gesprächsliste bleibt unverändert.']},
 {'title':'Bedarfsorientierter Beratungswegweiser','items':['Neun Themen nach Alltag und Hilfebedarf statt Diagnose auswählen; Antragssituation und Leistungszeitraum werden bei den Rückfragen berücksichtigt. Vier fiktive Beispiele, direkte Sprungziele und eine freiwillige Gesprächsliste zum Speichern oder Kopieren.','Melanies Zukunftsseite in die allgemeine Prüfung von lokalen Sprungzielen und öffentlichen Quellen aufgenommen.']},
 {'title': 'Kontakt-Übersicht und schneller Einstieg', 'items': ['Freiwilliger Kontaktstand pro ausgewähltem Angebot: selbst vorbereitet, angefragt, Antwort erhalten, Termin vereinbart oder derzeit nicht passend. Angaben erscheinen im persönlichen Text- und Druckplan, nie in öffentlicher Suche oder Vorlesen.', 'Vier unverbindliche Einstiege in den Zukunftsweg, mit direkten Links zu bereits recherchierten Kontaktprofilen.', 'Suche in allen App-Bereichen: Seitenwechsel oben und unten, auch mit Tastatur und bei kleinen Bildschirmen.']},
@@ -145,6 +146,11 @@ release={'version':'2026.12.30.2','date':'30.12.2026','changes':[
 {'title':'Bereits ergänzt','items':['Interaktive Zeitstrahlen, Guthabenkalender, Bildbeispiele und Antwortvergleiche.','Korrigierte Besuchs- und Postanschriften sowie offizielle Online-Anträge von acht Pflegekassen.']}]}
 public={'release':release,'records':records,'services':{k:{'title':s['title'],'form':s['form'],'steps':s['steps']} for k,s in services.items()},'insurers':[{'id':c['onlineId'],'name':c['name']} for c in json.loads((ROOT/'billing-data.json').read_text())['contacts']]}
 (ROOT/'app-public.json').write_text(json.dumps(public,ensure_ascii=False,separators=(',',':'))+'\n')
+# Lossless PNG encoding after display-size resampling, original remains public.
+logo=Image.open(ROOT/'assets/weidenherz-logo.png').convert('RGBA')
+logo.thumbnail((304,304),Image.Resampling.LANCZOS)
+logo.save(ROOT/'assets/weidenherz-logo-small.png',optimize=True)
+shutil.copy2(ROOT/'assets/weidenherz-logo-small.png',ROOT/'dist/assets/weidenherz-logo-small.png')
 for size in [192,512]:
  im=Image.open(ROOT/'assets/weidenherz-logo.png').convert('RGB');im.thumbnail((size-24,size-24));canvas=Image.new('RGB',(size,size),'#f7f6f1');canvas.paste(im,((size-im.width)//2,(size-im.height)//2));canvas.save(ROOT/f'assets/app-icon-{size}.png')
 manifest={'id':'./','name':'Pflegegrad-Fragen · Andreas und Ricarda','short_name':'Pflegegrad','lang':'de','start_url':'./','scope':'./','display':'standalone','background_color':'#f7f6f1','theme_color':'#504260','icons':[{'src':f'./assets/app-icon-{s}.png','sizes':f'{s}x{s}','type':'image/png','purpose':'any'} for s in [192,512]]}
@@ -159,10 +165,13 @@ theme_css=hashlib.sha256((ROOT/'app-theme.css').read_bytes()).hexdigest()[:12]
 theme_js=hashlib.sha256((ROOT/'app-theme.js').read_bytes()).hexdigest()[:12]
 for page in ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html','pflegeakademie.html','melanie.html','melanie-zukunft.html']:
  html=(ROOT/page).read_text().replace('</head>',f'<link rel="stylesheet" href="./app-access.css?v={css}"><link rel="stylesheet" href="./app-theme.css?v={theme_css}"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./assets/app-icon-192.png"></head>').replace('</body>',f'<script src="./care-reader.js?v={reader_js}"></script><script src="./app-access.js?v={js}"></script><script src="./app-theme.js?v={theme_js}"></script></body>')
+ # Preserve original PNG as a direct URL and fallback for older browsers.
+ html=re.sub(r'(<img\b[^>]*\bsrc=")\./assets/weidenherz-logo\.png(")',r'\1./assets/weidenherz-logo.png\2 srcset="./assets/weidenherz-logo-small.png"',html)
+ html=html.replace('rel="icon" type="image/png" href="./assets/weidenherz-logo.png"','rel="icon" type="image/png" href="./assets/app-icon-192.png"').replace('rel="apple-touch-icon" href="./assets/weidenherz-logo.png"','rel="apple-touch-icon" href="./assets/app-icon-192.png"')
  (ROOT/page).write_text(html);(ROOT/'dist'/page).write_text(html)
 # Cache only an explicit public allowlist; never cache arbitrary requests or runtime form state.
 pages=['./','./index.html','./pflegewissen.html','./fallbeispiel.html','./pflegegradrechner.html','./abrechnung.html','./gdb.html','./meine-vorbereitung.html','./kinderfall.html','./pflegezentrum.html','./pflegewerkstatt.html','./pflegecampus.html','./pflegeakademie.html','./melanie.html','./melanie-zukunft.html']
-assets=set(['./app-public.json','./manifest.webmanifest','./assets/app-icon-192.png','./assets/app-icon-512.png'])
+assets=set(['./app-public.json','./manifest.webmanifest','./assets/app-icon-192.png','./assets/app-icon-512.png','./assets/weidenherz-logo-small.png','./assets/weidenherz-logo.png'])
 for page in pages[1:]:
  for url in re.findall(r'(?:src|href)="(\./[^"#]+)"',(ROOT/page[2:]).read_text()):
   file=url.split('?',1)[0][2:]
