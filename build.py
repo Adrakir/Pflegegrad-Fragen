@@ -34,8 +34,13 @@ questions=json.loads((root/'questions.json').read_text())
 assert len(questions)==100 and len({q['q'] for q in questions})==100
 template=(root/'template.html').read_text()
 data=json.dumps([dict(q,id=i+1) for i,q in enumerate(questions)],ensure_ascii=False).replace('</','<\\/')
-html=template.replace('__QUESTIONS__',data)
+html=template.replace('__QUESTIONS__',data).replace('__INTERVIEW_TRAINING__',(root/'interview-training.html.inc').read_text()).replace('__INTERVIEW_DATA__',json.dumps(json.loads((root/'interview-training-data.json').read_text()),ensure_ascii=False).replace('</','<\\/'))
 (root/'dist').mkdir(exist_ok=True)
+for asset in ['interview-training.js','interview-training.css']:
+ digest=hashlib.sha256((root/asset).read_bytes()).hexdigest()[:12]
+ html=html.replace('./'+asset+'"','./'+asset+'?v='+digest+'"')
+ shutil.copy2(root/asset,root/'dist'/asset)
+
 (root/'dist/fallbeispiel.html').write_text(html)
 (root/'fallbeispiel.html').write_text(html)
 care=json.loads((root/'care-benefits.json').read_text())
@@ -225,7 +230,7 @@ for page in ['index.html','pflegewissen.html']:
  remaining_hero=hero[0].replace(intro[0],'',1)
  notices=html[main.end():hero.start()]+html[hero.end():quick.start()]
  html=(html[:main.start()]+'<main class="main care-main" id="main-content" tabindex="-1">'
-       +'<div class="care-entry">'+intro[0]+'</div>'+quick[0]+'<p class="companion-link"><a class="subtle" href="./meine-vorbereitung.html#workspace-today">Mein Pflegebegleiter · Aufgaben, Unterlagen &amp; Vertretungsplan</a></p>'+remaining_hero
+       +'<div class="care-entry">'+intro[0]+'</div>'+quick[0]+'<p class="companion-link"><a class="subtle" href="./meine-vorbereitung.html#workspace-today">Mein Pflegebegleiter · Aufgaben, Unterlagen &amp; Vertretungsplan</a> <a class="subtle" href="./fallbeispiel.html#gespraechstraining">Begutachtungsgespräch üben</a></p>'+remaining_hero
        +notices+html[quick.end():])
  html=html.replace('class="skip" href="#pflegegrade"','class="skip" href="#main-content"',1)
  (root/page).write_text(html);(root/'dist'/page).write_text(html)

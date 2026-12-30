@@ -10,6 +10,21 @@ for(const [query,id] of [['Pflegegrad beantragen','index.html-antrag'],['Angehö
 }
 assert.equal(A.findPublic(data.records,'Vertretungsplan')[0].id,'cover-plan');
 assert.equal(A.findPublic(data.records,'Pflegebegleiter')[0].id,'workspace-today');
+assert.equal(A.findPublic(data.records,'Begutachtung üben')[0].id,'interview-training');
+assert.ok(data.records.filter(r=>r.id.startsWith('interview-')).length===4);
+const T=require('./interview-training.js'),cases=require('./interview-training-data.json');
+assert.equal(cases.length,3);assert.equal(cases.reduce((n,c)=>n+c.steps.length,0),12);
+let rehearsal=T.start(cases);assert.equal(T.score(cases,rehearsal),0);
+for(const c of cases){assert(T.changeCase(cases,rehearsal,c.id));assert.equal(c.steps.length,4);for(const [i,step] of c.steps.entries()){assert.equal(step.choices.length,3);assert.equal(new Set(step.choices.map(x=>x.follow)).size,3);assert(T.navigate(cases,rehearsal,i));for(const [j,choice] of step.choices.entries()){assert(T.choose(cases,rehearsal,j));assert.deepEqual(T.confirmAnswer(cases,rehearsal),choice);}}assert.equal(T.score(cases,rehearsal),4);}
+assert(T.changeCase(cases,rehearsal,cases[0].id));assert.equal(T.score(cases,rehearsal),4);
+assert(T.navigate(cases,rehearsal,0));assert(T.choose(cases,rehearsal,1));assert.equal(T.score(cases,rehearsal),3);
+assert(T.navigate(cases,rehearsal,4));assert.equal(T.confirmAnswer(cases,rehearsal),null);assert.equal(T.choose(cases,rehearsal,0),false);
+T.reset(cases,rehearsal);assert.equal(T.score(cases,rehearsal),0);assert(T.changeCase(cases,rehearsal,cases[1].id));assert.equal(T.score(cases,rehearsal),4);
+assert(!T.changeCase(cases,rehearsal,'bogus'));assert(!T.navigate(cases,rehearsal,-1));
+assert.doesNotMatch(fs.readFileSync('interview-training.js','utf8'),/localStorage|sessionStorage|fetch\(/);
+const interviewHtml=fs.readFileSync('fallbeispiel.html','utf8');
+assert.match(interviewHtml,/id="gespraechstraining"/);assert.match(interviewHtml,/interview-training\.js\?v=/);
+assert.match(fs.readFileSync('sw.js','utf8'),/interview-training\.js\?v=/);
 const onlyCases=data.records.filter(r=>r.group==='Fallbeispiel');
 assert.ok(A.findPublic(onlyCases,'Pflegegrad beantragen').every(r=>onlyCases.includes(r)));
 assert.ok(A.findPublic(data.records,'Pflegegrad beantragen').some(r=>r.id==='question-1'));

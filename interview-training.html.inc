@@ -1,0 +1,18 @@
+<section id="gespraechstraining" class="interview-training" aria-labelledby="interview-title">
+ <div class="interview-intro"><div><div class="eyebrow">Fiktive Gesprächsübung</div><h2 id="interview-title">Begutachtungsgespräch mit Rückfragen üben</h2><p>Wählen Sie einen erfundenen Fall. Je nach Antwort stellt die Übung eine andere Rückfrage. Sie trainieren, tatsächliche Unterstützung, selbstständige Fähigkeiten und Schwankungen konkret zu beschreiben. Keine Punkte, keine Pflegegradberechnung und keine Musterantworten für einen echten Antrag übernehmen.</p></div><div class="interview-symbol" aria-hidden="true"><span>?</span><span>↳</span></div></div>
+ <div class="interview-guide"><strong>So funktioniert die Übung</strong><p>Lesen Sie die fiktive Beobachtung, wählen Sie eine Antwort und sehen Sie die dazu passende Rückfrage mit Erklärung. Sie können Antworten verändern oder später zu einer Situation zurückkehren. Es werden ausschließlich fiktive Antworten in dieser geöffneten Seite vorgemerkt.</p><a href="https://md-bund.de/themen/pflegebeduerftigkeit-und-pflegebegutachtung/fragen-und-antworten-zur-pflegebegutachtung-und-pflegereform.html" data-reviewed="2026-12-30" target="_blank" rel="noopener">Fachlicher Hintergrund beim Medizinischen Dienst Bund</a></div>
+ <div id="interview-app" aria-describedby="interview-title">
+  <label for="interview-case">Welchen fiktiven Fall möchten Sie üben?</label><select id="interview-case"></select>
+  <div class="interview-case-intro" id="interview-case-intro"></div>
+  <div class="interview-progress"><p id="interview-progress-label" role="status"></p><progress id="interview-progress" max="4" value="0" aria-label="Bearbeitete Gesprächssituationen"></progress></div>
+  <div id="interview-stage"><div class="interview-topic" id="interview-topic"></div><h3 id="interview-step-title" tabindex="-1"></h3><div class="interview-fact"><strong>Beobachtung im erfundenen Fall</strong><p id="interview-fact"></p></div>
+   <div class="interview-bubble"><strong>Übungsinterviewer</strong><p id="interview-question"></p></div>
+   <fieldset id="interview-options"><legend>Welche Antwort möchten Sie in dieser Simulation ausprobieren?</legend><div id="interview-choices"></div></fieldset>
+   <button id="interview-confirm" type="button" class="primary" disabled>Antwort und Rückfrage ansehen</button>
+   <div id="interview-feedback" hidden><div class="interview-bubble"><strong>Rückfrage des Übungsinterviewers</strong><p id="interview-followup"></p></div><div class="interview-fact"><strong>Einordnung zum Lernfall</strong><p id="interview-explanation"></p></div></div>
+   <div class="interview-actions"><button class="subtle" id="interview-prev" type="button">Vorherige Situation</button><button class="primary" id="interview-next" type="button">Nächste Situation</button><button class="subtle" id="interview-reset" type="button">Nur diesen Übungsfall zurücksetzen</button></div>
+  </div>
+  <div id="interview-summary" hidden><h3 tabindex="-1" id="interview-summary-title">Ihr Übungsüberblick</h3><p id="interview-summary-count"></p><ol id="interview-review"></ol><p>Übertragen Sie keine erfundenen Angaben auf eine reale Person. Für den Termin zählen die tatsächlichen Beobachtungen, die eigene Sicht und gegebenenfalls ergänzende Auskünfte.</p><div class="interview-actions"><button class="primary" id="interview-return" type="button">Situationen erneut ansehen</button><a class="subtle" href="#termin">Eigene Beispiele für den Termin vorbereiten</a><a class="subtle" href="./meine-vorbereitung.html#workspace-today">Mein Pflegebegleiter</a></div></div>
+ </div>
+ <noscript><p>Die interaktive Übung benötigt JavaScript. Die bestehenden 100 Fragen, Beispiele und Anleitungen bleiben verfügbar.</p></noscript>
+</section>

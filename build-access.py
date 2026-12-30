@@ -58,6 +58,11 @@ for section_id,title,tags in [
 
 for i,n in enumerate((n for n in Parse((ROOT/'faq.html.inc').read_text()).root.all('details')),1):
  title=next(n.all('summary')).text();add('faq-'+str(i),title,n.text(),'./#faq-q-'+str(i),'FAQ')
+# The simulation is entirely authored public content. Session choices never enter the index.
+training=json.loads((ROOT/'interview-training-data.json').read_text())
+add('interview-training','Begutachtungsgespräch mit Rückfragen üben','Drei fiktive Fälle: '+', '.join(c['name'] for c in training)+'. Vier Situationen pro Fall, unterschiedliche Rückfragen und Einordnungen je nach ausgewählter Antwort. Keine Pflegegradberechnung und keine tatsächlichen Angaben.','./fallbeispiel.html#gespraechstraining','Vorbereitung','Gutachten Gespräch Rückfragen Autismus Depression Mobilität')
+for c in training:
+ add('interview-'+c['id'],'Gesprächsübung · '+c['name'],c['intro']+' '+ ' '.join(s['topic']+' '+s['fact']+' '+s['question'] for s in c['steps']),'./fallbeispiel.html#gespraechstraining','Vorbereitung','Fiktive Begutachtung Rückfragen')
 questions=json.loads((ROOT/'questions.json').read_text())
 for i,q in enumerate(questions,1): add('question-'+str(i),q['q'],'Fiktive Beispielantwort. '+q['a'],'./fallbeispiel.html?frage='+str(i)+'#q-'+str(i),'Fallbeispiel',q['c'])
 # Reuse the five published service descriptions verbatim; no eligibility calculation.
@@ -112,7 +117,8 @@ for n in future.all('details'):
  id=n.attrs.get('id','')
  if not id.startswith('kapitel-'):continue
  add('future-'+id,'Melanie · '+clean(next(n.all('summary')).text()),n.text(),'./melanie-zukunft.html#'+id,'Melanie · Zukunft','Autismus Frauen Teilhabe Beruf')
-release={'version':'2026.12.30.4','date':'30.12.2026','changes':[
+release={'version':'2026.12.30.5','date':'30.12.2026','changes':[
+{'title':'Smartphone-Navigation und Gesprächstraining','items':['Auf kleinen Bildschirmen wird die vorhandene Bereichsliste auf Wunsch geöffnet; die feste Hauptnavigation und alle bisherigen Links bleiben erhalten. Ohne JavaScript bleibt die ursprüngliche Navigation sichtbar.','Drei fiktive Gesprächsfälle mit 12 Situationen und 36 unterschiedlichen Rückfragen samt Einordnung. Bearbeitungsstände pro Fall bleiben in der Sitzung erhalten, persönliche Antworten und Rechner werden nicht verändert.']},
 {'title':'Mein Pflegebegleiter und Vertretungsplan','items':['Tagesübersicht mit offenen Aufgaben nach eingetragenem Datum, fehlenden Unterlagen und den nächsten drei datierten Aufgaben. Direkte Filter ohne doppelte Einträge oder Änderung gespeicherter Aufgaben.','Eigenständiger Vertretungsplan mit Kontaktwegen, Aufgaben, Übergabe, Wünschen und vier Abstimmungen. Separater Ausdruck und Textdatei, freiwillige Gerätespeicherung und verschlüsselte Sicherung. Keine Anfragen oder Übertragung.','Die beiden neuen öffentlichen Bereiche sind in der appweiten Suche und optional offline verfügbar.']},
 {'title':'Direkteinstieg, Suchwege und Datensicherung','items':['Die sieben Startaufgaben stehen jetzt unmittelbar nach der Einführung. Alle bisherigen Hinweise, Bilder und Sprungziele bleiben erhalten.','Typische Suchanfragen führen zuerst zu passenden bestehenden Kapiteln; bisherige Treffer und Bereichsfilter bleiben verfügbar.','Ein verkleinertes transparentes Logo spart Übertragungsdaten. Der freiwillig gespeicherte Melanie-Hilfeplan kann zusätzlich in die verschlüsselte bereichsübergreifende Sicherung aufgenommen werden.']},
 {'title':'Vom Beratungsgespräch zum Arbeitsplan','items':['27 konkrete Organisationsaufgaben in neun Themen, frei wählbare Priorität, Fortschrittsanzeige und freiwilliger eigener nächster Schritt. Nur ausgewählte Themen erscheinen im Arbeitsplan; vor dem Wechsel eines Lernbeispiels oder Zurücksetzen wird bei eigenen Eingaben nachgefragt.','Arbeitsplan separat kopieren, als Textdatei speichern oder drucken; kein automatisches Speichern und keine Übertragung. Die bestehende Gesprächsliste bleibt unverändert.']},

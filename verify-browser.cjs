@@ -20,6 +20,27 @@ for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegeg
  await page.locator('img.brand-logo').first().evaluate(img=>img.decode());
  assert.match(await page.locator('img.brand-logo').first().evaluate(img=>img.currentSrc),/weidenherz-logo-small\.png$/);
  const hit=async selector=>page.locator(selector).evaluate(el=>el.click());
+ // Original menus remain reachable: progressive mobile disclosure, desktop unchanged.
+ const mobile=await page.evaluate(()=>matchMedia('(max-width:680px)').matches);
+ assert.equal(await page.locator('#mobileAreaToggle').isVisible(),mobile,name+' mobile navigation toggle');
+ assert.equal(await page.locator('.section-nav').isVisible(),!mobile,name+' initial navigation visibility');
+ const originalLinkCount=await page.locator('.section-nav a').count();assert(originalLinkCount>=12);
+ if(mobile){await hit('#mobileAreaToggle');assert(await page.locator('.section-nav').isVisible());assert.equal(await page.locator('#mobileAreaToggle').getAttribute('aria-expanded'),'true');assert.equal(await page.locator('.section-nav a').count(),originalLinkCount);assert(await page.locator('.section-nav').evaluate(n=>n.scrollWidth<=n.clientWidth+2),name+' expanded nav width');await page.locator('.section-nav a').first().focus();await page.keyboard.press('Escape');assert(await page.locator('.section-nav').isHidden());assert.equal(await page.locator('#mobileAreaToggle').getAttribute('aria-expanded'),'false');}
+ await page.goto(base+'/fallbeispiel.html#gespraechstraining');
+ const personalBefore=await page.evaluate(()=>localStorage.getItem('pflegegrad-fragen-v1'));
+ assert.equal(await page.locator('#interview-case option').count(),3);
+ assert.equal(await page.locator('#interview-choices input[type=radio]').count(),3);
+ assert(await page.locator('#interview-confirm').isDisabled());
+ await hit('#interview-choices input[value="0"]');await hit('#interview-confirm');const firstFollowup=await page.locator('#interview-followup').textContent();assert(firstFollowup);assert.match(await page.locator('#interview-progress-label').textContent(),/1 von 4/);
+ await hit('#interview-choices input[value="1"]');assert(await page.locator('#interview-feedback').isHidden());await hit('#interview-confirm');assert.notEqual(await page.locator('#interview-followup').textContent(),firstFollowup);
+ await hit('#interview-next');assert.match(await page.locator('#interview-step-title').textContent(),/2 von 4/);
+ await page.locator('#interview-case').selectOption('martin');assert.match(await page.locator('#interview-progress-label').textContent(),/0 von 4/);await page.locator('#interview-case').selectOption('lara');assert.match(await page.locator('#interview-step-title').textContent(),/2 von 4/);
+ await hit('#interview-prev');assert(await page.locator('#interview-feedback').isVisible());assert.match(await page.locator('#interview-progress-label').textContent(),/1 von 4/);
+ for(let i=0;i<4;i++)await hit('#interview-next');assert(await page.locator('#interview-summary').isVisible());assert.match(await page.locator('#interview-summary-count').textContent(),/1 von 4/);
+ await hit('#interview-return');assert(await page.locator('#interview-stage').isVisible());
+ assert(await page.locator('#gespraechstraining').evaluate(n=>n.scrollWidth<=n.clientWidth+2),name+' interview fits width');
+ assert.equal(await page.evaluate(()=>localStorage.getItem('pflegegrad-fragen-v1')),personalBefore);
+
  // Personal overview and independent cover plan on every viewport: no medical or real person data.
  await page.goto(base+'/meine-vorbereitung.html#workspace-today');
  const workspaceKey='pflegegrad-workspace-v1',coverKey='pflegegrad-vertretungsplan-v1';

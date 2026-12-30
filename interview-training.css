@@ -1,0 +1,19 @@
+.interview-training{margin:28px 0;padding:25px;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);scroll-margin-top:16px}
+.interview-intro{display:grid;grid-template-columns:minmax(0,1fr) 98px;gap:16px;align-items:start}.interview-intro h2{margin:7px 0 10px;font-size:clamp(1.45rem,3vw,2rem);line-height:1.3}
+.interview-symbol{position:relative;display:grid;place-items:center;width:92px;height:92px;border-radius:20px;background:var(--light);color:var(--purple);font-size:2.4rem;font-weight:650}.interview-symbol span+span{font-size:1.4rem;position:absolute;bottom:7px;right:9px}
+.interview-guide,.interview-fact{background:var(--sage);border:1px solid var(--line);border-radius:12px;padding:15px 19px;margin:17px 0}.interview-guide p,.interview-fact p{margin:8px 0;line-height:1.65}
+#interview-app>label{display:block;font-weight:700;margin:18px 0 7px}
+#interview-case{display:block;width:100%;padding:12px;min-height:48px;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:9px}
+.interview-case-intro{padding:10px 0;line-height:1.7}.interview-progress progress{width:100%;accent-color:var(--purple);height:12px}.interview-progress p{font-size:.9rem;color:var(--muted)}
+.interview-topic{font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--green);margin-top:19px}
+.interview-bubble{background:var(--light);border:1px solid var(--line);border-left:4px solid var(--purple);border-radius:12px;padding:16px 19px;margin:14px 0}.interview-bubble p{margin:7px 0 0;font-size:1.05rem;line-height:1.55}
+#interview-options{border:0;padding:0;margin:20px 0;min-width:0}#interview-options legend{font-weight:700;line-height:1.5;margin-bottom:10px}
+.interview-option{display:flex;align-items:flex-start;gap:12px;padding:15px;border:1px solid var(--line);border-radius:10px;line-height:1.6;margin:9px 0;min-height:48px;cursor:pointer;background:var(--paper)}
+.interview-option:has(input:checked){border-color:var(--purple);box-shadow:0 0 0 1px var(--purple);background:var(--light)}
+.interview-option input{width:22px;height:22px;flex-shrink:0;margin-top:3px;accent-color:var(--purple)}
+.interview-actions{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 0}.interview-actions button,.interview-actions a,#interview-confirm{min-height:46px;white-space:normal;text-decoration:none}
+#interview-progress-label,#interview-summary-count{font-weight:650}.interview-review-entry{padding:12px 0;border-bottom:1px solid var(--line)}.interview-review-entry p{margin:6px 0;line-height:1.55}
+.interview-training :focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+html.wh-dark .interview-symbol{color:var(--ink)}html.wh-dark .interview-topic{color:var(--ink)}
+@media(max-width:680px){.interview-training{padding:16px}.interview-intro{grid-template-columns:minmax(0,1fr) 55px;gap:8px}.interview-symbol{width:52px;height:52px;border-radius:12px;font-size:1.4rem}.interview-symbol span+span{font-size:.85rem;bottom:3px;right:5px}.interview-guide,.interview-fact,.interview-bubble{padding:13px}.interview-option{padding:12px}.interview-actions>*{flex:1 1 145px}#interview-confirm{width:100%}}
+@media print{#interview-app,.interview-symbol{display:none!important}.interview-training{border:0;margin:14pt 0;padding:0}}

@@ -1,0 +1,287 @@
+[
+  {
+    "id": "lara",
+    "name": "Lara, 21 · Autismus und Erschöpfung",
+    "intro": "Lara wohnt zu Hause. Geräusche und unerwartete Änderungen erschöpfen sie. An ruhigen Tagen kann sie vieles selbst, in belastenden Situationen braucht sie Erinnerung, Anleitung und eine vertraute Begleitung. Das Beispiel ist vollständig erfunden.",
+    "steps": [
+      {
+        "topic": "Selbstversorgung",
+        "fact": "Lara kann sich körperlich waschen und anziehen. An vier der letzten sieben Morgen brauchte sie mehrere Erinnerungen und eine schrittweise Anleitung, um damit zu beginnen und die Reihenfolge zu bewältigen.",
+        "question": "Wie gelingt Ihnen die Körperpflege morgens?",
+        "choices": [
+          {
+            "answer": "Ich kann das körperlich alles selbst.",
+            "follow": "Gelingt auch das Beginnen und Durchführen ohne Erinnerung oder Anleitung?",
+            "feedback": "Körperliche Fähigkeiten sind eine Ressource. Im Lernfall ist zusätzlich die nötige personelle Unterstützung beim Ablauf wichtig."
+          },
+          {
+            "answer": "An vier von sieben Morgen brauchte ich Erinnerungen und Anleitung. Das Waschen selbst konnte ich überwiegend ausführen.",
+            "follow": "Welche Schritte übernehmen Sie selbst, und wobei hilft die Person konkret?",
+            "feedback": "Das unterscheidet Ressourcen, notwendige Unterstützung und beobachtete Häufigkeit. Keine Tätigkeit als vollständig übernommen darstellen, wenn das nicht zutrifft."
+          },
+          {
+            "answer": "Ich kann gar nichts allein.",
+            "follow": "Was gelingt an ruhigen Tagen oder nach einer Erinnerung?",
+            "feedback": "Die Aussage ist im Lernfall zu umfassend. Beschreiben Sie die tatsächlichen Einschränkungen und die selbst möglichen Schritte."
+          }
+        ]
+      },
+      {
+        "topic": "Alltagsgestaltung",
+        "fact": "Ungeplante Änderungen können zu Rückzug und Erstarren führen. Zweimal diese Woche half eine vertraute Person, den nächsten kleinen Schritt auszuwählen. Mit vertrautem schriftlichem Plan gelang ein ruhiger Tag selbstständig.",
+        "question": "Wie gehen Sie mit Änderungen im Tagesablauf um?",
+        "choices": [
+          {
+            "answer": "Ich habe Autismus.",
+            "follow": "Wie wirkt sich das bei einer konkreten Veränderung im Alltag aus?",
+            "feedback": "Eine Diagnose erklärt noch nicht, was im Alltag gelingt oder wobei personelle Hilfe nötig ist."
+          },
+          {
+            "answer": "Mein Tagesplan reicht immer.",
+            "follow": "Was geschah bei den zwei unerwarteten Änderungen?",
+            "feedback": "Der Plan ist eine hilfreiche Ressource; auch seine Grenzen und der tatsächliche Hilfebedarf gehören zum Bild."
+          },
+          {
+            "answer": "Mit einem vertrauten Plan gelingt viel. Bei zwei unerwarteten Änderungen brauchte ich Hilfe, um wieder anzufangen.",
+            "follow": "Welche Hilfe war wirksam und wie lange brauchten Sie sie?",
+            "feedback": "Eine nachvollziehbare Beobachtung beschreibt beides: den selbstständig nutzbaren Plan und konkrete Hilfe in einer belastenden Situation."
+          }
+        ]
+      },
+      {
+        "topic": "Psychische Problemlagen",
+        "fact": "Bei reizintensiven Terminen wurde Lara in der letzten Woche zweimal sehr unruhig. Die Begleitperson bot eine Pause an und half beim Rückzug. Ein ruhiger kurzer Termin gelang allein.",
+        "question": "Wann brauchen Sie Unterstützung, wenn Sie stark überreizt sind?",
+        "choices": [
+          {
+            "answer": "Eine Begleitung war diese Woche bei zwei belastenden Terminen nötig. Ein ruhiger Termin gelang allein.",
+            "follow": "Wie hat die Begleitperson in der jeweiligen Situation unterstützt?",
+            "feedback": "Die Antwort trennt konkrete Unterstützungsereignisse von einem selbstständigen Termin. Die tatsächlich nötige Hilfe und ihre Häufigkeit lassen sich weiter klären."
+          },
+          {
+            "answer": "Ich brauche immer Begleitung.",
+            "follow": "Gab es auch einen Termin, den Sie alleine bewältigten?",
+            "feedback": "Im Lernfall gab es unterschiedliche Situationen. Nicht pauschal mehr Hilfe angeben, als tatsächlich nötig war."
+          },
+          {
+            "answer": "Ich war irgendwie gestresst.",
+            "follow": "Was konnte ohne die Pause oder Begleitung nicht weitergehen?",
+            "feedback": "Ein Gefühl ist wichtig; für die Begutachtung zusätzlich konkretisieren, welche Unterstützung durch eine Person erforderlich war."
+          }
+        ]
+      },
+      {
+        "topic": "Fehlende Hilfe",
+        "fact": "An einem Tag war keine vertraute Person verfügbar. Lara konnte einen geplanten Einkauf nicht beginnen, verschob ihn und nutzte vorhandene Lebensmittel. An einem anderen Tag klappte ein kurzer Einkauf allein.",
+        "question": "Was passiert, wenn gerade niemand helfen kann?",
+        "choices": [
+          {
+            "answer": "Dann brauche ich offenbar keine Hilfe.",
+            "follow": "Konnte der geplante Einkauf trotzdem wie vorgesehen stattfinden?",
+            "feedback": "Fehlende verfügbare Hilfe ist nicht dasselbe wie fehlender Hilfebedarf. Beschreiben Sie, was tatsächlich geschieht."
+          },
+          {
+            "answer": "Ich verschob den Einkauf an dem schwierigen Tag. An einem ruhigen Tag schaffte ich einen kurzen Einkauf alleine.",
+            "follow": "Welche Umstände unterscheiden die beiden Tage?",
+            "feedback": "Das Beispiel macht Schwankungen und Folgen sichtbar, ohne aus einer einzelnen Alltagstätigkeit automatisch einen Pflegegrad abzuleiten."
+          },
+          {
+            "answer": "Ich sage, dass jemand immer geholfen hat.",
+            "follow": "Welche Hilfe fand tatsächlich statt und welche war nicht verfügbar?",
+            "feedback": "Nur tatsächliche Ereignisse schildern. Nicht erfolgte, aber benötigte Unterstützung als solche benennen."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "martin",
+    "name": "Martin, 57 · Depression, Angst und Tagesstruktur",
+    "intro": "Martin lebt mit wiederkehrenden depressiven Beschwerden und Ängsten. Er kann viele Bewegungen selbst ausführen, benötigt jedoch an belastenden Tagen Hilfe beim Starten von Tätigkeiten und der Organisation. Die Person und alle Beobachtungen sind erfunden.",
+    "steps": [
+      {
+        "topic": "Alltagsgestaltung",
+        "fact": "In den letzten sieben Tagen stand Martin an zwei Tagen selbst auf. An fünf Tagen half seine Partnerin mit wiederholtem Erinnern und gemeinsamem Planen der nächsten Schritte.",
+        "question": "Wie läuft ein typischer Morgen ab?",
+        "choices": [
+          {
+            "answer": "Aufstehen ist schwierig.",
+            "follow": "Was geschah an den fünf Tagen, an denen Unterstützung nötig war?",
+            "feedback": "Ergänzen Sie beobachtbare Situationen, konkrete personelle Hilfe und gute Tage."
+          },
+          {
+            "answer": "Meine Partnerin macht alles für mich.",
+            "follow": "Welche Tätigkeiten führen Sie nach Erinnerung selbst durch?",
+            "feedback": "Das Beispiel enthält Ressourcen. Die tatsächliche Anleitung ist nicht mit der vollständigen Übernahme gleichzusetzen."
+          },
+          {
+            "answer": "An zwei Tagen stand ich selbst auf; an fünf half mir meine Partnerin mit Erinnern und gemeinsamem Planen.",
+            "follow": "Was wäre ohne diese Unterstützung an den schwierigen Tagen passiert?",
+            "feedback": "Die Antwort bietet konkrete Beobachtungen. Die ergänzende Frage klärt die Folgen fehlender Hilfe."
+          }
+        ]
+      },
+      {
+        "topic": "Umgang mit Behandlungsanforderungen",
+        "fact": "Martin nimmt seine ärztlich verordneten Medikamente körperlich selbst ein. In der Musterwoche erinnerte ihn seine Partnerin morgens an sechs Tagen; sie änderte keine Medikation.",
+        "question": "Wie organisieren Sie die verordnete Medikamenteneinnahme?",
+        "choices": [
+          {
+            "answer": "Ich nehme sie selbst ein, wurde aber an sechs von sieben Morgen erinnert.",
+            "follow": "Wie zuverlässig funktioniert die Einnahme ohne diese Erinnerung?",
+            "feedback": "Die Antwort unterscheidet das selbstständige Einnehmen von der nötigen Erinnerung. Es geht nicht um Änderungen der Medikation."
+          },
+          {
+            "answer": "Ich sage, dass meine Partnerin die Medikamente verabreicht.",
+            "follow": "Wer nimmt die Medikamente tatsächlich ein, wer erinnert nur?",
+            "feedback": "Die Angabe wäre im Lernfall unzutreffend. Die Form der Hilfe genau benennen."
+          },
+          {
+            "answer": "Ich nehme Medikamente.",
+            "follow": "Wer organisiert die Einnahme und ist personelle Erinnerung nötig?",
+            "feedback": "Das Vorliegen einer Behandlung genügt nicht. Die benötigte Unterstützung im tatsächlichen Umgang damit beschreiben."
+          }
+        ]
+      },
+      {
+        "topic": "Ängste und Unterstützung",
+        "fact": "Bei drei Telefonaten brauchte Martin Zuspruch und Unterstützung beim Beginnen; ein vertrautes kurzes Telefonat gelang ohne Hilfe.",
+        "question": "Gibt es Situationen, in denen Angst Unterstützung durch andere notwendig macht?",
+        "choices": [
+          {
+            "answer": "Ich telefoniere nie.",
+            "follow": "Wie verlief das kurze vertraute Telefonat?",
+            "feedback": "Das Lernbeispiel enthält ein selbstständiges Telefonat. Auch mögliche Aktivitäten gehören zur Darstellung."
+          },
+          {
+            "answer": "Bei drei Telefonaten brauchte ich Zuspruch; ein vertrauter Anruf gelang alleine.",
+            "follow": "Welche konkrete Unterstützung war nötig, um den Anruf zu bewältigen?",
+            "feedback": "Das macht den Unterschied zwischen eigener Fähigkeit und notwendiger personeller Unterstützung nachvollziehbar."
+          },
+          {
+            "answer": "Ich bin ängstlich.",
+            "follow": "In welcher beobachteten Situation erforderte die Angst Hilfe durch eine Person?",
+            "feedback": "Das Gefühl ist relevant für das Gespräch; die Auswirkungen auf den Alltag und die konkrete Hilfe sind zu ergänzen."
+          }
+        ]
+      },
+      {
+        "topic": "Schwankungen",
+        "fact": "An einem besonders guten Tag kochte Martin selbst. An anderen Tagen brauchte er Anstöße, um Aufgaben zu beginnen. Die Woche ist ein fiktiver Ausschnitt, kein Beleg für die langfristige Dauer.",
+        "question": "Wie repräsentativ ist der heutige Tag?",
+        "choices": [
+          {
+            "answer": "Heute gelingt vieles, aber in der Musterwoche benötigte ich an anderen Tagen Anstöße. Die längerfristige Entwicklung müsste ich getrennt schildern.",
+            "follow": "Wie unterscheiden sich diese Tage über einen längeren Zeitraum?",
+            "feedback": "Ein einzelner Tag ersetzt nicht den längerfristigen Verlauf. Ressourcen und Schwankungen gemeinsam beschreiben."
+          },
+          {
+            "answer": "Ein guter Tag heißt, dass es keinen Hilfebedarf gibt.",
+            "follow": "Welche Einschränkungen traten an den übrigen Tagen auf?",
+            "feedback": "Ein guter Tag kann wichtige Fähigkeiten zeigen, aber nicht pauschal die übrigen Beobachtungen ersetzen."
+          },
+          {
+            "answer": "Ich erwähne gute Tage lieber nicht.",
+            "follow": "Welche Tätigkeiten gelingen unter welchen Bedingungen selbstständig?",
+            "feedback": "Die Begutachtung soll ein wahrheitsgemäßes Gesamtbild erhalten. Gute Tage nicht verschweigen."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hanna",
+    "name": "Hanna, 72 · Schmerzen und eingeschränkte Bewegung",
+    "intro": "Hanna nutzt einen Rollator und wohnt in einer Wohnung. Ihre Beweglichkeit und Belastbarkeit schwanken. Sie entscheidet mit, wie sie unterstützt werden möchte. Alle Angaben sind erfunden.",
+    "steps": [
+      {
+        "topic": "Mobilität",
+        "fact": "In der Wohnung bewegt Hanna sich mit ihrem Rollator überwiegend alleine. An zwei Morgen brauchte sie beim Aufstehen vom Bett körperliche Unterstützung durch eine andere Person.",
+        "question": "Wie bewegen Sie sich innerhalb der Wohnung?",
+        "choices": [
+          {
+            "answer": "Ich benutze einen Rollator.",
+            "follow": "Gelingt das Bewegen mit dem Hilfsmittel ohne weitere personelle Unterstützung?",
+            "feedback": "Ein Hilfsmittel und zusätzliche personelle Hilfe getrennt beschreiben."
+          },
+          {
+            "answer": "Mit dem Rollator komme ich überwiegend allein zurecht. An zwei Morgen brauchte ich beim Aufstehen körperliche Hilfe.",
+            "follow": "Welche Bewegung beim Aufstehen erforderte Hilfe?",
+            "feedback": "Das unterscheidet Hilfsmittelnutzung von personeller Unterstützung und beschreibt die beobachtete Häufigkeit."
+          },
+          {
+            "answer": "Mit Rollator bin ich grundsätzlich unselbstständig.",
+            "follow": "Welche Wege schaffen Sie mit dem Rollator selbst?",
+            "feedback": "Ein Hilfsmittel kann Selbstständigkeit ermöglichen. Den tatsächlichen Hilfebedarf pro Tätigkeit schildern."
+          }
+        ]
+      },
+      {
+        "topic": "Selbstversorgung",
+        "fact": "Hanna wäscht Gesicht und Oberkörper selbst; beim Anziehen der Socken braucht sie meist Hilfe, weil sie sich nicht ausreichend bücken kann.",
+        "question": "Welche Unterstützung benötigen Sie beim Ankleiden und Waschen?",
+        "choices": [
+          {
+            "answer": "Beim Ankleiden benötige ich meistens Hilfe bei den Socken. Gesicht und Oberkörper wasche ich selbst.",
+            "follow": "Welche weiteren Teile der Kleidung schaffen Sie gegebenenfalls selbst?",
+            "feedback": "Die Antwort trennt einzelne Tätigkeiten und stellt vorhandene Fähigkeiten nicht in Frage."
+          },
+          {
+            "answer": "Ich brauche komplette Körperpflege.",
+            "follow": "Welche Teile der Körperpflege erledigen Sie selbst?",
+            "feedback": "Eine vollständige Übernahme entspricht nicht den beschriebenen Beobachtungen."
+          },
+          {
+            "answer": "Ich habe Schmerzen.",
+            "follow": "Welche Handlung gelingt trotz der Schmerzen nicht ohne Hilfe?",
+            "feedback": "Schmerzen sind ein wichtiger Kontext. Die konkrete Auswirkung auf eine Tätigkeit und die nötige Hilfe erläutern."
+          }
+        ]
+      },
+      {
+        "topic": "Belastbarkeit",
+        "fact": "Nach einem längeren Weg muss Hanna oft pausieren. Während der beobachteten Woche klappte die kurze Strecke in der Wohnung meist allein. An einem Morgen brauchte sie eine Person zum Aufstehen.",
+        "question": "Wobei unterscheiden sich gute und schlechtere Tage?",
+        "choices": [
+          {
+            "answer": "Ich kann entweder alles oder nichts.",
+            "follow": "Welche Wege gelingen selbstständig, und bei welcher Handlung ändert sich der Hilfebedarf?",
+            "feedback": "Pauschale Extreme sind weniger hilfreich als getrennte, konkrete Situationen."
+          },
+          {
+            "answer": "Ich beschreibe nur den schlechtesten Tag.",
+            "follow": "Wie häufig treten vergleichbare schwierige Tage auf und was gelingt sonst?",
+            "feedback": "Ein wahrheitsgemäßes Bild umfasst sowohl gute als auch schlechtere Tage."
+          },
+          {
+            "answer": "Kurze Wege gelingen meist allein. Bei einem schwierigen Morgen war für das Aufstehen Hilfe nötig; längere Wege erfordern oft Pausen.",
+            "follow": "Wie verteilt sich der Bedarf längerfristig, und welche personelle Hilfe ist zusätzlich nötig?",
+            "feedback": "Die Antwort unterscheidet Pausen, unterschiedliche Tätigkeiten und personelle Unterstützung."
+          }
+        ]
+      },
+      {
+        "topic": "Eigene Wünsche",
+        "fact": "Hanna möchte möglichst viel selbst übernehmen. Sie bittet ihre Tochter, erst nach einer kurzen Rückfrage zu helfen. Antworten der Tochter ergänzen Hannas eigene Sicht.",
+        "question": "Wie möchten Sie beim Gespräch und im Alltag beteiligt werden?",
+        "choices": [
+          {
+            "answer": "Meine Tochter soll alles beantworten.",
+            "follow": "Möchten Sie zuerst selbst etwas ergänzen, soweit es für Sie möglich ist?",
+            "feedback": "Unterstützung kann hilfreich sein, die eigene Perspektive und Zustimmung sollen dabei erhalten bleiben."
+          },
+          {
+            "answer": "Ich möchte zuerst selbst antworten; meine Tochter ergänzt konkrete Beobachtungen, wenn ich es möchte.",
+            "follow": "Welche Beobachtungen sollte sie ergänzen, und welche Aufgaben möchten Sie selbst übernehmen?",
+            "feedback": "Das respektiert die Selbstbestimmung und erlaubt zusätzliche nachvollziehbare Beobachtungen."
+          },
+          {
+            "answer": "Ich möchte gar nicht sagen, wobei ich Hilfe brauche.",
+            "follow": "Gibt es einen Weg, die benötigte Hilfe in einem für Sie passenden Rahmen zu besprechen?",
+            "feedback": "Die eigenen Grenzen und Wünsche sind wichtig. Eine passende Gesprächsform und gegebenenfalls eine vertraute Unterstützung können besprochen werden."
+          }
+        ]
+      }
+    ]
+  }
+]
