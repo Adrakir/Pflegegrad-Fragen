@@ -33,7 +33,7 @@ for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegeg
  assert(!await page.locator('#displayRemember').isChecked());
  await hit('#displayCalm');await hit('#displaySpacing');
  assert(await page.locator('html').evaluate(el=>el.classList.contains('reading-calm')&&el.classList.contains('reading-spacious')));
- const sample=await page.locator('.reading-display-sample p').first().evaluate(el=>({line:parseFloat(getComputedStyle(el).lineHeight),font:parseFloat(getComputedStyle(el).fontSize)}));assert(sample.line/sample.font>=1.9);
+ await page.waitForFunction(()=>{const el=document.querySelector('.reading-display-sample p');const style=getComputedStyle(el);return parseFloat(style.lineHeight)/parseFloat(style.fontSize)>=1.9;},null,{timeout:5000});
  assert.equal(await page.evaluate(k=>localStorage.getItem(k),displayKey),null);
  assert(await page.locator('#readingDisplay').evaluate(el=>el.scrollWidth<=el.clientWidth+2),name+' reading dialog width');
  await hit('#displayRemember');assert.deepEqual(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),displayKey),{remember:true,calm:true,spacing:true});

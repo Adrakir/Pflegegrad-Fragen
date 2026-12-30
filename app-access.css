@@ -37,10 +37,10 @@
 .public-print-actions{margin-top:20px;border-top:1px solid var(--line);padding-top:12px}
 .public-print-actions button{white-space:normal;min-height:48px}
 @media screen{
- html.reading-calm *,html.reading-calm *::before,html.reading-calm *::after{animation-duration:.01ms!important;animation-delay:0ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0ms!important;scroll-behavior:auto!important}
+ html.reading-calm *,html.reading-calm *::before,html.reading-calm *::after{animation-duration:.01ms!important;animation-delay:0ms!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}
  html.reading-calm{scroll-behavior:auto!important}
- html.reading-spacious :is(main,.app-dialog) p:not([role=status]):not(.app-small):not(:is(button,label,summary,figure,figcaption,table,form,nav) p){line-height:1.95!important;max-inline-size:68ch;overflow-wrap:anywhere}
- html.reading-spacious .reading-display-sample p{margin-block:1.1em}
+ html.reading-spacious :is(main,.app-dialog) p:not([role=status]):not(.app-small):not(table p):not(form p):not(label p):not(button p):not(summary p):not(figure p):not(nav p){line-height:1.95!important;max-inline-size:68ch;overflow-wrap:anywhere}
+ html.reading-spacious #readingDisplay .reading-display-sample p{margin-block:1.1em;line-height:1.95!important;max-inline-size:68ch;transition:none!important}
  html.reading-spacious #readText p{max-inline-size:68ch;line-height:1.95!important}
  #public-print-sheet{display:none!important}
 }
