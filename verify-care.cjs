@@ -71,3 +71,23 @@ assert(registry.some(s=>s.url.endsWith('/__7a.html')&&s.lastContentReview==='202
 assert(registry.filter(s=>s.pages.includes('melanie-zukunft.html')).length>=89);
 assert.equal(fs.readFileSync('check-sources.py','utf8').includes("'melanie-zukunft.html'"),true);
 console.log('PASS: nine consultation topics, combinations, all grade/year/status variations, four examples, public index, offline assets, future-plan sources.');
+
+assert.equal(Object.keys(BN.actions).length,9);
+assert.equal(Object.values(BN.actions).flat().length,27);
+assert.equal(new Set(Object.values(BN.actions).flat()).size,27);
+for(let mask=0;mask<512;mask++){
+ const active=BN.topics.filter((_,index)=>mask&(1<<index));
+ const plan=BN.actionModel([...active,'unbekannt'],['alltag-0','alltag-0','struktur-2','unbekannt'],'struktur');
+ assert.equal(plan.total,active.length*3);
+ assert.equal(plan.done,Number(active.includes('alltag'))+Number(active.includes('struktur')));
+ assert.equal(plan.priority,active.includes('struktur')?'struktur':'');
+ if(plan.priority)assert.equal(plan.groups[0].id,'struktur');
+ assert.equal(new Set(plan.groups.flatMap(g=>g.steps.map(t=>t.key))).size,plan.total);
+}
+assert.equal(BN.actionModel(['alltag'],['alltag-0'],'alltag').first.key,'alltag-1');
+assert.equal(BN.actionModel(['alltag','struktur'],['alltag-0','alltag-1','alltag-2'],'alltag').first,null);
+assert.equal(BN.actionModel(null,null,'fake').total,0);
+assert.match(html,/id="bn-action-plan" class="bn-actions-plan" data-private hidden/);
+assert.match(html,/id="bn-print-plan" data-private hidden/);
+assert.doesNotMatch(publicIndex.records.find(r=>r.id==='index.html-beratungsweg').text,/Welches ausgewählte Thema möchte ich zuerst angehen/);
+console.log('PASS: 27 action steps, all 512 topic combinations, priorities, marked tasks, public/private boundary.');

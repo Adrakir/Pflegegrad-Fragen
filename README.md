@@ -149,3 +149,5 @@ Der ausgewählte Hilfeplan unterstützt nun einen freiwilligen Kontaktstand pro 
 ## Bedarfsorientierter Beratungswegweiser (30.12.2026)
 
 Der Einstieg `#beratungsweg` bildet neun Alltagsthemen als auswählbare Gesprächsanlässe ab und bietet vier fiktive Übungsfälle. Die Gesprächsliste enthält Fragen, Anlaufstellen und bestehende App-Verweise sowie die gewählte Antragssituation und den Leistungszeitraum. Alle Themen bleiben unabhängig vom Pflegegrad erreichbar. Keine Anspruchsberechnung, keine automatische Speicherung oder Vermittlung. Die gesetzliche Beratung ist über § 7a SGB XI und den BMG-Ratgeber verlinkt; Hilfsmittel über § 40 SGB XI. Melanies Zukunftsseite wird zusätzlich in `check-sources.py` und `build-sources.py` berücksichtigt.
+
+Der Beratungswegweiser enthält außerdem einen freiwilligen Arbeitsplan mit 27 Organisationsschritten, eigener Priorität, Fortschritt, optionaler Notiz und separatem Text- bzw. Druckexport. Abgewählte Themen behalten ihren Markierungsstand auf derselben geöffneten Seite und werden nicht exportiert. Bei Beispielwechsel oder Zurücksetzen eigener Planung wird nachgefragt. Keine automatische Speicherung, kein Datentransfer.

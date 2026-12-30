@@ -88,6 +88,22 @@
     <div class="bn-links"><a href="./#hoeherstufung">Höherstufung</a><a href="./#widerspruch">Widerspruch</a><a href="./meine-vorbereitung.html#workspace-guide">Dokumente und Aufgaben</a></div>
    </article>
   </div>
+  <details id="bn-action-plan" class="bn-actions-plan" data-private hidden>
+   <summary>4 · Meine nächsten Schritte planen <span id="bn-task-summary"></span></summary>
+   <p>Wählen Sie, womit Sie beginnen möchten. Die Aufgaben sind Vorschläge zur Organisation, keine vorgeschriebenen Schritte und keine Leistungsbewilligung. Sie können sie in Ihrem eigenen Tempo bearbeiten.</p>
+   <p class="bn-guidance" id="bn-plan-example" hidden></p>
+   <label class="bn-priority-label" for="bn-priority">Welches ausgewählte Thema möchte ich zuerst angehen?</label>
+   <select id="bn-priority"><option value="">Noch keine Priorität gesetzt</option></select>
+   <div id="bn-first-step" class="bn-guidance" hidden></div>
+   <div class="bn-progress-row"><progress id="bn-task-progress" max="1" value="0" aria-label="Erledigte ausgewählte Aufgaben"></progress><p id="bn-task-status" role="status" aria-atomic="true"></p></div>
+   <div id="bn-task-groups" class="bn-task-groups"></div>
+   <label class="bn-priority-label" for="bn-next-note">Eigener nächster Schritt (freiwillig)</label>
+   <textarea id="bn-next-note" rows="3" maxlength="400" placeholder="z. B. schriftlich nach einem Beratungstermin fragen"></textarea>
+   <p class="bn-privacy">Keine automatische Speicherung. Aufgaben und Notiz bleiben nur auf dieser geöffneten Seite. Wenn ein Thema abgewählt wird, bleibt sein Bearbeitungsstand erhalten; im Arbeitsplan stehen nur ausgewählte Themen. Verwenden Sie möglichst keine sensiblen Angaben. Zum Mitnehmen den Arbeitsplan exportieren. Beim Wechsel eines Lernbeispiels oder beim Zurücksetzen werden eigene Markierungen und die Notiz nach Bestätigung gelöscht.</p>
+   <div class="bn-actions"><button type="button" class="primary" id="bn-action-download">Arbeitsplan speichern</button><button type="button" class="subtle" id="bn-action-print">Nur Arbeitsplan drucken</button><button type="button" class="subtle" id="bn-action-copy">Arbeitsplan kopieren</button></div>
+   <p id="bn-action-status" role="status"></p><textarea id="bn-action-fallback" aria-label="Arbeitsplan zum manuellen Kopieren" rows="8" readonly hidden></textarea>
+  </details>
+  <div id="bn-print-plan" data-private hidden><h2>Meine nächsten Schritte · Pflege und Alltag</h2><pre id="bn-print-text"></pre></div>
   <div id="bn-export-box" class="bn-export" data-private hidden>
    <h4>Meine Gesprächsliste mitnehmen</h4><p>Die Auswahl wird nicht gespeichert und nicht an eine Pflegekasse gesendet. Sie können die Liste selbst als Textdatei speichern oder in eine eigene Notiz kopieren.</p>
    <div class="bn-actions"><button type="button" class="primary" id="bn-download">Gesprächsliste speichern</button><button type="button" class="subtle" id="bn-copy">Text kopieren</button></div>
