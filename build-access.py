@@ -146,11 +146,14 @@ release={'version':'2026.12.30.3','date':'30.12.2026','changes':[
 {'title':'Bereits ergänzt','items':['Interaktive Zeitstrahlen, Guthabenkalender, Bildbeispiele und Antwortvergleiche.','Korrigierte Besuchs- und Postanschriften sowie offizielle Online-Anträge von acht Pflegekassen.']}]}
 public={'release':release,'records':records,'services':{k:{'title':s['title'],'form':s['form'],'steps':s['steps']} for k,s in services.items()},'insurers':[{'id':c['onlineId'],'name':c['name']} for c in json.loads((ROOT/'billing-data.json').read_text())['contacts']]}
 (ROOT/'app-public.json').write_text(json.dumps(public,ensure_ascii=False,separators=(',',':'))+'\n')
-# Lossless PNG encoding after display-size resampling, original remains public.
-logo=Image.open(ROOT/'assets/weidenherz-logo.png').convert('RGBA')
-logo.thumbnail((304,304),Image.Resampling.LANCZOS)
-logo.save(ROOT/'assets/weidenherz-logo-small.png',optimize=True)
-shutil.copy2(ROOT/'assets/weidenherz-logo-small.png',ROOT/'dist/assets/weidenherz-logo-small.png')
+# Use the reviewed, checked-in 304px transparent PNG verbatim.
+# Pillow/zlib versions may encode the same pixels differently; do not rewrite it in builds.
+# If the original is changed, deliberately regenerate and review the small logo.
+logo_small=ROOT/'assets/weidenherz-logo-small.png'
+with Image.open(logo_small) as logo:
+ assert logo.size==(304,304) and logo.mode=='RGBA', 'Expected 304px RGBA brand logo'
+assert logo_small.stat().st_size<(ROOT/'assets/weidenherz-logo.png').stat().st_size/8
+shutil.copy2(logo_small,ROOT/'dist/assets/weidenherz-logo-small.png')
 for size in [192,512]:
  im=Image.open(ROOT/'assets/weidenherz-logo.png').convert('RGB');im.thumbnail((size-24,size-24));canvas=Image.new('RGB',(size,size),'#f7f6f1');canvas.paste(im,((size-im.width)//2,(size-im.height)//2));canvas.save(ROOT/f'assets/app-icon-{size}.png')
 manifest={'id':'./','name':'Pflegegrad-Fragen · Andreas und Ricarda','short_name':'Pflegegrad','lang':'de','start_url':'./','scope':'./','display':'standalone','background_color':'#f7f6f1','theme_color':'#504260','icons':[{'src':f'./assets/app-icon-{s}.png','sizes':f'{s}x{s}','type':'image/png','purpose':'any'} for s in [192,512]]}
