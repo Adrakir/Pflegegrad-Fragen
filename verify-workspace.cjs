@@ -8,3 +8,26 @@ const malicious=JSON.parse('{"kind":"pflegegrad-workspace","schema":1,"tasks":[{
 const data=new Map([['other-app','KEEP']]);let writes=0;const storage={getItem(k){return data.get(k)||null;},setItem(k,v){writes++;data.set(k,v);},removeItem(k){data.delete(k);}};let store=W.createStore(storage);assert.equal(store.load().remember,false);assert.equal(writes,0);assert.equal(store.save(model,true).ok,true);store=W.createStore(storage);assert.deepEqual(store.load().state,model);assert.equal(store.load().remember,true);store.save(model,false);assert.equal(data.has(W.KEY),false);assert.equal(data.get('other-app'),'KEEP');
 data.set(W.KEY,'broken');assert.ok(W.createStore(storage).load().error);const fail=W.createStore({getItem(){throw Error();},setItem(){throw Error();},removeItem(){throw Error();}});assert.equal(fail.save(model,true).ok,false);assert.equal(fail.save(model,false).ok,false);
 console.log('PASS: idempotent preparation plans, user-entered dates/leap years, completed-task boundaries, exact backup/draft edit restoration, wrong/future/prototype inputs, opt-in persistence, scoped deletion and storage failures.');
+
+// New dashboard is a read-only projection of existing work, with local calendar-day boundaries.
+const t=(id,due,done=false)=>({id,title:'Fiktiv '+id,due,note:'',done});
+const overviewModel=W.empty();overviewModel.tasks=[t('old','2026-12-29'),t('now','2026-12-30'),t('week','2027-01-06'),t('later','2027-01-07'),t('none',''),t('done','2026-12-20',true)];
+overviewModel.documents=[{id:'one',title:'A',date:'',place:'',status:'missing'},{id:'two',title:'B',date:'',place:'',status:'requested'},{id:'three',title:'C',date:'',place:'',status:'ready'}];
+const snapshot=JSON.stringify(overviewModel),overview=W.companion(overviewModel,'2026-12-30');
+assert.deepEqual([overview.overdue,overview.today,overview.week,overview.later,overview.undated,overview.docs],[1,1,1,1,1,2]);
+assert.deepEqual(overview.next.map(t=>t.id),['old','now','week']);assert.equal(JSON.stringify(overviewModel),snapshot);
+assert.equal(W.taskBucket(t('leap','2028-03-01'),'2028-02-23'),'week');
+assert.equal(W.taskBucket(t('dst','2027-03-31'),'2027-03-24'),'week');
+for(const [f,count] of [['all',6],['open',5],['done',1],['overdue',1],['today',1],['week',1],['undated',1]])assert.equal(overviewModel.tasks.filter(t=>W.matchesFilter(t,f,'2026-12-30')).length,count);
+const C=require('./cover-plan.js'),plan=C.empty(),fake='Fiktiver Vertretungstest <script>Text</script>';
+plan.fields.first=fake;plan.firstStatus='agreed';plan.fields.help='Erinnerung';plan.fields.review='2028-02-29';plan.checks.tasks=true;
+assert.deepEqual(C.validate(plan),plan);assert.deepEqual(C.summary(plan),{count:1,total:4,hasAgreedContact:true});
+assert.ok(C.textPlan(plan).includes(fake));assert.ok(C.textPlan(plan).includes('keine medizinische Anweisung'));
+for(const bad of [{...plan,schema:2},{...plan,firstStatus:['open']},{...plan,firstStatus:'weird'},{...plan,fields:{...plan.fields,review:'2027-02-29'}},{...plan,fields:{...plan.fields,first:'x'.repeat(401)}},{...plan,checks:{...plan.checks,tasks:'true'}},{...plan,extra:'no'}])assert.throws(()=>C.validate(bad));
+const storeMap=new Map([[W.KEY,JSON.stringify(overviewModel)],['unrelated','remain']]);const st={getItem:k=>storeMap.get(k)??null,setItem:(k,v)=>storeMap.set(k,v),removeItem:k=>storeMap.delete(k)};
+const coverStore=C.store(st);assert.equal(coverStore.load().remember,false);assert.equal(storeMap.has(C.KEY),false);assert.equal(coverStore.save(plan),true);assert.deepEqual(coverStore.load().state,plan);assert.equal(storeMap.get(W.KEY),snapshot);assert.equal(coverStore.remove(),true);assert.equal(storeMap.get(W.KEY),snapshot);assert.equal(storeMap.get('unrelated'),'remain');
+storeMap.set(C.KEY,'broken');assert.ok(coverStore.load().error);assert.equal(storeMap.get(C.KEY),'broken');
+const readonly=C.store({getItem(){throw Error()},setItem(){throw Error()},removeItem(){throw Error()}});assert.ok(readonly.load().error);assert.equal(readonly.save(plan),false);assert.equal(readonly.remove(),false);
+const fs=require('node:fs'),pub=require('./app-public.json');const cover=pub.records.find(r=>r.id==='cover-plan');assert(cover&&cover.text.includes('Organisationshilfe'));assert(!cover.text.includes('Erste Ansprechperson / vereinbarter Kontaktweg'));assert(pub.records.some(r=>r.id==='workspace-today'));
+assert(fs.readFileSync('sw.js','utf8').includes('cover-plan.js?v='));
+console.log('PASS: calendar buckets, year/leap/DST boundaries, no task mutation, strict cover format, private independent storage, only public search text, offline.');

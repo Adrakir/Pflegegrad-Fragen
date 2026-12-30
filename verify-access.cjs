@@ -8,6 +8,8 @@ assert.ok(A.findPublic(data.records,'Oberkörper an auskleiden').some(r=>r.id===
 for(const [query,id] of [['Pflegegrad beantragen','index.html-antrag'],['Angehörige ausgefallen','index.html-ersatzpflege'],['Prüfungsfragen Anatomie','pflegeakademie.html-anatomie'],['Pflegegrad 2','index.html-pflegegrade'],['Hilfe im Haushalt','index.html-entlastung']]){
  assert.equal(A.findPublic(data.records,query)[0].id,id);
 }
+assert.equal(A.findPublic(data.records,'Vertretungsplan')[0].id,'cover-plan');
+assert.equal(A.findPublic(data.records,'Pflegebegleiter')[0].id,'workspace-today');
 const onlyCases=data.records.filter(r=>r.group==='Fallbeispiel');
 assert.ok(A.findPublic(onlyCases,'Pflegegrad beantragen').every(r=>onlyCases.includes(r)));
 assert.ok(A.findPublic(data.records,'Pflegegrad beantragen').some(r=>r.id==='question-1'));

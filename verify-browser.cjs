@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),http=require('node:http'),fs=require(
 const {chromium,devices}=require('playwright');
 const root=path.resolve('dist'),mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.pdf':'application/pdf','.webmanifest':'application/manifest+json'};
 const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://localhost'),file=path.resolve(root,'.'+decodeURIComponent(u.pathname==='/ ' ? '/index.html' : u.pathname==='/'?'/index.html':u.pathname));if(!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);res.end();return;}res.setHeader('content-type',mime[path.extname(file)]||'application/octet-stream');fs.createReadStream(file).pipe(res);});
-(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;let browser=await chromium.launch({headless:true});try{
+(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;let browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE?{executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE}: {})});try{
 for(const [name,opts] of [['Desktop',{viewport:{width:1440,height:950}}],['iPhone',devices['iPhone 13']],['iPad',devices['iPad Mini']],['Android',devices['Pixel 7']]]){const context=await browser.newContext(opts),page=await context.newPage(),errors=[];page.on('pageerror',err=>errors.push(err.message));
 for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegegradrechner.html','abrechnung.html','gdb.html','meine-vorbereitung.html','kinderfall.html','pflegezentrum.html','pflegewerkstatt.html','pflegecampus.html']){const resp=await page.goto(base+'/'+file);assert.equal(resp.status(),200,name+' '+file);assert(await page.locator('main').count(),name+' '+file);}
 {
@@ -20,6 +20,34 @@ for(const file of ['index.html','pflegewissen.html','fallbeispiel.html','pflegeg
  await page.locator('img.brand-logo').first().evaluate(img=>img.decode());
  assert.match(await page.locator('img.brand-logo').first().evaluate(img=>img.currentSrc),/weidenherz-logo-small\.png$/);
  const hit=async selector=>page.locator(selector).evaluate(el=>el.click());
+ // Personal overview and independent cover plan on every viewport: no medical or real person data.
+ await page.goto(base+'/meine-vorbereitung.html#workspace-today');
+ const workspaceKey='pflegegrad-workspace-v1',coverKey='pflegegrad-vertretungsplan-v1';
+ const localDay=await page.evaluate(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')});
+ await page.locator('#workspaceTaskTitle').fill('Fiktive Aufgabe A');await page.locator('#workspaceTaskDue').fill(localDay);await hit('#saveWorkspaceTask');
+ await page.locator('#workspaceTaskTitle').fill('Fiktive Aufgabe B');await hit('#saveWorkspaceTask');
+ assert.equal(await page.locator('#workspace-count-today').textContent(),'1');assert.equal(await page.locator('#workspace-count-undated').textContent(),'1');
+ assert.match(await page.locator('#workspace-next').textContent(),/Fiktive Aufgabe A/);
+ await hit('[data-workspace-filter="today"]');assert.equal(await page.locator('#workspaceFilter').inputValue(),'today');assert.equal(await page.locator('#workspaceTasks [data-workspace-done]').count(),1);
+ await page.locator('#workspaceDocTitle').fill('Fiktive Unterlage');await hit('#saveWorkspaceDoc');assert.equal(await page.locator('#workspace-count-docs').textContent(),'1');
+ await hit('#rememberWorkspace');const savedWorkspace=await page.evaluate(k=>localStorage.getItem(k),workspaceKey);assert(savedWorkspace);
+ await page.locator('#cover-first').fill('Fiktive Ansprechperson');await page.locator('#cover-first-status').selectOption('agreed');await page.locator('#cover-help').fill('Fiktive Erinnerung');
+ await hit('#cover-check-tasks');assert.match(await page.locator('#cover-count').textContent(),/1 von 4/);
+ assert.equal(await page.evaluate(k=>localStorage.getItem(k),coverKey),null);
+ assert(await page.locator('.cover-grid').evaluate(el=>el.scrollWidth<=el.clientWidth+2),name+' cover form fits width');
+ assert(await page.locator('.workspace-dashboard-grid').evaluate(el=>el.scrollWidth<=el.clientWidth+2),name+' dashboard fits width');
+ if(name==='Desktop'){
+   const ticket=page.waitForEvent('download');await hit('#cover-download');const dl=await ticket;assert.equal(dl.suggestedFilename(),'Mein_Vertretungsplan.txt');assert.match(fs.readFileSync(await dl.path(),'utf8'),/Fiktive Ansprechperson/);
+   await page.evaluate(()=>{window.print=()=>{window.__coverPrint={active:document.body.classList.contains('printing-cover'),text:document.getElementById('coverPrintArea').textContent}}});await hit('#cover-print');
+   const printed=await page.evaluate(()=>window.__coverPrint);assert(printed.active&&printed.text.includes('Fiktive Erinnerung')&&!printed.text.includes('Fiktive Aufgabe A'));
+ }
+ await hit('#cover-remember');assert.equal(await page.evaluate(k=>JSON.parse(localStorage.getItem(k)).fields.first,coverKey),'Fiktive Ansprechperson');
+ assert.equal(await page.evaluate(k=>localStorage.getItem(k),workspaceKey),savedWorkspace);
+ await page.goto(base+'/pflegewerkstatt.html#datensicherung');assert(await page.locator('[value="'+coverKey+'"]').isEnabled());
+ await page.goto(base+'/meine-vorbereitung.html#cover-plan');assert.equal(await page.locator('#cover-first').inputValue(),'Fiktive Ansprechperson');
+ page.once('dialog',dialog=>dialog.accept());await hit('#cover-clear');assert.equal(await page.locator('#cover-first').inputValue(),'');assert.equal(await page.evaluate(k=>localStorage.getItem(k),coverKey),null);assert.equal(await page.evaluate(k=>localStorage.getItem(k),workspaceKey),savedWorkspace);
+ // Keep the remaining long-running regression independent of the test-only workspace entry.
+ await page.evaluate(k=>localStorage.removeItem(k),workspaceKey);
  const checkDate=async()=>{
   await page.locator('#rw-date').fill('2027-01-10');
   await page.locator('#rw-date').dispatchEvent('change');

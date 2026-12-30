@@ -42,8 +42,8 @@ plans=[{'id':'gdb','title':'GdB-Antrag vorbereiten','tasks':['Anlass und zustän
 (R/'preparation-plans.json').write_text(json.dumps(plans,ensure_ascii=False,indent=2)+'\n')
 workspace=(R/'workspace-template.html').read_text().replace('__BASE_CSS__',base).replace('__APP_HEADER__',header('meine-vorbereitung.html')).replace('__WORKSPACE_PLANS__',json.dumps(plans,ensure_ascii=False).replace('</','<\\/'))
 for name,content in [('gdb.html',html),('meine-vorbereitung.html',workspace)]:
- for asset in ['gdb.css','gdb.js','gdb-story.js','workspace.css','workspace.js']:
+ for asset in ['gdb.css','gdb.js','gdb-story.js','workspace.css','workspace.js','cover-plan.js']:
   digest=hashlib.sha256((R/asset).read_bytes()).hexdigest()[:12];content=content.replace('./'+asset+'"','./'+asset+'?v='+digest+'"')
  (R/name).write_text(content);(R/'dist'/name).write_text(content)
-for asset in ['gdb.css','gdb.js','gdb-story.js','workspace.css','workspace.js','assets/gdb-wegweiser.svg']:shutil.copy2(R/asset,R/'dist'/asset)
+for asset in ['gdb.css','gdb.js','gdb-story.js','workspace.css','workspace.js','cover-plan.js','assets/gdb-wegweiser.svg']:shutil.copy2(R/asset,R/'dist'/asset)
 print('GdB Niedersachsen: bebilderter Leitfaden, vier erfundene Fälle, acht Merkzeichen, persönliche Aufgaben- und Unterlagenübersicht erstellt.')

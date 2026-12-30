@@ -221,6 +221,14 @@
       "reviewAfterDays": 90
     },
     {
+      "url": "https://gesund.bund.de/notfallnummern",
+      "pages": [
+        "meine-vorbereitung.html"
+      ],
+      "lastContentReview": "2026-12-30",
+      "reviewAfterDays": 90
+    },
+    {
       "url": "https://gesund.bund.de/verhinderungspflege",
       "pages": [
         "abrechnung.html"

@@ -15,7 +15,7 @@ for u in data['units']:
  id,title,year,focus,scene,key,practice=u
  units+=f'<article class="wk-unit" data-year="{e(year)}" id="ce-{id}"><p class="wk-meta">CE {id} · Lernjahr {e(year)}</p><h3>{e(title)}</h3><p><strong>Schwerpunkte:</strong> {e(focus)}</p><p>{e(scene)}</p><label for="answer-{id}">Ihre fachliche Antwort</label><textarea id="answer-{id}" rows="3" placeholder="Beobachtung, Begründung und Handeln"></textarea><details><summary>Musterantwort und Praxisauftrag</summary><p>{e(key)}</p><p><strong>Praxis:</strong> {e(practice)}</p></details><label class="wk-check"><input type="checkbox" class="wk-done"> Bearbeitet (nur in dieser Sitzung)</label></article>'
 html=(R/'werkstatt-template.html').read_text().replace('__BASE__',base).replace('__CASES__',cases).replace('__UNITS__',units).replace('__DATA__',json.dumps(calc,ensure_ascii=False).replace('</','<\\/'))
-for a in ['werkstatt.css','werkstatt.js','werkstatt-engine.js','calculator-engine.js']:
+for a in ['werkstatt.css','werkstatt.js','werkstatt-engine.js','calculator-engine.js','cover-plan.js']:
  digest=hashlib.sha256((R/a).read_bytes()).hexdigest()[:12]
  html=html.replace('./'+a+'"','./'+a+'?v='+digest+'"')
  shutil.copy2(R/a,R/'dist'/a)

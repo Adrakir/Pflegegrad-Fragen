@@ -9,8 +9,11 @@ function legacyFindPublic(records,query){const terms=normalize(query).trim().spl
 // Curated navigation intents supplement (never replace) the existing public search.
 // IDs refer to existing public records and never bypass the selected area filter.
 const intentRoutes=[
+ [/^(?:notfallplan|vertretungsplan|vertretung planen|pflegeperson ausgefallen|pflegeperson ausfall)$/,['cover-plan','index.html-ersatzpflege']],
+ [/^(?:pflegebegleiter|meine aufgaben|pflege aufgaben|aufgaben heute)$/,['workspace-today','workspace-guide']],
+
  [/^(?:pflegegrad|pflegestufe) (?:neu )?(?:beantragen|antrag(?: stellen)?|erstmalig beantragen)$|^(?:antrag|erstantrag)(?: auf pflegegrad)?$/,['index.html-antrag','index.html-begutachtung']],
- [/^(?:pflegeperson|pflegende angehorige|angehorige|angehoriger|pflegekraft) (?:ist |sind )?(?:ausgefallen|ausfall|krank|verhindert)$|^verhinderungspflege$/,['index.html-ersatzpflege','pflegecampus.html-familie']],
+ [/^(?:pflegeperson|pflegende angehorige|angehorige|angehoriger|pflegekraft) (?:ist |sind )?(?:ausgefallen|ausfall|krank|verhindert)$|^verhinderungspflege$/,['index.html-ersatzpflege','cover-plan','pflegecampus.html-familie']],
  [/^(?:prufungsfragen anatomie|anatomie prufungsfragen|anatomie prufung|prufung anatomie|anatomie lernen)$/,['pflegeakademie.html-anatomie','pflegeakademie.html-anatomie-atlas','pflegeakademie.html-pruefung']],
  [/^(?:hilfe (?:im |beim )?haushalt|haushaltshilfe|unterstutzung im alltag)$/,['index.html-entlastung','index.html-beratungsweg']],
  [/^pflegegrad ?[1-5]$/,['index.html-pflegegrade','index.html-vergleich','index.html-leistungen2027']],

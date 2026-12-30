@@ -155,3 +155,7 @@ Der Beratungswegweiser enthält außerdem einen freiwilligen Arbeitsplan mit 27 
 ### Direkter Einstieg und ergänzte Sicherung (2026.12.30.3)
 
 Die sieben bestehenden Startaufgaben erscheinen vor den Hinweisen. Die ursprüngliche Illustration, alle Sprungziele und Meldungen bleiben verfügbar. Typische Suchphrasen erhalten passende Navigationsziele vor den bisherigen Treffern; der gewählte Bereichsfilter gilt weiterhin. Das transparente Logo wird mit 304 Pixeln als optimierte PNG-Variante angeboten, die Originaldatei bleibt unverändert zugänglich. Die verschlüsselte Sicherung umfasst jetzt sechs ausdrücklich auswählbare Bereiche, einschließlich des freiwillig gespeicherten Melanie-Hilfeplans. Ältere Sicherungen bleiben lesbar. Nicht gespeicherte Entwürfe werden nicht erfasst.
+
+### Mein Pflegebegleiter (2026.12.30.4)
+
+Die Tagesübersicht nutzt unverändert die vorhandenen Aufgaben und Unterlagen, zeigt abgeschlossene Aufgaben nicht als offen und unterscheidet heute, überschrittenes Datum, kommende sieben Kalendertage und undatierte Aufgaben. Es werden keine rechtlichen Fristen berechnet. Der eigenständige Vertretungsplan hat einen eigenen lokalen Speicherbereich mit ausdrücklicher Einwilligung, Text- und Druckausgabe sowie sieben auswählbaren Bereichen in der verschlüsselten Sicherung. Er wird unabhängig von der Aufgabenübersicht gelöscht; bei Konflikten mit einem anderen Browserfenster stoppt seine automatische Speicherung. Formulare und persönliche Einträge sind nicht Teil des öffentlichen Suchindex.

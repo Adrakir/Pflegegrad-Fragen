@@ -50,6 +50,12 @@ for i,row in enumerate(gdb['faqs'],1):add('gdb-faq-'+str(i),row[0],row[1],'./gdb
 workspace=Parse((ROOT/'meine-vorbereitung.html').read_text()).root
 public_guide=next(n for n in workspace.all('section') if n.attrs.get('id')=='workspace-guide')
 add('workspace-guide','Meine Vorbereitung: Aufgaben und Unterlagen',public_guide.text(),'./meine-vorbereitung.html#workspace-guide','Vorbereitung')
+for section_id,title,tags in [
+ ('workspace-today','Mein Pflegebegleiter: Aufgaben und Unterlagen','Aufgaben Termine Fristen Tagesübersicht Pflegebegleiter'),
+ ('cover-plan','Vertretungs- und Notfallplan bei Ausfall der Pflegeperson','Vertretung Notfall Ausfall Angehörige Übergabe Ersatzpflege')]:
+ node=next(n for n in workspace.all('section') if n.attrs.get('id')==section_id)
+ add(section_id,title,node.text(),'./meine-vorbereitung.html#'+section_id,'Vorbereitung',tags)
+
 for i,n in enumerate((n for n in Parse((ROOT/'faq.html.inc').read_text()).root.all('details')),1):
  title=next(n.all('summary')).text();add('faq-'+str(i),title,n.text(),'./#faq-q-'+str(i),'FAQ')
 questions=json.loads((ROOT/'questions.json').read_text())
@@ -106,7 +112,8 @@ for n in future.all('details'):
  id=n.attrs.get('id','')
  if not id.startswith('kapitel-'):continue
  add('future-'+id,'Melanie · '+clean(next(n.all('summary')).text()),n.text(),'./melanie-zukunft.html#'+id,'Melanie · Zukunft','Autismus Frauen Teilhabe Beruf')
-release={'version':'2026.12.30.3','date':'30.12.2026','changes':[
+release={'version':'2026.12.30.4','date':'30.12.2026','changes':[
+{'title':'Mein Pflegebegleiter und Vertretungsplan','items':['Tagesübersicht mit offenen Aufgaben nach eingetragenem Datum, fehlenden Unterlagen und den nächsten drei datierten Aufgaben. Direkte Filter ohne doppelte Einträge oder Änderung gespeicherter Aufgaben.','Eigenständiger Vertretungsplan mit Kontaktwegen, Aufgaben, Übergabe, Wünschen und vier Abstimmungen. Separater Ausdruck und Textdatei, freiwillige Gerätespeicherung und verschlüsselte Sicherung. Keine Anfragen oder Übertragung.','Die beiden neuen öffentlichen Bereiche sind in der appweiten Suche und optional offline verfügbar.']},
 {'title':'Direkteinstieg, Suchwege und Datensicherung','items':['Die sieben Startaufgaben stehen jetzt unmittelbar nach der Einführung. Alle bisherigen Hinweise, Bilder und Sprungziele bleiben erhalten.','Typische Suchanfragen führen zuerst zu passenden bestehenden Kapiteln; bisherige Treffer und Bereichsfilter bleiben verfügbar.','Ein verkleinertes transparentes Logo spart Übertragungsdaten. Der freiwillig gespeicherte Melanie-Hilfeplan kann zusätzlich in die verschlüsselte bereichsübergreifende Sicherung aufgenommen werden.']},
 {'title':'Vom Beratungsgespräch zum Arbeitsplan','items':['27 konkrete Organisationsaufgaben in neun Themen, frei wählbare Priorität, Fortschrittsanzeige und freiwilliger eigener nächster Schritt. Nur ausgewählte Themen erscheinen im Arbeitsplan; vor dem Wechsel eines Lernbeispiels oder Zurücksetzen wird bei eigenen Eingaben nachgefragt.','Arbeitsplan separat kopieren, als Textdatei speichern oder drucken; kein automatisches Speichern und keine Übertragung. Die bestehende Gesprächsliste bleibt unverändert.']},
 {'title':'Bedarfsorientierter Beratungswegweiser','items':['Neun Themen nach Alltag und Hilfebedarf statt Diagnose auswählen; Antragssituation und Leistungszeitraum werden bei den Rückfragen berücksichtigt. Vier fiktive Beispiele, direkte Sprungziele und eine freiwillige Gesprächsliste zum Speichern oder Kopieren.','Melanies Zukunftsseite in die allgemeine Prüfung von lokalen Sprungzielen und öffentlichen Quellen aufgenommen.']},

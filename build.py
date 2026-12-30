@@ -225,7 +225,7 @@ for page in ['index.html','pflegewissen.html']:
  remaining_hero=hero[0].replace(intro[0],'',1)
  notices=html[main.end():hero.start()]+html[hero.end():quick.start()]
  html=(html[:main.start()]+'<main class="main care-main" id="main-content" tabindex="-1">'
-       +'<div class="care-entry">'+intro[0]+'</div>'+quick[0]+remaining_hero
+       +'<div class="care-entry">'+intro[0]+'</div>'+quick[0]+'<p class="companion-link"><a class="subtle" href="./meine-vorbereitung.html#workspace-today">Mein Pflegebegleiter · Aufgaben, Unterlagen &amp; Vertretungsplan</a></p>'+remaining_hero
        +notices+html[quick.end():])
  html=html.replace('class="skip" href="#pflegegrade"','class="skip" href="#main-content"',1)
  (root/page).write_text(html);(root/'dist'/page).write_text(html)
